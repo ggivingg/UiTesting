@@ -1,0 +1,24 @@
+{
+  "name": "com.uinity",
+  "version": "0.8.0",
+  "displayName": "uiNity",
+  "description": "Configuration-driven Unity UI Toolkit screens, gameplay HUD, settings, and manifest-managed UI artwork.",
+  "unity": "6000.6",
+  "dependencies": {
+    "com.unity.modules.uielements": "1.0.0",
+    "com.unity.modules.audio": "1.0.0",
+    "com.unity.inputsystem": "1.20.0",
+    "com.unity.ugui": "2.6.0"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "uiNity"
+  },
+  "samples": [
+    {
+      "displayName": "Main Menu, Settings, Gameplay HUD, Pause, and Save/Load",
+      "description": "Generated UI Toolkit screens with a reusable typed settings foundation and playable reference arena",
+      "path": "Samples~/MainMenu"
+    }
+  ]
+}

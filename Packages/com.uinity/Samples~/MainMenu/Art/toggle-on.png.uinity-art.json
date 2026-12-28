@@ -1,0 +1,12 @@
+{
+  "generator": "0.8.0-candidate.3",
+  "asset_id": "UI-013-ON",
+  "semantic_key": "toggle.on",
+  "input_hash": "a97d6135ccecce646ab49b4700ddc3f7ed6cb156835662ea94e5370a49b59a11",
+  "output_hash": "82b2b92e4cebc732b2fff7b0ede4d6d21189bc9f598a4f15b542263c399df2d6",
+  "status": "placeholder",
+  "art_mode": "illustrated",
+  "filtering": "bilinear",
+  "alpha": "required",
+  "nine_slice": []
+}

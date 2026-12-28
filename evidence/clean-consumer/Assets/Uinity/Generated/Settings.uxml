@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:Style src="settings.uss" />
+    <ui:VisualElement name="settings-screen" class="settings-screen">
+      <ui:VisualElement class="settings-card">
+        <ui:VisualElement class="settings-header">
+          <ui:Label text="Settings" class="settings-title" />
+          <ui:Label name="settings-version" text="" class="settings-version" />
+        </ui:VisualElement>
+        <ui:Label name="settings-status" text="" class="settings-status" />
+        <ui:ScrollView name="settings-categories" class="settings-categories" />
+        <ui:VisualElement class="settings-actions">
+          <ui:Button name="back" text="Back" class="settings-secondary" />
+          <ui:Button name="settings-defaults" text="Restore Defaults" class="settings-secondary" />
+          <ui:Button name="settings-cancel" text="Cancel" class="settings-secondary" />
+          <ui:Button name="settings-apply" text="Apply" class="settings-primary" />
+        </ui:VisualElement>
+      </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

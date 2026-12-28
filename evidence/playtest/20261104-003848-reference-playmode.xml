@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="1" result="Failed(Child)" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-04 05:39:01Z" end-time="2026-11-04 05:39:01Z" duration="0.3032329">
+  <test-suite type="TestSuite" id="1016" name="main-menu" fullname="main-menu" runstate="Runnable" testcasecount="10" result="Failed" site="Child" start-time="2026-11-04 05:39:01Z" end-time="2026-11-04 05:39:01Z" duration="0.303233" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <failure>
+      <message><![CDATA[One or more child tests had errors]]></message>
+    </failure>
+    <test-suite type="Assembly" id="1013" name="UiNity.PlayModeTests.dll" fullname="/private/var/folders/32/n05s75cn0lxfpb20vt87y_1r0000gn/T/uinity-playtest-dsf98a4z/reference/Library/ScriptAssemblies/UiNity.PlayModeTests.dll" runstate="Runnable" testcasecount="10" result="Failed" site="Child" start-time="2026-11-04 05:39:01Z" end-time="2026-11-04 05:39:01Z" duration="0.298808" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="84500" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <failure>
+        <message><![CDATA[One or more child tests had errors]]></message>
+      </failure>
+      <test-suite type="TestFixture" id="1009" name="UiNityInputSystemTests" fullname="UiNityInputSystemTests" classname="UiNityInputSystemTests" runstate="Runnable" testcasecount="3" result="Failed" site="Child" start-time="2026-11-04 05:39:01Z" end-time="2026-11-04 05:39:01Z" duration="0.297896" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-case id="1012" name="VirtualMouseHoverAndClickReachUiToolkitThroughInputModule" fullname="UiNityInputSystemTests.VirtualMouseHoverAndClickReachUiToolkitThroughInputModule" methodname="VirtualMouseHoverAndClickReachUiToolkitThroughInputModule" classname="UiNityInputSystemTests" runstate="Runnable" seed="2138793887" result="Failed" start-time="2026-11-04 05:39:01Z" end-time="2026-11-04 05:39:01Z" duration="0.292148" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[  One mouse click should produce one UI Toolkit ClickEvent.
+  Expected: 1
+  But was:  0
+]]></message>
+            <stack-trace><![CDATA[at UiNityInputSystemTests+<VirtualMouseHoverAndClickReachUiToolkitThroughInputModule>d__15.MoveNext () [0x00447] in /private/var/folders/32/n05s75cn0lxfpb20vt87y_1r0000gn/T/uinity-playtest-dsf98a4z/reference/Assets/Tests/PlayMode/UiNityInputSystemTests.cs:198
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in ./Library/PackageCache/com.unity.test-framework@80f691d4262b/UnityEngine.TestRunner/NUnitExtensions/Attributes/TestEnumerator.cs:52
+]]></stack-trace>
+          </failure>
+          <output><![CDATA[Saving results to: /Users/air/Documents/code/groundplay/uinity/evidence/playtest/20261104-003848-reference-playmode.xml
+]]></output>
+        </test-case>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

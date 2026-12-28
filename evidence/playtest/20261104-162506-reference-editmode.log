@@ -1,0 +1,25 @@
+attempt to write a readonly database
+attempt to write a readonly database
+Unity Editor version:    6000.6.5f1 (3ff58d469c8a)
+Branch:                  6000.6/staging
+Build type:              Release
+Batch mode:              YES
+macOS version:           Version 26.3.1 (Build 25D2128)
+Darwin version:          25.3.0
+Architecture:            arm64
+Running under Rosetta:   NO
+Available memory:        32768 MB
+Date:                    2026-11-04T21:25:07Z
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 17243)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 17245)
+VBCSCompiler prewarm took 2.42 ms
+Launching external process: /Applications/Unity/Hub/Editor/6000.6.5f1/Unity.app/Contents/Helpers/UnityLicensingClient.app/Contents/MacOS/Unity.Licensing.Client
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Channel LicenseClient-air doesn't exist
+[Licensing::Module] Successfully launched the LicensingClient (PId: 17246)
+2026-11-04 16:25:07.743 Unity[17242:15354015] Failure on line 688 in function id scheduleApplicationNotification(LSNotificationCode, NSWorkspaceNotificationCenter *): noErr == _LSModifyNotification(notificationID, 1, &code, 0, NULL, NULL, NULL)
+2026-11-04 16:25:07.864 Unity[17242:15354017] Connection Invalid error for service com.apple.hiservices-xpcservice.
+2026-11-04 16:25:07.864 Unity[17242:15354015] Error received in message reply handler: Connection invalid
+[Licensing::IpcConnector] Channel LicenseClient-air doesn't exist
+[Licensing::Module] Timed-out after 60.00s, waiting for channel: "LicenseClient-air"
+[Licensing::Module] Error: Licensing initialization failed after 74.83s

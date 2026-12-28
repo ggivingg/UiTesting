@@ -1,0 +1,632 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="33" result="Failed(Child)" total="33" passed="17" failed="16" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-06 15:28:02Z" end-time="2026-11-06 15:28:04Z" duration="1.5206427">
+  <test-suite type="TestSuite" id="1043" name="clean-consumer" fullname="clean-consumer" runstate="Runnable" testcasecount="33" result="Failed" site="Child" start-time="2026-11-06 15:28:02Z" end-time="2026-11-06 15:28:04Z" duration="1.520643" total="33" passed="17" failed="16" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <failure>
+      <message><![CDATA[One or more child tests had errors]]></message>
+    </failure>
+    <test-suite type="Assembly" id="1040" name="UiNity.PlayModeTests.dll" fullname="/private/var/folders/32/n05s75cn0lxfpb20vt87y_1r0000gn/T/uinity-playtest-y1pejatz/consumer/Library/ScriptAssemblies/UiNity.PlayModeTests.dll" runstate="Runnable" testcasecount="33" result="Failed" site="Child" start-time="2026-11-06 15:28:02Z" end-time="2026-11-06 15:28:04Z" duration="1.517379" total="33" passed="17" failed="16" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="2142" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <failure>
+        <message><![CDATA[One or more child tests had errors]]></message>
+      </failure>
+      <test-suite type="TestFixture" id="1004" name="GameplayHudRuntimeTests" fullname="GameplayHudRuntimeTests" classname="GameplayHudRuntimeTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-11-06 15:28:02Z" end-time="2026-11-06 15:28:03Z" duration="0.183153" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1005" name="LiveChangesAreRenderedAndPauseResumeReusesOneReadOnlyHud" fullname="GameplayHudRuntimeTests.LiveChangesAreRenderedAndPauseResumeReusesOneReadOnlyHud" methodname="LiveChangesAreRenderedAndPauseResumeReusesOneReadOnlyHud" classname="GameplayHudRuntimeTests" runstate="Runnable" seed="1160736781" result="Passed" start-time="2026-11-06 15:28:02Z" end-time="2026-11-06 15:28:03Z" duration="0.179116" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[No Theme Style Sheet set to PanelSettings , UI will not render properly
+]]></output>
+        </test-case>
+      </test-suite>
+      <test-suite type="TestFixture" id="1001" name="GameplayHudTests" fullname="GameplayHudTests" classname="GameplayHudTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-11-06 15:28:03Z" end-time="2026-11-06 15:28:03Z" duration="0.001718" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1003" name="AdapterPublishesChangedSnapshots" fullname="GameplayHudTests.AdapterPublishesChangedSnapshots" methodname="AdapterPublishesChangedSnapshots" classname="GameplayHudTests" runstate="Runnable" seed="1623410750" result="Passed" start-time="2026-11-06 15:28:03Z" end-time="2026-11-06 15:28:03Z" duration="0.000728" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1002" name="StateClampsValuesAndCarriesLivePresentationFields" fullname="GameplayHudTests.StateClampsValuesAndCarriesLivePresentationFields" methodname="StateClampsValuesAndCarriesLivePresentationFields" classname="GameplayHudTests" runstate="Runnable" seed="919701506" result="Passed" start-time="2026-11-06 15:28:03Z" end-time="2026-11-06 15:28:03Z" duration="0.000232" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+      </test-suite>
+      <test-suite type="TestFixture" id="1006" name="MenuRuntimeTests" fullname="MenuRuntimeTests" classname="MenuRuntimeTests" runstate="Runnable" testcasecount="16" result="Failed" site="Child" start-time="2026-11-06 15:28:03Z" end-time="2026-11-06 15:28:04Z" duration="1.203703" total="16" passed="7" failed="9" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-case id="1020" name="AudioMixerBackendChangesMusicAndEffectsIndependentlyAndMasterMutePreservesChannels" fullname="MenuRuntimeTests.AudioMixerBackendChangesMusicAndEffectsIndependentlyAndMasterMutePreservesChannels" methodname="AudioMixerBackendChangesMusicAndEffectsIndependentlyAndMasterMutePreservesChannels" classname="MenuRuntimeTests" runstate="Runnable" seed="2143040387" result="Passed" start-time="2026-11-06 15:28:03Z" end-time="2026-11-06 15:28:03Z" duration="0.820678" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[UINITY_AUDIO_STATE independent-channel-check masterDb=-6.02 musicDb=-80.00 sfxDb=-6.02
+UINITY_AUDIO_STATE channels-raised masterDb=-6.02 musicDb=-6.02 sfxDb=-2.50
+UINITY_AUDIO_STATE master-muted masterDb=-80.00 retainedMusicDb=-6.02 retainedSfxDb=-2.50
+UINITY_AUDIO_STATE unmuted masterDb=-6.02 musicDb=-6.02 sfxDb=-2.50
+]]></output>
+        </test-case>
+        <test-case id="1017" name="AudioValuesPreviewWithoutSavingAndCancelRestoresCommittedBackendState" fullname="MenuRuntimeTests.AudioValuesPreviewWithoutSavingAndCancelRestoresCommittedBackendState" methodname="AudioValuesPreviewWithoutSavingAndCancelRestoresCommittedBackendState" classname="MenuRuntimeTests" runstate="Runnable" seed="51996078" result="Failed" start-time="2026-11-06 15:28:03Z" end-time="2026-11-06 15:28:03Z" duration="0.018757" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[Unhandled log message: '[Error] Unable to initialize Settings: Value cannot be null.
+Parameter name: element'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+            <stack-trace><![CDATA[UiNity.MainMenuController:ShowSettings () (at ./CandidatePackage/Runtime/MainMenuController.cs:224)
+UiNity.MainMenuController/<>c__DisplayClass42_0:<ShowMainMenu>b__1 () (at ./CandidatePackage/Runtime/MainMenuController.cs:162)
+UnityEngine.UIElements.VisualElement:SendEvent (UnityEngine.UIElements.EventBase)
+MenuRuntimeTests:Submit (UnityEngine.UIElements.VisualElement) (at Assets/Tests/PlayMode/MenuRuntimeTests.cs:139)
+MenuRuntimeTests/<AudioValuesPreviewWithoutSavingAndCancelRestoresCommittedBackendState>d__26:MoveNext () (at Assets/Tests/PlayMode/MenuRuntimeTests.cs:348)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+]]></stack-trace>
+          </failure>
+          <output><![CDATA[Unable to initialize Settings: Value cannot be null.
+Parameter name: element
+]]></output>
+        </test-case>
+        <test-case id="1018" name="DisplayChangesRemainUncommittedUntilKeepAndRevertRestoresEffectiveState" fullname="MenuRuntimeTests.DisplayChangesRemainUncommittedUntilKeepAndRevertRestoresEffectiveState" methodname="DisplayChangesRemainUncommittedUntilKeepAndRevertRestoresEffectiveState" classname="MenuRuntimeTests" runstate="Runnable" seed="19168928" result="Failed" start-time="2026-11-06 15:28:03Z" end-time="2026-11-06 15:28:03Z" duration="0.004000" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[Unhandled log message: '[Error] Unable to initialize Settings: Value cannot be null.
+Parameter name: element'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+            <stack-trace><![CDATA[UiNity.MainMenuController:ShowSettings () (at ./CandidatePackage/Runtime/MainMenuController.cs:224)
+UiNity.MainMenuController/<>c__DisplayClass42_0:<ShowMainMenu>b__1 () (at ./CandidatePackage/Runtime/MainMenuController.cs:162)
+UnityEngine.UIElements.VisualElement:SendEvent (UnityEngine.UIElements.EventBase)
+MenuRuntimeTests:Submit (UnityEngine.UIElements.VisualElement) (at Assets/Tests/PlayMode/MenuRuntimeTests.cs:139)
+MenuRuntimeTests/<DisplayChangesRemainUncommittedUntilKeepAndRevertRestoresEffectiveState>d__27:MoveNext () (at Assets/Tests/PlayMode/MenuRuntimeTests.cs:398)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+]]></stack-trace>
+          </failure>
+          <output><![CDATA[Unable to initialize Settings: Value cannot be null.
+Parameter name: element
+]]></output>
+        </test-case>
+        <test-case id="1019" name="DisplayConfirmationTimeoutRevertsThroughFakeAdapter" fullname="MenuRuntimeTests.DisplayConfirmationTimeoutRevertsThroughFakeAdapter" methodname="DisplayConfirmationTimeoutRevertsThroughFakeAdapter" classname="MenuRuntimeTests" runstate="Runnable" seed="841325790" result="Passed" start-time="2026-11-06 15:28:03Z" end-time="2026-11-06 15:28:04Z" duration="0.303541" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1008" name="InitializesWithFocusedStartAndStartTransitionsToGameplay" fullname="MenuRuntimeTests.InitializesWithFocusedStartAndStartTransitionsToGameplay" methodname="InitializesWithFocusedStartAndStartTransitionsToGameplay" classname="MenuRuntimeTests" runstate="Runnable" seed="1592698047" result="Passed" start-time="2026-11-06 15:28:04Z" end-time="2026-11-06 15:28:04Z" duration="0.007439" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1013" name="InvalidMainMenuAssetIsRejectedWithDiagnostic" fullname="MenuRuntimeTests.InvalidMainMenuAssetIsRejectedWithDiagnostic" methodname="InvalidMainMenuAssetIsRejectedWithDiagnostic" classname="MenuRuntimeTests" runstate="Runnable" seed="2065126620" result="Failed" start-time="2026-11-06 15:28:04Z" end-time="2026-11-06 15:28:04Z" duration="0.004268" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[Expected log did not appear: [Error] Main menu UXML must define buttons named start, settings, and quit.]]></message>
+          </failure>
+        </test-case>
+        <test-case id="1010" name="KeyboardNavigationMovesFocusAndSubmitOpensSettings" fullname="MenuRuntimeTests.KeyboardNavigationMovesFocusAndSubmitOpensSettings" methodname="KeyboardNavigationMovesFocusAndSubmitOpensSettings" classname="MenuRuntimeTests" runstate="Runnable" seed="1134553474" result="Failed" start-time="2026-11-06 15:28:04Z" end-time="2026-11-06 15:28:04Z" duration="0.004971" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[Unhandled log message: '[Error] Unable to initialize Settings: Value cannot be null.
+Parameter name: element'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+            <stack-trace><![CDATA[UiNity.MainMenuController:ShowSettings () (at ./CandidatePackage/Runtime/MainMenuController.cs:224)
+UiNity.MainMenuController/<>c__DisplayClass42_0:<ShowMainMenu>b__1 () (at ./CandidatePackage/Runtime/MainMenuController.cs:162)
+UnityEngine.UIElements.VisualElement:SendEvent (UnityEngine.UIElements.EventBase)
+MenuRuntimeTests:Submit (UnityEngine.UIElements.VisualElement) (at Assets/Tests/PlayMode/MenuRuntimeTests.cs:139)
+MenuRuntimeTests/<KeyboardNavigationMovesFocusAndSubmitOpensSettings>d__19:MoveNext () (at Assets/Tests/PlayMode/MenuRuntimeTests.cs:221)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+]]></stack-trace>
+          </failure>
+          <output><![CDATA[Unable to initialize Settings: Value cannot be null.
+Parameter name: element
+]]></output>
+        </test-case>
+        <test-case id="1007" name="MainMenuResolvesPlaceholderAndGameReplacementWithoutChangingUxml" fullname="MenuRuntimeTests.MainMenuResolvesPlaceholderAndGameReplacementWithoutChangingUxml" methodname="MainMenuResolvesPlaceholderAndGameReplacementWithoutChangingUxml" classname="MenuRuntimeTests" runstate="Runnable" seed="1421608744" result="Passed" start-time="2026-11-06 15:28:04Z" end-time="2026-11-06 15:28:04Z" duration="0.005288" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1012" name="MissingMainMenuAssetLogsErrorWithoutThrowing" fullname="MenuRuntimeTests.MissingMainMenuAssetLogsErrorWithoutThrowing" methodname="MissingMainMenuAssetLogsErrorWithoutThrowing" classname="MenuRuntimeTests" runstate="Runnable" seed="1980133816" result="Failed" start-time="2026-11-06 15:28:04Z" end-time="2026-11-06 15:28:04Z" duration="0.003013" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[Expected log did not appear: [Error] Main menu UXML must define buttons named start, settings, and quit.]]></message>
+          </failure>
+          <output><![CDATA[Missing VisualTreeAsset for screen 'main-menu'.
+]]></output>
+        </test-case>
+        <test-case id="1014" name="MissingSettingsAssetIsReportedWithoutCrashing" fullname="MenuRuntimeTests.MissingSettingsAssetIsReportedWithoutCrashing" methodname="MissingSettingsAssetIsReportedWithoutCrashing" classname="MenuRuntimeTests" runstate="Runnable" seed="2144365494" result="Passed" start-time="2026-11-06 15:28:04Z" end-time="2026-11-06 15:28:04Z" duration="0.003063" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[Missing VisualTreeAsset for screen 'settings'.
+Settings UXML must define a button named back.
+]]></output>
+        </test-case>
+        <test-case id="1015" name="PauseSettingsBackReturnsToPauseAndResumeRestoresGameplay" fullname="MenuRuntimeTests.PauseSettingsBackReturnsToPauseAndResumeRestoresGameplay" methodname="PauseSettingsBackReturnsToPauseAndResumeRestoresGameplay" classname="MenuRuntimeTests" runstate="Runnable" seed="1223140241" result="Failed" start-time="2026-11-06 15:28:04Z" end-time="2026-11-06 15:28:04Z" duration="0.004099" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[Unhandled log message: '[Error] Unable to initialize Settings: Value cannot be null.
+Parameter name: element'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+            <stack-trace><![CDATA[UiNity.MainMenuController:ShowSettings () (at ./CandidatePackage/Runtime/MainMenuController.cs:224)
+UnityEngine.UIElements.VisualElement:SendEvent (UnityEngine.UIElements.EventBase)
+MenuRuntimeTests:Submit (UnityEngine.UIElements.VisualElement) (at Assets/Tests/PlayMode/MenuRuntimeTests.cs:139)
+MenuRuntimeTests/<PauseSettingsBackReturnsToPauseAndResumeRestoresGameplay>d__24:MoveNext () (at Assets/Tests/PlayMode/MenuRuntimeTests.cs:283)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+]]></stack-trace>
+          </failure>
+          <output><![CDATA[Unable to initialize Settings: Value cannot be null.
+Parameter name: element
+]]></output>
+        </test-case>
+        <test-case id="1011" name="QuitInvokesAdapterWithoutStoppingEditorDuringTest" fullname="MenuRuntimeTests.QuitInvokesAdapterWithoutStoppingEditorDuringTest" methodname="QuitInvokesAdapterWithoutStoppingEditorDuringTest" classname="MenuRuntimeTests" runstate="Runnable" seed="333648248" result="Passed" start-time="2026-11-06 15:28:04Z" end-time="2026-11-06 15:28:04Z" duration="0.002958" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1022" name="RepeatedPauseResumeCyclesAndReturnToMenuResetSession" fullname="MenuRuntimeTests.RepeatedPauseResumeCyclesAndReturnToMenuResetSession" methodname="RepeatedPauseResumeCyclesAndReturnToMenuResetSession" classname="MenuRuntimeTests" runstate="Runnable" seed="771731983" result="Passed" start-time="2026-11-06 15:28:04Z" end-time="2026-11-06 15:28:04Z" duration="0.007973" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1009" name="SettingsAndBackReturnToMenu" fullname="MenuRuntimeTests.SettingsAndBackReturnToMenu" methodname="SettingsAndBackReturnToMenu" classname="MenuRuntimeTests" runstate="Runnable" seed="122988556" result="Failed" start-time="2026-11-06 15:28:04Z" end-time="2026-11-06 15:28:04Z" duration="0.003276" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[Unhandled log message: '[Error] Unable to initialize Settings: Value cannot be null.
+Parameter name: element'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+            <stack-trace><![CDATA[UiNity.MainMenuController:ShowSettings () (at ./CandidatePackage/Runtime/MainMenuController.cs:224)
+UiNity.MainMenuController/<>c__DisplayClass42_0:<ShowMainMenu>b__1 () (at ./CandidatePackage/Runtime/MainMenuController.cs:162)
+UnityEngine.UIElements.VisualElement:SendEvent (UnityEngine.UIElements.EventBase)
+MenuRuntimeTests:Submit (UnityEngine.UIElements.VisualElement) (at Assets/Tests/PlayMode/MenuRuntimeTests.cs:139)
+MenuRuntimeTests/<SettingsAndBackReturnToMenu>d__18:MoveNext () (at Assets/Tests/PlayMode/MenuRuntimeTests.cs:201)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+]]></stack-trace>
+          </failure>
+          <output><![CDATA[Unable to initialize Settings: Value cannot be null.
+Parameter name: element
+]]></output>
+        </test-case>
+        <test-case id="1016" name="SettingsControlsStageApplyAndCancelCommittedValues" fullname="MenuRuntimeTests.SettingsControlsStageApplyAndCancelCommittedValues" methodname="SettingsControlsStageApplyAndCancelCommittedValues" classname="MenuRuntimeTests" runstate="Runnable" seed="1506945935" result="Failed" start-time="2026-11-06 15:28:04Z" end-time="2026-11-06 15:28:04Z" duration="0.003471" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[Unhandled log message: '[Error] Unable to initialize Settings: Value cannot be null.
+Parameter name: element'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+            <stack-trace><![CDATA[UiNity.MainMenuController:ShowSettings () (at ./CandidatePackage/Runtime/MainMenuController.cs:224)
+UiNity.MainMenuController/<>c__DisplayClass42_0:<ShowMainMenu>b__1 () (at ./CandidatePackage/Runtime/MainMenuController.cs:162)
+UnityEngine.UIElements.VisualElement:SendEvent (UnityEngine.UIElements.EventBase)
+MenuRuntimeTests:Submit (UnityEngine.UIElements.VisualElement) (at Assets/Tests/PlayMode/MenuRuntimeTests.cs:139)
+MenuRuntimeTests/<SettingsControlsStageApplyAndCancelCommittedValues>d__25:MoveNext () (at Assets/Tests/PlayMode/MenuRuntimeTests.cs:302)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+]]></stack-trace>
+          </failure>
+          <output><![CDATA[Unable to initialize Settings: Value cannot be null.
+Parameter name: element
+]]></output>
+        </test-case>
+        <test-case id="1021" name="SettingsFromPauseCancelReturnsToPauseWithoutApplyingStagedChanges" fullname="MenuRuntimeTests.SettingsFromPauseCancelReturnsToPauseWithoutApplyingStagedChanges" methodname="SettingsFromPauseCancelReturnsToPauseWithoutApplyingStagedChanges" classname="MenuRuntimeTests" runstate="Runnable" seed="1283418432" result="Failed" start-time="2026-11-06 15:28:04Z" end-time="2026-11-06 15:28:04Z" duration="0.005590" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[Unhandled log message: '[Error] Unable to initialize Settings: Value cannot be null.
+Parameter name: element'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+            <stack-trace><![CDATA[UiNity.MainMenuController:ShowSettings () (at ./CandidatePackage/Runtime/MainMenuController.cs:224)
+UnityEngine.UIElements.VisualElement:SendEvent (UnityEngine.UIElements.EventBase)
+MenuRuntimeTests:Submit (UnityEngine.UIElements.VisualElement) (at Assets/Tests/PlayMode/MenuRuntimeTests.cs:139)
+MenuRuntimeTests/<SettingsFromPauseCancelReturnsToPauseWithoutApplyingStagedChanges>d__30:MoveNext () (at Assets/Tests/PlayMode/MenuRuntimeTests.cs:490)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+]]></stack-trace>
+          </failure>
+          <output><![CDATA[Unable to initialize Settings: Value cannot be null.
+Parameter name: element
+]]></output>
+        </test-case>
+      </test-suite>
+      <test-suite type="TestFixture" id="1023" name="ReferenceSavePersistenceTests" fullname="ReferenceSavePersistenceTests" classname="ReferenceSavePersistenceTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-11-06 15:28:04Z" end-time="2026-11-06 15:28:04Z" duration="0.009470" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1024" name="ReferenceAdapterPersistsAcrossRecreationAndRejectsCorruptedFiles" fullname="ReferenceSavePersistenceTests.ReferenceAdapterPersistsAcrossRecreationAndRejectsCorruptedFiles" methodname="ReferenceAdapterPersistsAcrossRecreationAndRejectsCorruptedFiles" classname="ReferenceSavePersistenceTests" runstate="Runnable" seed="2049605637" result="Passed" start-time="2026-11-06 15:28:04Z" end-time="2026-11-06 15:28:04Z" duration="0.009118" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+      </test-suite>
+      <test-suite type="TestFixture" id="1025" name="SaveLoadRuntimeTests" fullname="SaveLoadRuntimeTests" classname="SaveLoadRuntimeTests" runstate="Runnable" testcasecount="4" result="Failed" site="Child" start-time="2026-11-06 15:28:04Z" end-time="2026-11-06 15:28:04Z" duration="0.016683" total="4" passed="1" failed="3" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-case id="1026" name="ContinueIsDisabledWithoutSaveAndLoadsNewestValidSlot" fullname="SaveLoadRuntimeTests.ContinueIsDisabledWithoutSaveAndLoadsNewestValidSlot" methodname="ContinueIsDisabledWithoutSaveAndLoadsNewestValidSlot" classname="SaveLoadRuntimeTests" runstate="Runnable" seed="1255422382" result="Passed" start-time="2026-11-06 15:28:04Z" end-time="2026-11-06 15:28:04Z" duration="0.006853" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1029" name="CorruptSlotsAreVisibleButCannotBeLoadedAndRemainReplaceable" fullname="SaveLoadRuntimeTests.CorruptSlotsAreVisibleButCannotBeLoadedAndRemainReplaceable" methodname="CorruptSlotsAreVisibleButCannotBeLoadedAndRemainReplaceable" classname="SaveLoadRuntimeTests" runstate="Runnable" seed="748011274" result="Failed" label="Error" start-time="2026-11-06 15:28:04Z" end-time="2026-11-06 15:28:04Z" duration="0.003574" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[System.ArgumentNullException : Value cannot be null.
+Parameter name: element]]></message>
+            <stack-trace><![CDATA[  at UiNity.UiArtCatalog.Bind (UnityEngine.UIElements.VisualElement element, System.String key, System.Boolean allowPlaceholderFallback) [0x00047] in ./CandidatePackage/Runtime/UiArtCatalog.cs:48 
+  at UiNity.MainMenuController.BindScreenArtwork (UnityEngine.UIElements.VisualElement root, System.String screen) [0x0037e] in ./CandidatePackage/Runtime/MainMenuController.cs:770 
+  at UiNity.MainMenuController.OpenSaveLoad (System.Boolean saving) [0x000ad] in ./CandidatePackage/Runtime/MainMenuController.cs:369 
+  at UiNity.MainMenuController+<>c__DisplayClass42_0.<ShowMainMenu>b__3 () [0x00000] in ./CandidatePackage/Runtime/MainMenuController.cs:174 
+  at UnityEngine.UIElements.Clickable.Invoke (UnityEngine.UIElements.EventBase evt) [0x00000] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Clickable.cs:306 
+  at UnityEngine.UIElements.Clickable.SimulateSingleClick (UnityEngine.UIElements.EventBase evt, System.Int32 delayMs) [0x0003b] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Clickable.cs:315 
+  at UnityEngine.UIElements.Button.OnNavigationSubmit (UnityEngine.UIElements.NavigationSubmitEvent evt) [0x00000] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/Button.cs:384 
+  at UnityEngine.UIElements.Button+Callbacks+<>c.<.cctor>b__2_0 (UnityEngine.UIElements.NavigationSubmitEvent e, UnityEngine.UIElements.Button self) [0x00000] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/Button.cs:440 
+  at UnityEngine.UIElements.EventBase`1[T].InvokeCallback[TArg] (System.Delegate userCallback, TArg& arg) [0x00000] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventBase.cs:755 
+  at UnityEngine.UIElements.EventSelfArgValue`1[TElement].Invoke (UnityEngine.UIElements.EventBase evt, UnityEngine.UIElements.EventCallbackInternal c) [0x00000] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventCallback.cs:155 
+  at UnityEngine.UIElements.EventCallbackRegistry+DynamicCallbackList.Invoke (UnityEngine.UIElements.EventBase evt, UnityEngine.UIElements.BaseVisualElementPanel panel, UnityEngine.UIElements.VisualElement target, UnityEngine.UIElements.EventCallbackRegistry registry) [0x000e0] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventCallbackRegistry.cs:379 
+  at UnityEngine.UIElements.EventDispatchUtilities.HandleEventAcrossPropagationPath (UnityEngine.UIElements.EventBase evt, UnityEngine.UIElements.BaseVisualElementPanel panel, UnityEngine.UIElements.VisualElement target, System.Boolean isCapturingTarget) [0x0012c] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventDispatchUtilities.cs:212 
+  at UnityEngine.UIElements.EventDispatchUtilities.DispatchToFocusedElementOrPanelRoot (UnityEngine.UIElements.EventBase evt, UnityEngine.UIElements.BaseVisualElementPanel panel) [0x00089] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventDispatchUtilities.cs:509 
+  at UnityEngine.UIElements.NavigationEventBase`1[T].Dispatch (UnityEngine.UIElements.BaseVisualElementPanel panel) [0x00000] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/NavigationEvents.cs:228 
+  at UnityEngine.UIElements.EventDispatcher.ProcessEvent (UnityEngine.UIElements.EventBase evt, UnityEngine.UIElements.BaseVisualElementPanel panel) [0x00060] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/EventDispatcher.cs:420 
+  at UnityEngine.UIElements.EventDispatcher.Dispatch (UnityEngine.UIElements.EventBase evt, UnityEngine.UIElements.BaseVisualElementPanel panel, UnityEngine.UIElements.DispatchMode dispatchMode) [0x0002e] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/EventDispatcher.cs:216 
+  at UnityEngine.UIElements.BaseVisualElementPanel.SendEvent (UnityEngine.UIElements.EventBase e, UnityEngine.UIElements.DispatchMode dispatchMode) [0x0002e] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Panel.cs:788 
+  at UnityEngine.UIElements.VisualElement.SendEvent (UnityEngine.UIElements.EventBase e) [0x00000] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/VisualElement.cs:2328 
+  at SaveLoadRuntimeTests.Submit (UnityEngine.UIElements.Button button) [0x0001d] in /private/var/folders/32/n05s75cn0lxfpb20vt87y_1r0000gn/T/uinity-playtest-y1pejatz/consumer/Assets/Tests/PlayMode/SaveLoadRuntimeTests.cs:101 
+  at SaveLoadRuntimeTests+<CorruptSlotsAreVisibleButCannotBeLoadedAndRemainReplaceable>d__14.MoveNext () [0x0003c] in /private/var/folders/32/n05s75cn0lxfpb20vt87y_1r0000gn/T/uinity-playtest-y1pejatz/consumer/Assets/Tests/PlayMode/SaveLoadRuntimeTests.cs:197 
+  at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in ./Library/PackageCache/com.unity.test-framework@80f691d4262b/UnityEngine.TestRunner/NUnitExtensions/Attributes/TestEnumerator.cs:52 ]]></stack-trace>
+          </failure>
+        </test-case>
+        <test-case id="1027" name="EmptySaveWritesAndOccupiedSaveRequiresConfirmOrCancel" fullname="SaveLoadRuntimeTests.EmptySaveWritesAndOccupiedSaveRequiresConfirmOrCancel" methodname="EmptySaveWritesAndOccupiedSaveRequiresConfirmOrCancel" classname="SaveLoadRuntimeTests" runstate="Runnable" seed="864078896" result="Failed" label="Error" start-time="2026-11-06 15:28:04Z" end-time="2026-11-06 15:28:04Z" duration="0.002950" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[System.ArgumentNullException : Value cannot be null.
+Parameter name: element]]></message>
+            <stack-trace><![CDATA[  at UiNity.UiArtCatalog.Bind (UnityEngine.UIElements.VisualElement element, System.String key, System.Boolean allowPlaceholderFallback) [0x00047] in ./CandidatePackage/Runtime/UiArtCatalog.cs:48 
+  at UiNity.MainMenuController.BindScreenArtwork (UnityEngine.UIElements.VisualElement root, System.String screen) [0x0037e] in ./CandidatePackage/Runtime/MainMenuController.cs:770 
+  at UiNity.MainMenuController.OpenSaveLoad (System.Boolean saving) [0x000ad] in ./CandidatePackage/Runtime/MainMenuController.cs:369 
+  at UiNity.MainMenuController.<OpenPauseMenu>b__46_0 () [0x00000] in ./CandidatePackage/Runtime/MainMenuController.cs:257 
+  at UnityEngine.UIElements.Clickable.Invoke (UnityEngine.UIElements.EventBase evt) [0x00000] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Clickable.cs:306 
+  at UnityEngine.UIElements.Clickable.SimulateSingleClick (UnityEngine.UIElements.EventBase evt, System.Int32 delayMs) [0x0003b] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Clickable.cs:315 
+  at UnityEngine.UIElements.Button.OnNavigationSubmit (UnityEngine.UIElements.NavigationSubmitEvent evt) [0x00000] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/Button.cs:384 
+  at UnityEngine.UIElements.Button+Callbacks+<>c.<.cctor>b__2_0 (UnityEngine.UIElements.NavigationSubmitEvent e, UnityEngine.UIElements.Button self) [0x00000] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/Button.cs:440 
+  at UnityEngine.UIElements.EventBase`1[T].InvokeCallback[TArg] (System.Delegate userCallback, TArg& arg) [0x00000] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventBase.cs:755 
+  at UnityEngine.UIElements.EventSelfArgValue`1[TElement].Invoke (UnityEngine.UIElements.EventBase evt, UnityEngine.UIElements.EventCallbackInternal c) [0x00000] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventCallback.cs:155 
+  at UnityEngine.UIElements.EventCallbackRegistry+DynamicCallbackList.Invoke (UnityEngine.UIElements.EventBase evt, UnityEngine.UIElements.BaseVisualElementPanel panel, UnityEngine.UIElements.VisualElement target, UnityEngine.UIElements.EventCallbackRegistry registry) [0x000e0] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventCallbackRegistry.cs:379 
+  at UnityEngine.UIElements.EventDispatchUtilities.HandleEventAcrossPropagationPath (UnityEngine.UIElements.EventBase evt, UnityEngine.UIElements.BaseVisualElementPanel panel, UnityEngine.UIElements.VisualElement target, System.Boolean isCapturingTarget) [0x0012c] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventDispatchUtilities.cs:212 
+  at UnityEngine.UIElements.EventDispatchUtilities.DispatchToFocusedElementOrPanelRoot (UnityEngine.UIElements.EventBase evt, UnityEngine.UIElements.BaseVisualElementPanel panel) [0x00089] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventDispatchUtilities.cs:509 
+  at UnityEngine.UIElements.NavigationEventBase`1[T].Dispatch (UnityEngine.UIElements.BaseVisualElementPanel panel) [0x00000] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/NavigationEvents.cs:228 
+  at UnityEngine.UIElements.EventDispatcher.ProcessEvent (UnityEngine.UIElements.EventBase evt, UnityEngine.UIElements.BaseVisualElementPanel panel) [0x00060] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/EventDispatcher.cs:420 
+  at UnityEngine.UIElements.EventDispatcher.Dispatch (UnityEngine.UIElements.EventBase evt, UnityEngine.UIElements.BaseVisualElementPanel panel, UnityEngine.UIElements.DispatchMode dispatchMode) [0x0002e] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/EventDispatcher.cs:216 
+  at UnityEngine.UIElements.BaseVisualElementPanel.SendEvent (UnityEngine.UIElements.EventBase e, UnityEngine.UIElements.DispatchMode dispatchMode) [0x0002e] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Panel.cs:788 
+  at UnityEngine.UIElements.VisualElement.SendEvent (UnityEngine.UIElements.EventBase e) [0x00000] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/VisualElement.cs:2328 
+  at SaveLoadRuntimeTests.Submit (UnityEngine.UIElements.Button button) [0x0001d] in /private/var/folders/32/n05s75cn0lxfpb20vt87y_1r0000gn/T/uinity-playtest-y1pejatz/consumer/Assets/Tests/PlayMode/SaveLoadRuntimeTests.cs:101 
+  at SaveLoadRuntimeTests+<EmptySaveWritesAndOccupiedSaveRequiresConfirmOrCancel>d__12.MoveNext () [0x00044] in /private/var/folders/32/n05s75cn0lxfpb20vt87y_1r0000gn/T/uinity-playtest-y1pejatz/consumer/Assets/Tests/PlayMode/SaveLoadRuntimeTests.cs:132 
+  at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in ./Library/PackageCache/com.unity.test-framework@80f691d4262b/UnityEngine.TestRunner/NUnitExtensions/Attributes/TestEnumerator.cs:52 ]]></stack-trace>
+          </failure>
+        </test-case>
+        <test-case id="1028" name="SaveAndLoadBackReturnToTheirOriginAndLoadFromPauseResumes" fullname="SaveLoadRuntimeTests.SaveAndLoadBackReturnToTheirOriginAndLoadFromPauseResumes" methodname="SaveAndLoadBackReturnToTheirOriginAndLoadFromPauseResumes" classname="SaveLoadRuntimeTests" runstate="Runnable" seed="1477461194" result="Failed" label="Error" start-time="2026-11-06 15:28:04Z" end-time="2026-11-06 15:28:04Z" duration="0.002881" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[System.ArgumentNullException : Value cannot be null.
+Parameter name: element]]></message>
+            <stack-trace><![CDATA[  at UiNity.UiArtCatalog.Bind (UnityEngine.UIElements.VisualElement element, System.String key, System.Boolean allowPlaceholderFallback) [0x00047] in ./CandidatePackage/Runtime/UiArtCatalog.cs:48 
+  at UiNity.MainMenuController.BindScreenArtwork (UnityEngine.UIElements.VisualElement root, System.String screen) [0x0037e] in ./CandidatePackage/Runtime/MainMenuController.cs:770 
+  at UiNity.MainMenuController.OpenSaveLoad (System.Boolean saving) [0x000ad] in ./CandidatePackage/Runtime/MainMenuController.cs:369 
+  at UiNity.MainMenuController.<OpenPauseMenu>b__46_0 () [0x00000] in ./CandidatePackage/Runtime/MainMenuController.cs:257 
+  at UnityEngine.UIElements.Clickable.Invoke (UnityEngine.UIElements.EventBase evt) [0x00000] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Clickable.cs:306 
+  at UnityEngine.UIElements.Clickable.SimulateSingleClick (UnityEngine.UIElements.EventBase evt, System.Int32 delayMs) [0x0003b] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Clickable.cs:315 
+  at UnityEngine.UIElements.Button.OnNavigationSubmit (UnityEngine.UIElements.NavigationSubmitEvent evt) [0x00000] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/Button.cs:384 
+  at UnityEngine.UIElements.Button+Callbacks+<>c.<.cctor>b__2_0 (UnityEngine.UIElements.NavigationSubmitEvent e, UnityEngine.UIElements.Button self) [0x00000] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/Button.cs:440 
+  at UnityEngine.UIElements.EventBase`1[T].InvokeCallback[TArg] (System.Delegate userCallback, TArg& arg) [0x00000] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventBase.cs:755 
+  at UnityEngine.UIElements.EventSelfArgValue`1[TElement].Invoke (UnityEngine.UIElements.EventBase evt, UnityEngine.UIElements.EventCallbackInternal c) [0x00000] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventCallback.cs:155 
+  at UnityEngine.UIElements.EventCallbackRegistry+DynamicCallbackList.Invoke (UnityEngine.UIElements.EventBase evt, UnityEngine.UIElements.BaseVisualElementPanel panel, UnityEngine.UIElements.VisualElement target, UnityEngine.UIElements.EventCallbackRegistry registry) [0x000e0] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventCallbackRegistry.cs:379 
+  at UnityEngine.UIElements.EventDispatchUtilities.HandleEventAcrossPropagationPath (UnityEngine.UIElements.EventBase evt, UnityEngine.UIElements.BaseVisualElementPanel panel, UnityEngine.UIElements.VisualElement target, System.Boolean isCapturingTarget) [0x0012c] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventDispatchUtilities.cs:212 
+  at UnityEngine.UIElements.EventDispatchUtilities.DispatchToFocusedElementOrPanelRoot (UnityEngine.UIElements.EventBase evt, UnityEngine.UIElements.BaseVisualElementPanel panel) [0x00089] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventDispatchUtilities.cs:509 
+  at UnityEngine.UIElements.NavigationEventBase`1[T].Dispatch (UnityEngine.UIElements.BaseVisualElementPanel panel) [0x00000] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/NavigationEvents.cs:228 
+  at UnityEngine.UIElements.EventDispatcher.ProcessEvent (UnityEngine.UIElements.EventBase evt, UnityEngine.UIElements.BaseVisualElementPanel panel) [0x00060] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/EventDispatcher.cs:420 
+  at UnityEngine.UIElements.EventDispatcher.Dispatch (UnityEngine.UIElements.EventBase evt, UnityEngine.UIElements.BaseVisualElementPanel panel, UnityEngine.UIElements.DispatchMode dispatchMode) [0x0002e] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/EventDispatcher.cs:216 
+  at UnityEngine.UIElements.BaseVisualElementPanel.SendEvent (UnityEngine.UIElements.EventBase e, UnityEngine.UIElements.DispatchMode dispatchMode) [0x0002e] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Panel.cs:788 
+  at UnityEngine.UIElements.VisualElement.SendEvent (UnityEngine.UIElements.EventBase e) [0x00000] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/VisualElement.cs:2328 
+  at SaveLoadRuntimeTests.Submit (UnityEngine.UIElements.Button button) [0x0001d] in /private/var/folders/32/n05s75cn0lxfpb20vt87y_1r0000gn/T/uinity-playtest-y1pejatz/consumer/Assets/Tests/PlayMode/SaveLoadRuntimeTests.cs:101 
+  at SaveLoadRuntimeTests+<SaveAndLoadBackReturnToTheirOriginAndLoadFromPauseResumes>d__13.MoveNext () [0x00044] in /private/var/folders/32/n05s75cn0lxfpb20vt87y_1r0000gn/T/uinity-playtest-y1pejatz/consumer/Assets/Tests/PlayMode/SaveLoadRuntimeTests.cs:165 
+  at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in ./Library/PackageCache/com.unity.test-framework@80f691d4262b/UnityEngine.TestRunner/NUnitExtensions/Attributes/TestEnumerator.cs:52 ]]></stack-trace>
+          </failure>
+        </test-case>
+      </test-suite>
+      <test-suite type="TestFixture" id="1030" name="UiNityInputSystemTests" fullname="UiNityInputSystemTests" classname="UiNityInputSystemTests" runstate="Runnable" testcasecount="9" result="Failed" site="Child" start-time="2026-11-06 15:28:04Z" end-time="2026-11-06 15:28:04Z" duration="0.101899" total="9" passed="5" failed="4" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-case id="1033" name="AnalogStickNavigatesAndKeyboardStillSubmitsThroughEventSystem" fullname="UiNityInputSystemTests.AnalogStickNavigatesAndKeyboardStillSubmitsThroughEventSystem" methodname="AnalogStickNavigatesAndKeyboardStillSubmitsThroughEventSystem" classname="UiNityInputSystemTests" runstate="Runnable" seed="2129824930" result="Passed" start-time="2026-11-06 15:28:04Z" end-time="2026-11-06 15:28:04Z" duration="0.027429" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1032" name="DpadMovesUpAndDownConfirmSubmitsOnceAndCancelReturnsToStart" fullname="UiNityInputSystemTests.DpadMovesUpAndDownConfirmSubmitsOnceAndCancelReturnsToStart" methodname="DpadMovesUpAndDownConfirmSubmitsOnceAndCancelReturnsToStart" classname="UiNityInputSystemTests" runstate="Runnable" seed="503751550" result="Passed" start-time="2026-11-06 15:28:04Z" end-time="2026-11-06 15:28:04Z" duration="0.013780" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1035" name="EscapeAndControllerStartTogglePauseAndResume" fullname="UiNityInputSystemTests.EscapeAndControllerStartTogglePauseAndResume" methodname="EscapeAndControllerStartTogglePauseAndResume" classname="UiNityInputSystemTests" runstate="Runnable" seed="1236673140" result="Passed" start-time="2026-11-06 15:28:04Z" end-time="2026-11-06 15:28:04Z" duration="0.007054" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1036" name="GamepadNavigatesSaveSlotsAndSubmitsASelection" fullname="UiNityInputSystemTests.GamepadNavigatesSaveSlotsAndSubmitsASelection" methodname="GamepadNavigatesSaveSlotsAndSubmitsASelection" classname="UiNityInputSystemTests" runstate="Runnable" seed="2058960746" result="Failed" start-time="2026-11-06 15:28:04Z" end-time="2026-11-06 15:28:04Z" duration="0.009167" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[Unhandled log message: '[Exception] ArgumentNullException: Value cannot be null.
+Parameter name: element'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+            <stack-trace><![CDATA[UiNity.UiArtCatalog.Bind (UnityEngine.UIElements.VisualElement element, System.String key, System.Boolean allowPlaceholderFallback) (at ./CandidatePackage/Runtime/UiArtCatalog.cs:48)
+UiNity.MainMenuController.BindScreenArtwork (UnityEngine.UIElements.VisualElement root, System.String screen) (at ./CandidatePackage/Runtime/MainMenuController.cs:770)
+UiNity.MainMenuController.OpenSaveLoad (System.Boolean saving) (at ./CandidatePackage/Runtime/MainMenuController.cs:369)
+UiNity.MainMenuController.<OpenPauseMenu>b__46_0 () (at ./CandidatePackage/Runtime/MainMenuController.cs:257)
+UnityEngine.UIElements.Clickable.Invoke (UnityEngine.UIElements.EventBase evt) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Clickable.cs:306)
+UnityEngine.UIElements.Clickable.SimulateSingleClick (UnityEngine.UIElements.EventBase evt, System.Int32 delayMs) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Clickable.cs:315)
+UnityEngine.UIElements.Button.OnNavigationSubmit (UnityEngine.UIElements.NavigationSubmitEvent evt) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/Button.cs:384)
+UnityEngine.UIElements.Button+Callbacks+<>c.<.cctor>b__2_0 (UnityEngine.UIElements.NavigationSubmitEvent e, UnityEngine.UIElements.Button self) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/Button.cs:440)
+UnityEngine.UIElements.EventBase`1[T].InvokeCallback[TArg] (System.Delegate userCallback, TArg& arg) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventBase.cs:755)
+UnityEngine.UIElements.EventSelfArgValue`1[TElement].Invoke (UnityEngine.UIElements.EventBase evt, UnityEngine.UIElements.EventCallbackInternal c) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventCallback.cs:155)
+UnityEngine.UIElements.EventCallbackRegistry+DynamicCallbackList.Invoke (UnityEngine.UIElements.EventBase evt, UnityEngine.UIElements.BaseVisualElementPanel panel, UnityEngine.UIElements.VisualElement target, UnityEngine.UIElements.EventCallbackRegistry registry) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventCallbackRegistry.cs:379)
+UnityEngine.UIElements.EventDispatchUtilities.HandleEventAcrossPropagationPath (UnityEngine.UIElements.EventBase evt, UnityEngine.UIElements.BaseVisualElementPanel panel, UnityEngine.UIElements.VisualElement target, System.Boolean isCapturingTarget) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventDispatchUtilities.cs:212)
+UnityEngine.UIElements.EventDispatchUtilities.DispatchToFocusedElementOrPanelRoot (UnityEngine.UIElements.EventBase evt, UnityEngine.UIElements.BaseVisualElementPanel panel) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventDispatchUtilities.cs:509)
+UnityEngine.UIElements.NavigationEventBase`1[T].Dispatch (UnityEngine.UIElements.BaseVisualElementPanel panel) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/NavigationEvents.cs:228)
+UnityEngine.UIElements.EventDispatcher.ProcessEvent (UnityEngine.UIElements.EventBase evt, UnityEngine.UIElements.BaseVisualElementPanel panel) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/EventDispatcher.cs:420)
+UnityEngine.UIElements.EventDispatcher.Dispatch (UnityEngine.UIElements.EventBase evt, UnityEngine.UIElements.BaseVisualElementPanel panel, UnityEngine.UIElements.DispatchMode dispatchMode) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/EventDispatcher.cs:216)
+UnityEngine.UIElements.BaseVisualElementPanel.SendEvent (UnityEngine.UIElements.EventBase e, UnityEngine.UIElements.DispatchMode dispatchMode) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Panel.cs:788)
+UnityEngine.UIElements.RuntimePanel.UnityEngine.UIElements.IRuntimePanel.SendNavigationEvent (UnityEngine.UIElements.NavigationEventType eventType, UnityEngine.UIElements.IEventHandler target, UnityEngine.UIElements.NavigationDeviceType deviceType, UnityEngine.EventModifiers modifiers, UnityEngine.Vector2 moveVector, UnityEngine.UIElements.NavigationMoveDirection moveDirection) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/GameObjects/RuntimePanel.cs:524)
+UnityEngine.UIElements.PanelEventHandler.OnSubmit (UnityEngine.EventSystems.BaseEventData eventData) (at ./Library/PackageCache/com.unity.ugui@42f0bd825000/Runtime/UGUI/EventSystem/UIElements/PanelEventHandler.cs:219)
+UnityEngine.EventSystems.ExecuteEvents.Execute (UnityEngine.EventSystems.ISubmitHandler handler, UnityEngine.EventSystems.BaseEventData eventData) (at ./Library/PackageCache/com.unity.ugui@42f0bd825000/Runtime/UGUI/EventSystem/ExecuteEvents.cs:134)
+UnityEngine.EventSystems.ExecuteEvents.Execute[T] (UnityEngine.GameObject target, UnityEngine.EventSystems.BaseEventData eventData, UnityEngine.EventSystems.ExecuteEvents+EventFunction`1[T1] functor) (at ./Library/PackageCache/com.unity.ugui@42f0bd825000/Runtime/UGUI/EventSystem/ExecuteEvents.cs:272)
+UnityEngine.EventSystems.EventSystem:Update() (at ./Library/PackageCache/com.unity.ugui@42f0bd825000/Runtime/UGUI/EventSystem/EventSystem.cs:527)
+
+]]></stack-trace>
+          </failure>
+          <output><![CDATA[ArgumentNullException: Value cannot be null.
+Parameter name: element
+UiNity.UiArtCatalog.Bind (UnityEngine.UIElements.VisualElement element, System.String key, System.Boolean allowPlaceholderFallback) (at ./CandidatePackage/Runtime/UiArtCatalog.cs:48)
+UiNity.MainMenuController.BindScreenArtwork (UnityEngine.UIElements.VisualElement root, System.String screen) (at ./CandidatePackage/Runtime/MainMenuController.cs:770)
+UiNity.MainMenuController.OpenSaveLoad (System.Boolean saving) (at ./CandidatePackage/Runtime/MainMenuController.cs:369)
+UiNity.MainMenuController.<OpenPauseMenu>b__46_0 () (at ./CandidatePackage/Runtime/MainMenuController.cs:257)
+UnityEngine.UIElements.Clickable.Invoke (UnityEngine.UIElements.EventBase evt) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Clickable.cs:306)
+UnityEngine.UIElements.Clickable.SimulateSingleClick (UnityEngine.UIElements.EventBase evt, System.Int32 delayMs) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Clickable.cs:315)
+UnityEngine.UIElements.Button.OnNavigationSubmit (UnityEngine.UIElements.NavigationSubmitEvent evt) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/Button.cs:384)
+UnityEngine.UIElements.Button+Callbacks+<>c.<.cctor>b__2_0 (UnityEngine.UIElements.NavigationSubmitEvent e, UnityEngine.UIElements.Button self) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/Button.cs:440)
+UnityEngine.UIElements.EventBase`1[T].InvokeCallback[TArg] (System.Delegate userCallback, TArg& arg) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventBase.cs:755)
+UnityEngine.UIElements.EventSelfArgValue`1[TElement].Invoke (UnityEngine.UIElements.EventBase evt, UnityEngine.UIElements.EventCallbackInternal c) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventCallback.cs:155)
+UnityEngine.UIElements.EventCallbackRegistry+DynamicCallbackList.Invoke (UnityEngine.UIElements.EventBase evt, UnityEngine.UIElements.BaseVisualElementPanel panel, UnityEngine.UIElements.VisualElement target, UnityEngine.UIElements.EventCallbackRegistry registry) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventCallbackRegistry.cs:379)
+UnityEngine.UIElements.EventDispatchUtilities.HandleEventAcrossPropagationPath (UnityEngine.UIElements.EventBase evt, UnityEngine.UIElements.BaseVisualElementPanel panel, UnityEngine.UIElements.VisualElement target, System.Boolean isCapturingTarget) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventDispatchUtilities.cs:212)
+UnityEngine.UIElements.EventDispatchUtilities.DispatchToFocusedElementOrPanelRoot (UnityEngine.UIElements.EventBase evt, UnityEngine.UIElements.BaseVisualElementPanel panel) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventDispatchUtilities.cs:509)
+UnityEngine.UIElements.NavigationEventBase`1[T].Dispatch (UnityEngine.UIElements.BaseVisualElementPanel panel) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/NavigationEvents.cs:228)
+UnityEngine.UIElements.EventDispatcher.ProcessEvent (UnityEngine.UIElements.EventBase evt, UnityEngine.UIElements.BaseVisualElementPanel panel) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/EventDispatcher.cs:420)
+UnityEngine.UIElements.EventDispatcher.Dispatch (UnityEngine.UIElements.EventBase evt, UnityEngine.UIElements.BaseVisualElementPanel panel, UnityEngine.UIElements.DispatchMode dispatchMode) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/EventDispatcher.cs:216)
+UnityEngine.UIElements.BaseVisualElementPanel.SendEvent (UnityEngine.UIElements.EventBase e, UnityEngine.UIElements.DispatchMode dispatchMode) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Panel.cs:788)
+UnityEngine.UIElements.RuntimePanel.UnityEngine.UIElements.IRuntimePanel.SendNavigationEvent (UnityEngine.UIElements.NavigationEventType eventType, UnityEngine.UIElements.IEventHandler target, UnityEngine.UIElements.NavigationDeviceType deviceType, UnityEngine.EventModifiers modifiers, UnityEngine.Vector2 moveVector, UnityEngine.UIElements.NavigationMoveDirection moveDirection) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/GameObjects/RuntimePanel.cs:524)
+UnityEngine.UIElements.PanelEventHandler.OnSubmit (UnityEngine.EventSystems.BaseEventData eventData) (at ./Library/PackageCache/com.unity.ugui@42f0bd825000/Runtime/UGUI/EventSystem/UIElements/PanelEventHandler.cs:219)
+UnityEngine.EventSystems.ExecuteEvents.Execute (UnityEngine.EventSystems.ISubmitHandler handler, UnityEngine.EventSystems.BaseEventData eventData) (at ./Library/PackageCache/com.unity.ugui@42f0bd825000/Runtime/UGUI/EventSystem/ExecuteEvents.cs:134)
+UnityEngine.EventSystems.ExecuteEvents.Execute[T] (UnityEngine.GameObject target, UnityEngine.EventSystems.BaseEventData eventData, UnityEngine.EventSystems.ExecuteEvents+EventFunction`1[T1] functor) (at ./Library/PackageCache/com.unity.ugui@42f0bd825000/Runtime/UGUI/EventSystem/ExecuteEvents.cs:272)
+UnityEngine.EventSystems.EventSystem:Update() (at ./Library/PackageCache/com.unity.ugui@42f0bd825000/Runtime/UGUI/EventSystem/EventSystem.cs:527)
+
+]]></output>
+        </test-case>
+        <test-case id="1038" name="KeyboardDownCanReachBackOnLoadScreen" fullname="UiNityInputSystemTests.KeyboardDownCanReachBackOnLoadScreen" methodname="KeyboardDownCanReachBackOnLoadScreen" classname="UiNityInputSystemTests" runstate="Runnable" seed="1245477258" result="Failed" label="Error" start-time="2026-11-06 15:28:04Z" end-time="2026-11-06 15:28:04Z" duration="0.004023" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[System.ArgumentNullException : Value cannot be null.
+Parameter name: element]]></message>
+            <stack-trace><![CDATA[  at UiNity.UiArtCatalog.Bind (UnityEngine.UIElements.VisualElement element, System.String key, System.Boolean allowPlaceholderFallback) [0x00047] in ./CandidatePackage/Runtime/UiArtCatalog.cs:48 
+  at UiNity.MainMenuController.BindScreenArtwork (UnityEngine.UIElements.VisualElement root, System.String screen) [0x0037e] in ./CandidatePackage/Runtime/MainMenuController.cs:770 
+  at UiNity.MainMenuController.OpenSaveLoad (System.Boolean saving) [0x000ad] in ./CandidatePackage/Runtime/MainMenuController.cs:369 
+  at UiNity.MainMenuController.<OpenPauseMenu>b__46_1 () [0x00000] in ./CandidatePackage/Runtime/MainMenuController.cs:262 
+  at UnityEngine.UIElements.Clickable.Invoke (UnityEngine.UIElements.EventBase evt) [0x00000] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Clickable.cs:306 
+  at UnityEngine.UIElements.Clickable.SimulateSingleClick (UnityEngine.UIElements.EventBase evt, System.Int32 delayMs) [0x0003b] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Clickable.cs:315 
+  at UnityEngine.UIElements.Button.OnNavigationSubmit (UnityEngine.UIElements.NavigationSubmitEvent evt) [0x00000] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/Button.cs:384 
+  at UnityEngine.UIElements.Button+Callbacks+<>c.<.cctor>b__2_0 (UnityEngine.UIElements.NavigationSubmitEvent e, UnityEngine.UIElements.Button self) [0x00000] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/Button.cs:440 
+  at UnityEngine.UIElements.EventBase`1[T].InvokeCallback[TArg] (System.Delegate userCallback, TArg& arg) [0x00000] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventBase.cs:755 
+  at UnityEngine.UIElements.EventSelfArgValue`1[TElement].Invoke (UnityEngine.UIElements.EventBase evt, UnityEngine.UIElements.EventCallbackInternal c) [0x00000] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventCallback.cs:155 
+  at UnityEngine.UIElements.EventCallbackRegistry+DynamicCallbackList.Invoke (UnityEngine.UIElements.EventBase evt, UnityEngine.UIElements.BaseVisualElementPanel panel, UnityEngine.UIElements.VisualElement target, UnityEngine.UIElements.EventCallbackRegistry registry) [0x000e0] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventCallbackRegistry.cs:379 
+  at UnityEngine.UIElements.EventDispatchUtilities.HandleEventAcrossPropagationPath (UnityEngine.UIElements.EventBase evt, UnityEngine.UIElements.BaseVisualElementPanel panel, UnityEngine.UIElements.VisualElement target, System.Boolean isCapturingTarget) [0x0012c] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventDispatchUtilities.cs:212 
+  at UnityEngine.UIElements.EventDispatchUtilities.DispatchToFocusedElementOrPanelRoot (UnityEngine.UIElements.EventBase evt, UnityEngine.UIElements.BaseVisualElementPanel panel) [0x00089] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventDispatchUtilities.cs:509 
+  at UnityEngine.UIElements.NavigationEventBase`1[T].Dispatch (UnityEngine.UIElements.BaseVisualElementPanel panel) [0x00000] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/NavigationEvents.cs:228 
+  at UnityEngine.UIElements.EventDispatcher.ProcessEvent (UnityEngine.UIElements.EventBase evt, UnityEngine.UIElements.BaseVisualElementPanel panel) [0x00060] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/EventDispatcher.cs:420 
+  at UnityEngine.UIElements.EventDispatcher.Dispatch (UnityEngine.UIElements.EventBase evt, UnityEngine.UIElements.BaseVisualElementPanel panel, UnityEngine.UIElements.DispatchMode dispatchMode) [0x0002e] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/EventDispatcher.cs:216 
+  at UnityEngine.UIElements.BaseVisualElementPanel.SendEvent (UnityEngine.UIElements.EventBase e, UnityEngine.UIElements.DispatchMode dispatchMode) [0x0002e] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Panel.cs:788 
+  at UnityEngine.UIElements.VisualElement.SendEvent (UnityEngine.UIElements.EventBase e) [0x00000] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/VisualElement.cs:2328 
+  at UiNityInputSystemTests+<KeyboardDownCanReachBackOnLoadScreen>d__26.MoveNext () [0x000a8] in /private/var/folders/32/n05s75cn0lxfpb20vt87y_1r0000gn/T/uinity-playtest-y1pejatz/consumer/Assets/Tests/PlayMode/UiNityInputSystemTests.cs:421 
+  at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in ./Library/PackageCache/com.unity.test-framework@80f691d4262b/UnityEngine.TestRunner/NUnitExtensions/Attributes/TestEnumerator.cs:52 ]]></stack-trace>
+          </failure>
+        </test-case>
+        <test-case id="1037" name="KeyboardDownCanReachBackOnSaveScreen" fullname="UiNityInputSystemTests.KeyboardDownCanReachBackOnSaveScreen" methodname="KeyboardDownCanReachBackOnSaveScreen" classname="UiNityInputSystemTests" runstate="Runnable" seed="1133730216" result="Failed" start-time="2026-11-06 15:28:04Z" end-time="2026-11-06 15:28:04Z" duration="0.005286" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[Unhandled log message: '[Exception] ArgumentNullException: Value cannot be null.
+Parameter name: element'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+            <stack-trace><![CDATA[UiNity.UiArtCatalog.Bind (UnityEngine.UIElements.VisualElement element, System.String key, System.Boolean allowPlaceholderFallback) (at ./CandidatePackage/Runtime/UiArtCatalog.cs:48)
+UiNity.MainMenuController.BindScreenArtwork (UnityEngine.UIElements.VisualElement root, System.String screen) (at ./CandidatePackage/Runtime/MainMenuController.cs:770)
+UiNity.MainMenuController.OpenSaveLoad (System.Boolean saving) (at ./CandidatePackage/Runtime/MainMenuController.cs:369)
+UiNity.MainMenuController.<OpenPauseMenu>b__46_0 () (at ./CandidatePackage/Runtime/MainMenuController.cs:257)
+UnityEngine.UIElements.Clickable.Invoke (UnityEngine.UIElements.EventBase evt) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Clickable.cs:306)
+UnityEngine.UIElements.Clickable.SimulateSingleClick (UnityEngine.UIElements.EventBase evt, System.Int32 delayMs) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Clickable.cs:315)
+UnityEngine.UIElements.Button.OnNavigationSubmit (UnityEngine.UIElements.NavigationSubmitEvent evt) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/Button.cs:384)
+UnityEngine.UIElements.Button+Callbacks+<>c.<.cctor>b__2_0 (UnityEngine.UIElements.NavigationSubmitEvent e, UnityEngine.UIElements.Button self) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/Button.cs:440)
+UnityEngine.UIElements.EventBase`1[T].InvokeCallback[TArg] (System.Delegate userCallback, TArg& arg) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventBase.cs:755)
+UnityEngine.UIElements.EventSelfArgValue`1[TElement].Invoke (UnityEngine.UIElements.EventBase evt, UnityEngine.UIElements.EventCallbackInternal c) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventCallback.cs:155)
+UnityEngine.UIElements.EventCallbackRegistry+DynamicCallbackList.Invoke (UnityEngine.UIElements.EventBase evt, UnityEngine.UIElements.BaseVisualElementPanel panel, UnityEngine.UIElements.VisualElement target, UnityEngine.UIElements.EventCallbackRegistry registry) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventCallbackRegistry.cs:379)
+UnityEngine.UIElements.EventDispatchUtilities.HandleEventAcrossPropagationPath (UnityEngine.UIElements.EventBase evt, UnityEngine.UIElements.BaseVisualElementPanel panel, UnityEngine.UIElements.VisualElement target, System.Boolean isCapturingTarget) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventDispatchUtilities.cs:212)
+UnityEngine.UIElements.EventDispatchUtilities.DispatchToFocusedElementOrPanelRoot (UnityEngine.UIElements.EventBase evt, UnityEngine.UIElements.BaseVisualElementPanel panel) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventDispatchUtilities.cs:509)
+UnityEngine.UIElements.NavigationEventBase`1[T].Dispatch (UnityEngine.UIElements.BaseVisualElementPanel panel) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/NavigationEvents.cs:228)
+UnityEngine.UIElements.EventDispatcher.ProcessEvent (UnityEngine.UIElements.EventBase evt, UnityEngine.UIElements.BaseVisualElementPanel panel) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/EventDispatcher.cs:420)
+UnityEngine.UIElements.EventDispatcher.Dispatch (UnityEngine.UIElements.EventBase evt, UnityEngine.UIElements.BaseVisualElementPanel panel, UnityEngine.UIElements.DispatchMode dispatchMode) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/EventDispatcher.cs:216)
+UnityEngine.UIElements.BaseVisualElementPanel.SendEvent (UnityEngine.UIElements.EventBase e, UnityEngine.UIElements.DispatchMode dispatchMode) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Panel.cs:788)
+UnityEngine.UIElements.RuntimePanel.UnityEngine.UIElements.IRuntimePanel.SendNavigationEvent (UnityEngine.UIElements.NavigationEventType eventType, UnityEngine.UIElements.IEventHandler target, UnityEngine.UIElements.NavigationDeviceType deviceType, UnityEngine.EventModifiers modifiers, UnityEngine.Vector2 moveVector, UnityEngine.UIElements.NavigationMoveDirection moveDirection) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/GameObjects/RuntimePanel.cs:524)
+UnityEngine.UIElements.PanelEventHandler.OnSubmit (UnityEngine.EventSystems.BaseEventData eventData) (at ./Library/PackageCache/com.unity.ugui@42f0bd825000/Runtime/UGUI/EventSystem/UIElements/PanelEventHandler.cs:219)
+UnityEngine.EventSystems.ExecuteEvents.Execute (UnityEngine.EventSystems.ISubmitHandler handler, UnityEngine.EventSystems.BaseEventData eventData) (at ./Library/PackageCache/com.unity.ugui@42f0bd825000/Runtime/UGUI/EventSystem/ExecuteEvents.cs:134)
+UnityEngine.EventSystems.ExecuteEvents.Execute[T] (UnityEngine.GameObject target, UnityEngine.EventSystems.BaseEventData eventData, UnityEngine.EventSystems.ExecuteEvents+EventFunction`1[T1] functor) (at ./Library/PackageCache/com.unity.ugui@42f0bd825000/Runtime/UGUI/EventSystem/ExecuteEvents.cs:272)
+UnityEngine.EventSystems.EventSystem:Update() (at ./Library/PackageCache/com.unity.ugui@42f0bd825000/Runtime/UGUI/EventSystem/EventSystem.cs:527)
+
+]]></stack-trace>
+          </failure>
+          <output><![CDATA[ArgumentNullException: Value cannot be null.
+Parameter name: element
+UiNity.UiArtCatalog.Bind (UnityEngine.UIElements.VisualElement element, System.String key, System.Boolean allowPlaceholderFallback) (at ./CandidatePackage/Runtime/UiArtCatalog.cs:48)
+UiNity.MainMenuController.BindScreenArtwork (UnityEngine.UIElements.VisualElement root, System.String screen) (at ./CandidatePackage/Runtime/MainMenuController.cs:770)
+UiNity.MainMenuController.OpenSaveLoad (System.Boolean saving) (at ./CandidatePackage/Runtime/MainMenuController.cs:369)
+UiNity.MainMenuController.<OpenPauseMenu>b__46_0 () (at ./CandidatePackage/Runtime/MainMenuController.cs:257)
+UnityEngine.UIElements.Clickable.Invoke (UnityEngine.UIElements.EventBase evt) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Clickable.cs:306)
+UnityEngine.UIElements.Clickable.SimulateSingleClick (UnityEngine.UIElements.EventBase evt, System.Int32 delayMs) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Clickable.cs:315)
+UnityEngine.UIElements.Button.OnNavigationSubmit (UnityEngine.UIElements.NavigationSubmitEvent evt) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/Button.cs:384)
+UnityEngine.UIElements.Button+Callbacks+<>c.<.cctor>b__2_0 (UnityEngine.UIElements.NavigationSubmitEvent e, UnityEngine.UIElements.Button self) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/Button.cs:440)
+UnityEngine.UIElements.EventBase`1[T].InvokeCallback[TArg] (System.Delegate userCallback, TArg& arg) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventBase.cs:755)
+UnityEngine.UIElements.EventSelfArgValue`1[TElement].Invoke (UnityEngine.UIElements.EventBase evt, UnityEngine.UIElements.EventCallbackInternal c) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventCallback.cs:155)
+UnityEngine.UIElements.EventCallbackRegistry+DynamicCallbackList.Invoke (UnityEngine.UIElements.EventBase evt, UnityEngine.UIElements.BaseVisualElementPanel panel, UnityEngine.UIElements.VisualElement target, UnityEngine.UIElements.EventCallbackRegistry registry) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventCallbackRegistry.cs:379)
+UnityEngine.UIElements.EventDispatchUtilities.HandleEventAcrossPropagationPath (UnityEngine.UIElements.EventBase evt, UnityEngine.UIElements.BaseVisualElementPanel panel, UnityEngine.UIElements.VisualElement target, System.Boolean isCapturingTarget) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventDispatchUtilities.cs:212)
+UnityEngine.UIElements.EventDispatchUtilities.DispatchToFocusedElementOrPanelRoot (UnityEngine.UIElements.EventBase evt, UnityEngine.UIElements.BaseVisualElementPanel panel) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventDispatchUtilities.cs:509)
+UnityEngine.UIElements.NavigationEventBase`1[T].Dispatch (UnityEngine.UIElements.BaseVisualElementPanel panel) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/NavigationEvents.cs:228)
+UnityEngine.UIElements.EventDispatcher.ProcessEvent (UnityEngine.UIElements.EventBase evt, UnityEngine.UIElements.BaseVisualElementPanel panel) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/EventDispatcher.cs:420)
+UnityEngine.UIElements.EventDispatcher.Dispatch (UnityEngine.UIElements.EventBase evt, UnityEngine.UIElements.BaseVisualElementPanel panel, UnityEngine.UIElements.DispatchMode dispatchMode) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/EventDispatcher.cs:216)
+UnityEngine.UIElements.BaseVisualElementPanel.SendEvent (UnityEngine.UIElements.EventBase e, UnityEngine.UIElements.DispatchMode dispatchMode) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Panel.cs:788)
+UnityEngine.UIElements.RuntimePanel.UnityEngine.UIElements.IRuntimePanel.SendNavigationEvent (UnityEngine.UIElements.NavigationEventType eventType, UnityEngine.UIElements.IEventHandler target, UnityEngine.UIElements.NavigationDeviceType deviceType, UnityEngine.EventModifiers modifiers, UnityEngine.Vector2 moveVector, UnityEngine.UIElements.NavigationMoveDirection moveDirection) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/GameObjects/RuntimePanel.cs:524)
+UnityEngine.UIElements.PanelEventHandler.OnSubmit (UnityEngine.EventSystems.BaseEventData eventData) (at ./Library/PackageCache/com.unity.ugui@42f0bd825000/Runtime/UGUI/EventSystem/UIElements/PanelEventHandler.cs:219)
+UnityEngine.EventSystems.ExecuteEvents.Execute (UnityEngine.EventSystems.ISubmitHandler handler, UnityEngine.EventSystems.BaseEventData eventData) (at ./Library/PackageCache/com.unity.ugui@42f0bd825000/Runtime/UGUI/EventSystem/ExecuteEvents.cs:134)
+UnityEngine.EventSystems.ExecuteEvents.Execute[T] (UnityEngine.GameObject target, UnityEngine.EventSystems.BaseEventData eventData, UnityEngine.EventSystems.ExecuteEvents+EventFunction`1[T1] functor) (at ./Library/PackageCache/com.unity.ugui@42f0bd825000/Runtime/UGUI/EventSystem/ExecuteEvents.cs:272)
+UnityEngine.EventSystems.EventSystem:Update() (at ./Library/PackageCache/com.unity.ugui@42f0bd825000/Runtime/UGUI/EventSystem/EventSystem.cs:527)
+
+]]></output>
+        </test-case>
+        <test-case id="1039" name="OverwriteDialogKeepsKeyboardFocusInsideUntilChoice" fullname="UiNityInputSystemTests.OverwriteDialogKeepsKeyboardFocusInsideUntilChoice" methodname="OverwriteDialogKeepsKeyboardFocusInsideUntilChoice" classname="UiNityInputSystemTests" runstate="Runnable" seed="1098359100" result="Failed" label="Error" start-time="2026-11-06 15:28:04Z" end-time="2026-11-06 15:28:04Z" duration="0.006159" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[System.ArgumentNullException : Value cannot be null.
+Parameter name: element]]></message>
+            <stack-trace><![CDATA[  at UiNity.UiArtCatalog.Bind (UnityEngine.UIElements.VisualElement element, System.String key, System.Boolean allowPlaceholderFallback) [0x00047] in ./CandidatePackage/Runtime/UiArtCatalog.cs:48 
+  at UiNity.MainMenuController.BindScreenArtwork (UnityEngine.UIElements.VisualElement root, System.String screen) [0x0037e] in ./CandidatePackage/Runtime/MainMenuController.cs:770 
+  at UiNity.MainMenuController.OpenSaveLoad (System.Boolean saving) [0x000ad] in ./CandidatePackage/Runtime/MainMenuController.cs:369 
+  at UiNity.MainMenuController.<OpenPauseMenu>b__46_0 () [0x00000] in ./CandidatePackage/Runtime/MainMenuController.cs:257 
+  at UnityEngine.UIElements.Clickable.Invoke (UnityEngine.UIElements.EventBase evt) [0x00000] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Clickable.cs:306 
+  at UnityEngine.UIElements.Clickable.SimulateSingleClick (UnityEngine.UIElements.EventBase evt, System.Int32 delayMs) [0x0003b] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Clickable.cs:315 
+  at UnityEngine.UIElements.Button.OnNavigationSubmit (UnityEngine.UIElements.NavigationSubmitEvent evt) [0x00000] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/Button.cs:384 
+  at UnityEngine.UIElements.Button+Callbacks+<>c.<.cctor>b__2_0 (UnityEngine.UIElements.NavigationSubmitEvent e, UnityEngine.UIElements.Button self) [0x00000] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/Button.cs:440 
+  at UnityEngine.UIElements.EventBase`1[T].InvokeCallback[TArg] (System.Delegate userCallback, TArg& arg) [0x00000] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventBase.cs:755 
+  at UnityEngine.UIElements.EventSelfArgValue`1[TElement].Invoke (UnityEngine.UIElements.EventBase evt, UnityEngine.UIElements.EventCallbackInternal c) [0x00000] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventCallback.cs:155 
+  at UnityEngine.UIElements.EventCallbackRegistry+DynamicCallbackList.Invoke (UnityEngine.UIElements.EventBase evt, UnityEngine.UIElements.BaseVisualElementPanel panel, UnityEngine.UIElements.VisualElement target, UnityEngine.UIElements.EventCallbackRegistry registry) [0x000e0] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventCallbackRegistry.cs:379 
+  at UnityEngine.UIElements.EventDispatchUtilities.HandleEventAcrossPropagationPath (UnityEngine.UIElements.EventBase evt, UnityEngine.UIElements.BaseVisualElementPanel panel, UnityEngine.UIElements.VisualElement target, System.Boolean isCapturingTarget) [0x0012c] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventDispatchUtilities.cs:212 
+  at UnityEngine.UIElements.EventDispatchUtilities.DispatchToFocusedElementOrPanelRoot (UnityEngine.UIElements.EventBase evt, UnityEngine.UIElements.BaseVisualElementPanel panel) [0x00089] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventDispatchUtilities.cs:509 
+  at UnityEngine.UIElements.NavigationEventBase`1[T].Dispatch (UnityEngine.UIElements.BaseVisualElementPanel panel) [0x00000] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/NavigationEvents.cs:228 
+  at UnityEngine.UIElements.EventDispatcher.ProcessEvent (UnityEngine.UIElements.EventBase evt, UnityEngine.UIElements.BaseVisualElementPanel panel) [0x00060] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/EventDispatcher.cs:420 
+  at UnityEngine.UIElements.EventDispatcher.Dispatch (UnityEngine.UIElements.EventBase evt, UnityEngine.UIElements.BaseVisualElementPanel panel, UnityEngine.UIElements.DispatchMode dispatchMode) [0x0002e] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/EventDispatcher.cs:216 
+  at UnityEngine.UIElements.BaseVisualElementPanel.SendEvent (UnityEngine.UIElements.EventBase e, UnityEngine.UIElements.DispatchMode dispatchMode) [0x0002e] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Panel.cs:788 
+  at UnityEngine.UIElements.VisualElement.SendEvent (UnityEngine.UIElements.EventBase e) [0x00000] in /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/VisualElement.cs:2328 
+  at UiNityInputSystemTests+<OverwriteDialogKeepsKeyboardFocusInsideUntilChoice>d__27.MoveNext () [0x000b3] in /private/var/folders/32/n05s75cn0lxfpb20vt87y_1r0000gn/T/uinity-playtest-y1pejatz/consumer/Assets/Tests/PlayMode/UiNityInputSystemTests.cs:445 
+  at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in ./Library/PackageCache/com.unity.test-framework@80f691d4262b/UnityEngine.TestRunner/NUnitExtensions/Attributes/TestEnumerator.cs:52 ]]></stack-trace>
+          </failure>
+        </test-case>
+        <test-case id="1031" name="ReferenceGameplayStopsMovementWhilePausedAndRestoresPriorTimeScale" fullname="UiNityInputSystemTests.ReferenceGameplayStopsMovementWhilePausedAndRestoresPriorTimeScale" methodname="ReferenceGameplayStopsMovementWhilePausedAndRestoresPriorTimeScale" classname="UiNityInputSystemTests" runstate="Runnable" seed="772030160" result="Passed" start-time="2026-11-06 15:28:04Z" end-time="2026-11-06 15:28:04Z" duration="0.005737" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1034" name="VirtualMouseHoverAndClickReachUiToolkitThroughInputModule" fullname="UiNityInputSystemTests.VirtualMouseHoverAndClickReachUiToolkitThroughInputModule" methodname="VirtualMouseHoverAndClickReachUiToolkitThroughInputModule" classname="UiNityInputSystemTests" runstate="Runnable" seed="944332698" result="Passed" start-time="2026-11-06 15:28:04Z" end-time="2026-11-06 15:28:04Z" duration="0.020613" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[Saving results to: /Users/air/Documents/code/groundplay/uinity/evidence/playtest/20261106-102726-consumer-playmode.xml
+]]></output>
+        </test-case>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

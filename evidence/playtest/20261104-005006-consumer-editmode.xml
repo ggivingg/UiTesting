@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="4" result="Passed" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-04 05:50:33Z" end-time="2026-11-04 05:50:33Z" duration="0.1069885">
+  <test-suite type="TestSuite" id="1000" name="clean-consumer" fullname="clean-consumer" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-04 05:50:33Z" end-time="2026-11-04 05:50:33Z" duration="0.106989" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1006" name="UiNity.EditModeTests.dll" fullname="/private/var/folders/32/n05s75cn0lxfpb20vt87y_1r0000gn/T/uinity-playtest-uo0vts5_/consumer/Library/ScriptAssemblies/UiNity.EditModeTests.dll" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-04 05:50:33Z" end-time="2026-11-04 05:50:33Z" duration="0.102016" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="88157" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestFixture" id="1001" name="MenuAssetTests" fullname="MenuAssetTests" classname="MenuAssetTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-04 05:50:33Z" end-time="2026-11-04 05:50:33Z" duration="0.101339" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1002" name="GeneratedUxmlAndUssLoadAndBindExpectedControls" fullname="MenuAssetTests.GeneratedUxmlAndUssLoadAndBindExpectedControls" methodname="GeneratedUxmlAndUssLoadAndBindExpectedControls" classname="MenuAssetTests" runstate="Runnable" seed="653832137" result="Passed" start-time="2026-11-04 05:50:33Z" end-time="2026-11-04 05:50:33Z" duration="0.042745" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1003" name="PackageScreensLoad" fullname="MenuAssetTests.PackageScreensLoad" methodname="PackageScreensLoad" classname="MenuAssetTests" runstate="Runnable" seed="492786133" result="Passed" start-time="2026-11-04 05:50:33Z" end-time="2026-11-04 05:50:33Z" duration="0.000593" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1005" name="ReferenceSceneWiresGeneratedAndPackageAssets" fullname="MenuAssetTests.ReferenceSceneWiresGeneratedAndPackageAssets" methodname="ReferenceSceneWiresGeneratedAndPackageAssets" classname="MenuAssetTests" runstate="Runnable" seed="1226222094" result="Passed" start-time="2026-11-04 05:50:33Z" end-time="2026-11-04 05:50:33Z" duration="0.049179" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1004" name="RuntimeControllerTypeResolves" fullname="MenuAssetTests.RuntimeControllerTypeResolves" methodname="RuntimeControllerTypeResolves" classname="MenuAssetTests" runstate="Runnable" seed="74440835" result="Passed" start-time="2026-11-04 05:50:33Z" end-time="2026-11-04 05:50:33Z" duration="0.001746" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[Saving results to: /Users/air/Documents/code/groundplay/uinity/evidence/playtest/20261104-005006-consumer-editmode.xml
+]]></output>
+        </test-case>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

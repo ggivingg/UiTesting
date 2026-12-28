@@ -1,0 +1,29 @@
+{
+  "unity_executable": "/Applications/Unity/Hub/Editor/6000.6.5f1/Unity.app/Contents/MacOS/Unity",
+  "unity_version": "6000.6.5f1",
+  "source_projects": {
+    "reference": "examples/main-menu",
+    "consumer": "evidence/clean-consumer"
+  },
+  "isolation": "temporary copies without Library, Temp, Logs, obj, UserSettings or .git; the reference copy uses a copied candidate package",
+  "results": [
+    {
+      "suite": "python",
+      "exit_code": 0,
+      "passed": 18,
+      "failed": 0
+    },
+    {
+      "suite": "generation",
+      "exit_code": 0,
+      "passed": null,
+      "failed": null
+    },
+    {
+      "suite": "reference-editmode",
+      "exit_code": 0,
+      "passed": 4,
+      "failed": 0
+    }
+  ]
+}

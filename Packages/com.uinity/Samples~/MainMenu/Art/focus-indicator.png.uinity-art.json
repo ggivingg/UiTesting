@@ -1,0 +1,17 @@
+{
+  "generator": "0.8.0-candidate.3",
+  "asset_id": "UI-017",
+  "semantic_key": "focus.indicator",
+  "input_hash": "711e7df240df12c2b8dfd1364c21d76bc080ba50f87c48320a2c952e0071f6b6",
+  "output_hash": "f5fbd7b9d158d55c6e7e564e3be24dc845f2af477c9dfc3ce470adf178f83ae3",
+  "status": "placeholder",
+  "art_mode": "illustrated",
+  "filtering": "bilinear",
+  "alpha": "required",
+  "nine_slice": [
+    24,
+    24,
+    24,
+    24
+  ]
+}

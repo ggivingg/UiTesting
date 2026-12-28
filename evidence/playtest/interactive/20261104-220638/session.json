@@ -1,0 +1,18 @@
+{
+  "status": "launched; manual interaction pending",
+  "unity_version": "6000.6.5f1",
+  "unity_executable": "/Applications/Unity/Hub/Editor/6000.6.5f1/Unity.app/Contents/MacOS/Unity",
+  "build_exit_code": 0,
+  "build_log": "/Users/air/Documents/code/groundplay/uinity/evidence/playtest/interactive/20261104-220638/unity-build.log",
+  "player": "/Users/air/Documents/code/groundplay/uinity/evidence/playtest/interactive/20261104-220638/uiNity Playtest.app",
+  "open_exit_code": 0,
+  "manual_checks": [
+    "Open Settings from the Main Menu; change Show Debug Grid, Cube Movement Speed, and Cube Color; Apply",
+    "Start Game and verify the grid, movement speed, and cube color reflect applied values",
+    "Open Pause, then Settings; change values and Cancel; verify Pause remains open and committed values remain active",
+    "Restore Defaults and Apply; verify default values take effect",
+    "Save gameplay, quit completely, relaunch, and confirm settings persist independently of gameplay saves",
+    "Use keyboard and pointer for all actions; verify Main Menu, Pause, Save/Load, and HUD still work",
+    "Quit closes the player"
+  ]
+}

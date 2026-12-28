@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="7" result="Passed" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-04 02:11:17Z" end-time="2026-11-04 02:11:18Z" duration="0.2622276">
+  <test-suite type="TestSuite" id="1011" name="main-menu" fullname="main-menu" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-11-04 02:11:17Z" end-time="2026-11-04 02:11:18Z" duration="0.262228" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1009" name="UiNity.PlayModeTests.dll" fullname="/Users/air/Documents/code/groundplay/uinity/examples/main-menu/Library/ScriptAssemblies/UiNity.PlayModeTests.dll" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-11-04 02:11:17Z" end-time="2026-11-04 02:11:18Z" duration="0.256914" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="75835" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestFixture" id="1001" name="MenuRuntimeTests" fullname="MenuRuntimeTests" classname="MenuRuntimeTests" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-11-04 02:11:17Z" end-time="2026-11-04 02:11:18Z" duration="0.256266" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1002" name="InitializesWithFocusedStartAndStartTransitionsToGameplay" fullname="MenuRuntimeTests.InitializesWithFocusedStartAndStartTransitionsToGameplay" methodname="InitializesWithFocusedStartAndStartTransitionsToGameplay" classname="MenuRuntimeTests" runstate="Runnable" seed="865183378" result="Passed" start-time="2026-11-04 02:11:17Z" end-time="2026-11-04 02:11:18Z" duration="0.217412" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1007" name="InvalidMainMenuAssetIsRejectedWithDiagnostic" fullname="MenuRuntimeTests.InvalidMainMenuAssetIsRejectedWithDiagnostic" methodname="InvalidMainMenuAssetIsRejectedWithDiagnostic" classname="MenuRuntimeTests" runstate="Runnable" seed="1411460114" result="Passed" start-time="2026-11-04 02:11:18Z" end-time="2026-11-04 02:11:18Z" duration="0.007507" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[Main menu UXML must define buttons named start, settings, and quit.
+]]></output>
+        </test-case>
+        <test-case id="1004" name="KeyboardNavigationMovesFocusAndSubmitOpensSettings" fullname="MenuRuntimeTests.KeyboardNavigationMovesFocusAndSubmitOpensSettings" methodname="KeyboardNavigationMovesFocusAndSubmitOpensSettings" classname="MenuRuntimeTests" runstate="Runnable" seed="703841561" result="Passed" start-time="2026-11-04 02:11:18Z" end-time="2026-11-04 02:11:18Z" duration="0.007010" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1006" name="MissingMainMenuAssetLogsErrorWithoutThrowing" fullname="MenuRuntimeTests.MissingMainMenuAssetLogsErrorWithoutThrowing" methodname="MissingMainMenuAssetLogsErrorWithoutThrowing" classname="MenuRuntimeTests" runstate="Runnable" seed="715527050" result="Passed" start-time="2026-11-04 02:11:18Z" end-time="2026-11-04 02:11:18Z" duration="0.003155" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[Missing VisualTreeAsset for screen 'main-menu'.
+Main menu UXML must define buttons named start, settings, and quit.
+]]></output>
+        </test-case>
+        <test-case id="1008" name="MissingSettingsAssetIsReportedWithoutCrashing" fullname="MenuRuntimeTests.MissingSettingsAssetIsReportedWithoutCrashing" methodname="MissingSettingsAssetIsReportedWithoutCrashing" classname="MenuRuntimeTests" runstate="Runnable" seed="21910086" result="Passed" start-time="2026-11-04 02:11:18Z" end-time="2026-11-04 02:11:18Z" duration="0.003163" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[Missing VisualTreeAsset for screen 'settings'.
+Settings UXML must define a button named back.
+]]></output>
+        </test-case>
+        <test-case id="1005" name="QuitInvokesAdapterWithoutStoppingEditorDuringTest" fullname="MenuRuntimeTests.QuitInvokesAdapterWithoutStoppingEditorDuringTest" methodname="QuitInvokesAdapterWithoutStoppingEditorDuringTest" classname="MenuRuntimeTests" runstate="Runnable" seed="107449720" result="Passed" start-time="2026-11-04 02:11:18Z" end-time="2026-11-04 02:11:18Z" duration="0.004768" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1003" name="SettingsAndBackReturnToMenu" fullname="MenuRuntimeTests.SettingsAndBackReturnToMenu" methodname="SettingsAndBackReturnToMenu" classname="MenuRuntimeTests" runstate="Runnable" seed="591717192" result="Passed" start-time="2026-11-04 02:11:18Z" end-time="2026-11-04 02:11:18Z" duration="0.004693" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[Saving results to: evidence/playmode-results.xml
+]]></output>
+        </test-case>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

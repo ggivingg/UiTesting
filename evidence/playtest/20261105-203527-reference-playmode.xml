@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="32" result="Passed" total="32" passed="32" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-06 01:36:11Z" end-time="2026-11-06 01:36:13Z" duration="2.5863989">
+  <test-suite type="TestSuite" id="1042" name="main-menu" fullname="main-menu" runstate="Runnable" testcasecount="32" result="Passed" start-time="2026-11-06 01:36:11Z" end-time="2026-11-06 01:36:13Z" duration="2.586399" total="32" passed="32" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1039" name="UiNity.PlayModeTests.dll" fullname="/private/var/folders/32/n05s75cn0lxfpb20vt87y_1r0000gn/T/uinity-playtest-4yusaxvu/reference/Library/ScriptAssemblies/UiNity.PlayModeTests.dll" runstate="Runnable" testcasecount="32" result="Passed" start-time="2026-11-06 01:36:11Z" end-time="2026-11-06 01:36:13Z" duration="2.581565" total="32" passed="32" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="82314" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestFixture" id="1004" name="GameplayHudRuntimeTests" fullname="GameplayHudRuntimeTests" classname="GameplayHudRuntimeTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-11-06 01:36:11Z" end-time="2026-11-06 01:36:11Z" duration="0.270905" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1005" name="LiveChangesAreRenderedAndPauseResumeReusesOneReadOnlyHud" fullname="GameplayHudRuntimeTests.LiveChangesAreRenderedAndPauseResumeReusesOneReadOnlyHud" methodname="LiveChangesAreRenderedAndPauseResumeReusesOneReadOnlyHud" classname="GameplayHudRuntimeTests" runstate="Runnable" seed="1211091404" result="Passed" start-time="2026-11-06 01:36:11Z" end-time="2026-11-06 01:36:11Z" duration="0.264443" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[No Theme Style Sheet set to PanelSettings , UI will not render properly
+]]></output>
+        </test-case>
+      </test-suite>
+      <test-suite type="TestFixture" id="1001" name="GameplayHudTests" fullname="GameplayHudTests" classname="GameplayHudTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-11-06 01:36:11Z" end-time="2026-11-06 01:36:11Z" duration="0.002149" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1003" name="AdapterPublishesChangedSnapshots" fullname="GameplayHudTests.AdapterPublishesChangedSnapshots" methodname="AdapterPublishesChangedSnapshots" classname="GameplayHudTests" runstate="Runnable" seed="1423262363" result="Passed" start-time="2026-11-06 01:36:11Z" end-time="2026-11-06 01:36:11Z" duration="0.001152" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1002" name="StateClampsValuesAndCarriesLivePresentationFields" fullname="GameplayHudTests.StateClampsValuesAndCarriesLivePresentationFields" methodname="StateClampsValuesAndCarriesLivePresentationFields" classname="GameplayHudTests" runstate="Runnable" seed="753054657" result="Passed" start-time="2026-11-06 01:36:11Z" end-time="2026-11-06 01:36:11Z" duration="0.000378" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+      </test-suite>
+      <test-suite type="TestFixture" id="1006" name="MenuRuntimeTests" fullname="MenuRuntimeTests" classname="MenuRuntimeTests" runstate="Runnable" testcasecount="15" result="Passed" start-time="2026-11-06 01:36:11Z" end-time="2026-11-06 01:36:13Z" duration="2.093326" total="15" passed="15" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1019" name="AudioMixerBackendChangesMusicAndEffectsIndependentlyAndMasterMutePreservesChannels" fullname="MenuRuntimeTests.AudioMixerBackendChangesMusicAndEffectsIndependentlyAndMasterMutePreservesChannels" methodname="AudioMixerBackendChangesMusicAndEffectsIndependentlyAndMasterMutePreservesChannels" classname="MenuRuntimeTests" runstate="Runnable" seed="617944150" result="Passed" start-time="2026-11-06 01:36:11Z" end-time="2026-11-06 01:36:12Z" duration="0.828170" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[UINITY_AUDIO_STATE independent-channel-check masterDb=-6.02 musicDb=-80.00 sfxDb=-6.02
+UINITY_AUDIO_STATE channels-raised masterDb=-6.02 musicDb=-6.02 sfxDb=-2.50
+UINITY_AUDIO_STATE master-muted masterDb=-80.00 retainedMusicDb=-6.02 retainedSfxDb=-2.50
+UINITY_AUDIO_STATE unmuted masterDb=-6.02 musicDb=-6.02 sfxDb=-2.50
+]]></output>
+        </test-case>
+        <test-case id="1016" name="AudioValuesPreviewWithoutSavingAndCancelRestoresCommittedBackendState" fullname="MenuRuntimeTests.AudioValuesPreviewWithoutSavingAndCancelRestoresCommittedBackendState" methodname="AudioValuesPreviewWithoutSavingAndCancelRestoresCommittedBackendState" classname="MenuRuntimeTests" runstate="Runnable" seed="1768945291" result="Passed" start-time="2026-11-06 01:36:12Z" end-time="2026-11-06 01:36:12Z" duration="0.058688" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1017" name="DisplayChangesRemainUncommittedUntilKeepAndRevertRestoresEffectiveState" fullname="MenuRuntimeTests.DisplayChangesRemainUncommittedUntilKeepAndRevertRestoresEffectiveState" methodname="DisplayChangesRemainUncommittedUntilKeepAndRevertRestoresEffectiveState" classname="MenuRuntimeTests" runstate="Runnable" seed="376339284" result="Passed" start-time="2026-11-06 01:36:12Z" end-time="2026-11-06 01:36:12Z" duration="0.814211" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1018" name="DisplayConfirmationTimeoutRevertsThroughFakeAdapter" fullname="MenuRuntimeTests.DisplayConfirmationTimeoutRevertsThroughFakeAdapter" methodname="DisplayConfirmationTimeoutRevertsThroughFakeAdapter" classname="MenuRuntimeTests" runstate="Runnable" seed="167823500" result="Passed" start-time="2026-11-06 01:36:12Z" end-time="2026-11-06 01:36:13Z" duration="0.304137" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1007" name="InitializesWithFocusedStartAndStartTransitionsToGameplay" fullname="MenuRuntimeTests.InitializesWithFocusedStartAndStartTransitionsToGameplay" methodname="InitializesWithFocusedStartAndStartTransitionsToGameplay" classname="MenuRuntimeTests" runstate="Runnable" seed="1694843791" result="Passed" start-time="2026-11-06 01:36:13Z" end-time="2026-11-06 01:36:13Z" duration="0.004251" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1012" name="InvalidMainMenuAssetIsRejectedWithDiagnostic" fullname="MenuRuntimeTests.InvalidMainMenuAssetIsRejectedWithDiagnostic" methodname="InvalidMainMenuAssetIsRejectedWithDiagnostic" classname="MenuRuntimeTests" runstate="Runnable" seed="1938209681" result="Passed" start-time="2026-11-06 01:36:13Z" end-time="2026-11-06 01:36:13Z" duration="0.008961" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[Main menu UXML must define buttons named start, settings, and quit.
+]]></output>
+        </test-case>
+        <test-case id="1009" name="KeyboardNavigationMovesFocusAndSubmitOpensSettings" fullname="MenuRuntimeTests.KeyboardNavigationMovesFocusAndSubmitOpensSettings" methodname="KeyboardNavigationMovesFocusAndSubmitOpensSettings" classname="MenuRuntimeTests" runstate="Runnable" seed="1236259121" result="Passed" start-time="2026-11-06 01:36:13Z" end-time="2026-11-06 01:36:13Z" duration="0.008261" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1011" name="MissingMainMenuAssetLogsErrorWithoutThrowing" fullname="MenuRuntimeTests.MissingMainMenuAssetLogsErrorWithoutThrowing" methodname="MissingMainMenuAssetLogsErrorWithoutThrowing" classname="MenuRuntimeTests" runstate="Runnable" seed="459358852" result="Passed" start-time="2026-11-06 01:36:13Z" end-time="2026-11-06 01:36:13Z" duration="0.003634" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[Missing VisualTreeAsset for screen 'main-menu'.
+Main menu UXML must define buttons named start, settings, and quit.
+]]></output>
+        </test-case>
+        <test-case id="1013" name="MissingSettingsAssetIsReportedWithoutCrashing" fullname="MenuRuntimeTests.MissingSettingsAssetIsReportedWithoutCrashing" methodname="MissingSettingsAssetIsReportedWithoutCrashing" classname="MenuRuntimeTests" runstate="Runnable" seed="447408432" result="Passed" start-time="2026-11-06 01:36:13Z" end-time="2026-11-06 01:36:13Z" duration="0.003782" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[Missing VisualTreeAsset for screen 'settings'.
+Settings UXML must define a button named back.
+]]></output>
+        </test-case>
+        <test-case id="1014" name="PauseSettingsBackReturnsToPauseAndResumeRestoresGameplay" fullname="MenuRuntimeTests.PauseSettingsBackReturnsToPauseAndResumeRestoresGameplay" methodname="PauseSettingsBackReturnsToPauseAndResumeRestoresGameplay" classname="MenuRuntimeTests" runstate="Runnable" seed="1325866581" result="Passed" start-time="2026-11-06 01:36:13Z" end-time="2026-11-06 01:36:13Z" duration="0.012480" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1010" name="QuitInvokesAdapterWithoutStoppingEditorDuringTest" fullname="MenuRuntimeTests.QuitInvokesAdapterWithoutStoppingEditorDuringTest" methodname="QuitInvokesAdapterWithoutStoppingEditorDuringTest" classname="MenuRuntimeTests" runstate="Runnable" seed="2020231941" result="Passed" start-time="2026-11-06 01:36:13Z" end-time="2026-11-06 01:36:13Z" duration="0.003512" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1021" name="RepeatedPauseResumeCyclesAndReturnToMenuResetSession" fullname="MenuRuntimeTests.RepeatedPauseResumeCyclesAndReturnToMenuResetSession" methodname="RepeatedPauseResumeCyclesAndReturnToMenuResetSession" classname="MenuRuntimeTests" runstate="Runnable" seed="784469465" result="Passed" start-time="2026-11-06 01:36:13Z" end-time="2026-11-06 01:36:13Z" duration="0.007560" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1008" name="SettingsAndBackReturnToMenu" fullname="MenuRuntimeTests.SettingsAndBackReturnToMenu" methodname="SettingsAndBackReturnToMenu" classname="MenuRuntimeTests" runstate="Runnable" seed="1017582904" result="Passed" start-time="2026-11-06 01:36:13Z" end-time="2026-11-06 01:36:13Z" duration="0.011051" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1015" name="SettingsControlsStageApplyAndCancelCommittedValues" fullname="MenuRuntimeTests.SettingsControlsStageApplyAndCancelCommittedValues" methodname="SettingsControlsStageApplyAndCancelCommittedValues" classname="MenuRuntimeTests" runstate="Runnable" seed="1763542976" result="Passed" start-time="2026-11-06 01:36:13Z" end-time="2026-11-06 01:36:13Z" duration="0.014740" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1020" name="SettingsFromPauseCancelReturnsToPauseWithoutApplyingStagedChanges" fullname="MenuRuntimeTests.SettingsFromPauseCancelReturnsToPauseWithoutApplyingStagedChanges" methodname="SettingsFromPauseCancelReturnsToPauseWithoutApplyingStagedChanges" classname="MenuRuntimeTests" runstate="Runnable" seed="1562597471" result="Passed" start-time="2026-11-06 01:36:13Z" end-time="2026-11-06 01:36:13Z" duration="0.008035" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+      </test-suite>
+      <test-suite type="TestFixture" id="1022" name="ReferenceSavePersistenceTests" fullname="ReferenceSavePersistenceTests" classname="ReferenceSavePersistenceTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-11-06 01:36:13Z" end-time="2026-11-06 01:36:13Z" duration="0.011653" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1023" name="ReferenceAdapterPersistsAcrossRecreationAndRejectsCorruptedFiles" fullname="ReferenceSavePersistenceTests.ReferenceAdapterPersistsAcrossRecreationAndRejectsCorruptedFiles" methodname="ReferenceAdapterPersistsAcrossRecreationAndRejectsCorruptedFiles" classname="ReferenceSavePersistenceTests" runstate="Runnable" seed="1680141261" result="Passed" start-time="2026-11-06 01:36:13Z" end-time="2026-11-06 01:36:13Z" duration="0.011322" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+      </test-suite>
+      <test-suite type="TestFixture" id="1024" name="SaveLoadRuntimeTests" fullname="SaveLoadRuntimeTests" classname="SaveLoadRuntimeTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-06 01:36:13Z" end-time="2026-11-06 01:36:13Z" duration="0.042625" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1025" name="ContinueIsDisabledWithoutSaveAndLoadsNewestValidSlot" fullname="SaveLoadRuntimeTests.ContinueIsDisabledWithoutSaveAndLoadsNewestValidSlot" methodname="ContinueIsDisabledWithoutSaveAndLoadsNewestValidSlot" classname="SaveLoadRuntimeTests" runstate="Runnable" seed="1097631774" result="Passed" start-time="2026-11-06 01:36:13Z" end-time="2026-11-06 01:36:13Z" duration="0.007647" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1028" name="CorruptSlotsAreVisibleButCannotBeLoadedAndRemainReplaceable" fullname="SaveLoadRuntimeTests.CorruptSlotsAreVisibleButCannotBeLoadedAndRemainReplaceable" methodname="CorruptSlotsAreVisibleButCannotBeLoadedAndRemainReplaceable" classname="SaveLoadRuntimeTests" runstate="Runnable" seed="1259505701" result="Passed" start-time="2026-11-06 01:36:13Z" end-time="2026-11-06 01:36:13Z" duration="0.011871" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1026" name="EmptySaveWritesAndOccupiedSaveRequiresConfirmOrCancel" fullname="SaveLoadRuntimeTests.EmptySaveWritesAndOccupiedSaveRequiresConfirmOrCancel" methodname="EmptySaveWritesAndOccupiedSaveRequiresConfirmOrCancel" classname="SaveLoadRuntimeTests" runstate="Runnable" seed="1069257696" result="Passed" start-time="2026-11-06 01:36:13Z" end-time="2026-11-06 01:36:13Z" duration="0.012032" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1027" name="SaveAndLoadBackReturnToTheirOriginAndLoadFromPauseResumes" fullname="SaveLoadRuntimeTests.SaveAndLoadBackReturnToTheirOriginAndLoadFromPauseResumes" methodname="SaveAndLoadBackReturnToTheirOriginAndLoadFromPauseResumes" classname="SaveLoadRuntimeTests" runstate="Runnable" seed="2076829087" result="Passed" start-time="2026-11-06 01:36:13Z" end-time="2026-11-06 01:36:13Z" duration="0.010455" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+      </test-suite>
+      <test-suite type="TestFixture" id="1029" name="UiNityInputSystemTests" fullname="UiNityInputSystemTests" classname="UiNityInputSystemTests" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-11-06 01:36:13Z" end-time="2026-11-06 01:36:13Z" duration="0.159766" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1032" name="AnalogStickNavigatesAndKeyboardStillSubmitsThroughEventSystem" fullname="UiNityInputSystemTests.AnalogStickNavigatesAndKeyboardStillSubmitsThroughEventSystem" methodname="AnalogStickNavigatesAndKeyboardStillSubmitsThroughEventSystem" classname="UiNityInputSystemTests" runstate="Runnable" seed="1691074876" result="Passed" start-time="2026-11-06 01:36:13Z" end-time="2026-11-06 01:36:13Z" duration="0.038026" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1031" name="DpadMovesUpAndDownConfirmSubmitsOnceAndCancelReturnsToStart" fullname="UiNityInputSystemTests.DpadMovesUpAndDownConfirmSubmitsOnceAndCancelReturnsToStart" methodname="DpadMovesUpAndDownConfirmSubmitsOnceAndCancelReturnsToStart" classname="UiNityInputSystemTests" runstate="Runnable" seed="2045460317" result="Passed" start-time="2026-11-06 01:36:13Z" end-time="2026-11-06 01:36:13Z" duration="0.027429" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1034" name="EscapeAndControllerStartTogglePauseAndResume" fullname="UiNityInputSystemTests.EscapeAndControllerStartTogglePauseAndResume" methodname="EscapeAndControllerStartTogglePauseAndResume" classname="UiNityInputSystemTests" runstate="Runnable" seed="1411895917" result="Passed" start-time="2026-11-06 01:36:13Z" end-time="2026-11-06 01:36:13Z" duration="0.007795" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1035" name="GamepadNavigatesSaveSlotsAndSubmitsASelection" fullname="UiNityInputSystemTests.GamepadNavigatesSaveSlotsAndSubmitsASelection" methodname="GamepadNavigatesSaveSlotsAndSubmitsASelection" classname="UiNityInputSystemTests" runstate="Runnable" seed="1784563060" result="Passed" start-time="2026-11-06 01:36:13Z" end-time="2026-11-06 01:36:13Z" duration="0.011149" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1037" name="KeyboardDownCanReachBackOnLoadScreen" fullname="UiNityInputSystemTests.KeyboardDownCanReachBackOnLoadScreen" methodname="KeyboardDownCanReachBackOnLoadScreen" classname="UiNityInputSystemTests" runstate="Runnable" seed="1591676525" result="Passed" start-time="2026-11-06 01:36:13Z" end-time="2026-11-06 01:36:13Z" duration="0.010713" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1036" name="KeyboardDownCanReachBackOnSaveScreen" fullname="UiNityInputSystemTests.KeyboardDownCanReachBackOnSaveScreen" methodname="KeyboardDownCanReachBackOnSaveScreen" classname="UiNityInputSystemTests" runstate="Runnable" seed="1435504482" result="Passed" start-time="2026-11-06 01:36:13Z" end-time="2026-11-06 01:36:13Z" duration="0.014634" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1038" name="OverwriteDialogKeepsKeyboardFocusInsideUntilChoice" fullname="UiNityInputSystemTests.OverwriteDialogKeepsKeyboardFocusInsideUntilChoice" methodname="OverwriteDialogKeepsKeyboardFocusInsideUntilChoice" classname="UiNityInputSystemTests" runstate="Runnable" seed="962182816" result="Passed" start-time="2026-11-06 01:36:13Z" end-time="2026-11-06 01:36:13Z" duration="0.012596" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1030" name="ReferenceGameplayStopsMovementWhilePausedAndRestoresPriorTimeScale" fullname="UiNityInputSystemTests.ReferenceGameplayStopsMovementWhilePausedAndRestoresPriorTimeScale" methodname="ReferenceGameplayStopsMovementWhilePausedAndRestoresPriorTimeScale" classname="UiNityInputSystemTests" runstate="Runnable" seed="861361521" result="Passed" start-time="2026-11-06 01:36:13Z" end-time="2026-11-06 01:36:13Z" duration="0.007858" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1033" name="VirtualMouseHoverAndClickReachUiToolkitThroughInputModule" fullname="UiNityInputSystemTests.VirtualMouseHoverAndClickReachUiToolkitThroughInputModule" methodname="VirtualMouseHoverAndClickReachUiToolkitThroughInputModule" classname="UiNityInputSystemTests" runstate="Runnable" seed="1407785853" result="Passed" start-time="2026-11-06 01:36:13Z" end-time="2026-11-06 01:36:13Z" duration="0.028416" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[Saving results to: /Users/air/Documents/code/groundplay/uinity/evidence/playtest/20261105-203527-reference-playmode.xml
+]]></output>
+        </test-case>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements">
+    <ui:Style src="main-menu.uss" />
+    <ui:VisualElement name="screen" class="screen">
+      <ui:VisualElement class="menu-card">
+        <ui:Label name="game-title" text="uiNity Reference Game" class="game-title" />
+        <ui:VisualElement class="menu-actions">
+        <ui:Button name="start" text="Start Game" class="menu-button" />
+        <ui:Button name="settings" text="Settings" class="menu-button" />
+        <ui:Button name="quit" text="Quit Game" class="menu-button" />
+        </ui:VisualElement>
+      </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,20 @@
+{
+  "status": "built; launch intentionally skipped",
+  "unity_version": "6000.6.5f1",
+  "unity_executable": "/Applications/Unity/Hub/Editor/6000.6.5f1/Unity.app/Contents/MacOS/Unity",
+  "build_exit_code": 0,
+  "build_log": "/Users/air/Documents/code/groundplay/uinity/evidence/playtest/interactive/20261105-073942/unity-build.log",
+  "player": "/Users/air/Documents/code/groundplay/uinity/evidence/playtest/interactive/20261105-073942/uiNity Playtest.app",
+  "open_exit_code": null,
+  "manual_checks": [
+    "Start Game and verify reference music plays; collect an object and confirm its SFX plays",
+    "Open Pause then Settings; set Music Volume to 0 and trigger SFX: music should be silent while SFX remains audible",
+    "Restore Music Volume and set Sound Effects Volume to 0: music remains audible and SFX is silent",
+    "Change Master Volume and verify both channels change; toggle Master Mute and verify silence, then unmute and verify selected levels return",
+    "Modify Audio values and Cancel; verify the previous committed audio levels return",
+    "Modify Audio values and Apply; quit completely, relaunch, and verify the committed preferences persist independently of gameplay saves",
+    "Restore Audio Defaults, Apply, and verify defaults; also verify Main Menu, Pause, Save/Load, and HUD continue working",
+    "Use physical keyboard and mouse for the complete loop; record audible listening review",
+    "Quit closes the player"
+  ]
+}

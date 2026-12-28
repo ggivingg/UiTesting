@@ -1,0 +1,12 @@
+{
+  "generator": "0.8.0-candidate.3",
+  "asset_id": "UI-002",
+  "semantic_key": "game.logo",
+  "input_hash": "2924dd833f3cde25501d9dee9f41a2493553845ec7d8e4e886e1f8a42dec72aa",
+  "output_hash": "9f2c796761adb95c62c322a7650a293e0245dec13167038dd7c78f6a66713706",
+  "status": "placeholder",
+  "art_mode": "illustrated",
+  "filtering": "bilinear",
+  "alpha": "required",
+  "nine_slice": []
+}

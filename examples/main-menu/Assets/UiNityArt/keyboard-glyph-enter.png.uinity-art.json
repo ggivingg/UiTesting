@@ -1,0 +1,12 @@
+{
+  "generator": "0.8.0-candidate.3",
+  "asset_id": "UI-026-ENTER",
+  "semantic_key": "input.keyboard.enter",
+  "input_hash": "5f8bdbb300260eff13bdb64f97ef73cded6e2abd071852148c9e08b7a21fcd41",
+  "output_hash": "0facf2cdcf365206ea68a35c6d346ee36ce11ad96375fc337a12dfb118e994ef",
+  "status": "placeholder",
+  "art_mode": "illustrated",
+  "filtering": "bilinear",
+  "alpha": "required",
+  "nine_slice": []
+}

@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="20" result="Passed" total="20" passed="20" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-05 18:51:26Z" end-time="2026-11-05 18:51:26Z" duration="0.2524725">
+  <test-suite type="TestSuite" id="1000" name="main-menu" fullname="main-menu" runstate="Runnable" testcasecount="20" result="Passed" start-time="2026-11-05 18:51:26Z" end-time="2026-11-05 18:51:26Z" duration="0.252473" total="20" passed="20" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1024" name="UiNity.EditModeTests.dll" fullname="/private/var/folders/32/n05s75cn0lxfpb20vt87y_1r0000gn/T/uinity-playtest-wx2ze7o5/reference/Library/ScriptAssemblies/UiNity.EditModeTests.dll" runstate="Runnable" testcasecount="20" result="Passed" start-time="2026-11-05 18:51:26Z" end-time="2026-11-05 18:51:26Z" duration="0.248084" total="20" passed="20" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="65009" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestFixture" id="1001" name="AudioSettingsTests" fullname="AudioSettingsTests" classname="AudioSettingsTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-11-05 18:51:26Z" end-time="2026-11-05 18:51:26Z" duration="0.018643" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1005" name="MapsPercentagesToBoundedDecibelsIncludingSilence" fullname="AudioSettingsTests.MapsPercentagesToBoundedDecibelsIncludingSilence" methodname="MapsPercentagesToBoundedDecibelsIncludingSilence" classname="AudioSettingsTests" runstate="Runnable" seed="1862618177" result="Passed" start-time="2026-11-05 18:51:26Z" end-time="2026-11-05 18:51:26Z" duration="0.006207" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1006" name="MasterMutePreservesIndependentChannelValuesAndEffectiveComposition" fullname="AudioSettingsTests.MasterMutePreservesIndependentChannelValuesAndEffectiveComposition" methodname="MasterMutePreservesIndependentChannelValuesAndEffectiveComposition" classname="AudioSettingsTests" runstate="Runnable" seed="2112757892" result="Passed" start-time="2026-11-05 18:51:26Z" end-time="2026-11-05 18:51:26Z" duration="0.000301" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1004" name="OmitsUnsupportedChannelsWithAnActionableDiagnostic" fullname="AudioSettingsTests.OmitsUnsupportedChannelsWithAnActionableDiagnostic" methodname="OmitsUnsupportedChannelsWithAnActionableDiagnostic" classname="AudioSettingsTests" runstate="Runnable" seed="1377530706" result="Passed" start-time="2026-11-05 18:51:26Z" end-time="2026-11-05 18:51:26Z" duration="0.002733" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1002" name="RegistersFourTypedAudioPreferencesWithValidatedRanges" fullname="AudioSettingsTests.RegistersFourTypedAudioPreferencesWithValidatedRanges" methodname="RegistersFourTypedAudioPreferencesWithValidatedRanges" classname="AudioSettingsTests" runstate="Runnable" seed="1357617628" result="Passed" start-time="2026-11-05 18:51:26Z" end-time="2026-11-05 18:51:26Z" duration="0.001181" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1003" name="RejectsInvalidConfigurationAndUnavailableBackendClearly" fullname="AudioSettingsTests.RejectsInvalidConfigurationAndUnavailableBackendClearly" methodname="RejectsInvalidConfigurationAndUnavailableBackendClearly" classname="AudioSettingsTests" runstate="Runnable" seed="1288281703" result="Passed" start-time="2026-11-05 18:51:26Z" end-time="2026-11-05 18:51:26Z" duration="0.000400" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1007" name="SettingsSessionPersistsFourAudioValuesAndBackendReceivesPreviewState" fullname="AudioSettingsTests.SettingsSessionPersistsFourAudioValuesAndBackendReceivesPreviewState" methodname="SettingsSessionPersistsFourAudioValuesAndBackendReceivesPreviewState" classname="AudioSettingsTests" runstate="Runnable" seed="1238491127" result="Passed" start-time="2026-11-05 18:51:26Z" end-time="2026-11-05 18:51:26Z" duration="0.002122" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+      </test-suite>
+      <test-suite type="TestFixture" id="1008" name="MenuAssetTests" fullname="MenuAssetTests" classname="MenuAssetTests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-11-05 18:51:26Z" end-time="2026-11-05 18:51:26Z" duration="0.118894" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1009" name="GeneratedUxmlAndUssLoadAndBindExpectedControls" fullname="MenuAssetTests.GeneratedUxmlAndUssLoadAndBindExpectedControls" methodname="GeneratedUxmlAndUssLoadAndBindExpectedControls" classname="MenuAssetTests" runstate="Runnable" seed="1152280697" result="Passed" start-time="2026-11-05 18:51:26Z" end-time="2026-11-05 18:51:26Z" duration="0.053249" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1010" name="PackageScreensLoad" fullname="MenuAssetTests.PackageScreensLoad" methodname="PackageScreensLoad" classname="MenuAssetTests" runstate="Runnable" seed="1409930273" result="Passed" start-time="2026-11-05 18:51:26Z" end-time="2026-11-05 18:51:26Z" duration="0.011682" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1011" name="ReferenceAudioMixerHasExposedIndependentMasterMusicAndEffectsBuses" fullname="MenuAssetTests.ReferenceAudioMixerHasExposedIndependentMasterMusicAndEffectsBuses" methodname="ReferenceAudioMixerHasExposedIndependentMasterMusicAndEffectsBuses" classname="MenuAssetTests" runstate="Runnable" seed="465762999" result="Passed" start-time="2026-11-05 18:51:26Z" end-time="2026-11-05 18:51:26Z" duration="0.001676" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1013" name="ReferenceSceneWiresGeneratedAndPackageAssets" fullname="MenuAssetTests.ReferenceSceneWiresGeneratedAndPackageAssets" methodname="ReferenceSceneWiresGeneratedAndPackageAssets" classname="MenuAssetTests" runstate="Runnable" seed="307770546" result="Passed" start-time="2026-11-05 18:51:26Z" end-time="2026-11-05 18:51:26Z" duration="0.051430" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1012" name="RuntimeControllerTypeResolves" fullname="MenuAssetTests.RuntimeControllerTypeResolves" methodname="RuntimeControllerTypeResolves" classname="MenuAssetTests" runstate="Runnable" seed="672780886" result="Passed" start-time="2026-11-05 18:51:26Z" end-time="2026-11-05 18:51:26Z" duration="0.000123" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+      </test-suite>
+      <test-suite type="TestFixture" id="1014" name="SettingsFoundationTests" fullname="SettingsFoundationTests" classname="SettingsFoundationTests" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-11-05 18:51:26Z" end-time="2026-11-05 18:51:26Z" duration="0.109906" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1019" name="ApplyCommitsNotifiesAndWritesDeterministicallyByIdentifier" fullname="SettingsFoundationTests.ApplyCommitsNotifiesAndWritesDeterministicallyByIdentifier" methodname="ApplyCommitsNotifiesAndWritesDeterministicallyByIdentifier" classname="SettingsFoundationTests" runstate="Runnable" seed="1698470489" result="Passed" start-time="2026-11-05 18:51:26Z" end-time="2026-11-05 18:51:26Z" duration="0.001337" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1018" name="CancelDiscardsStagedValuesAndRestoreDefaultsRemainsUncommitted" fullname="SettingsFoundationTests.CancelDiscardsStagedValuesAndRestoreDefaultsRemainsUncommitted" methodname="CancelDiscardsStagedValuesAndRestoreDefaultsRemainsUncommitted" classname="SettingsFoundationTests" runstate="Runnable" seed="206815753" result="Passed" start-time="2026-11-05 18:51:26Z" end-time="2026-11-05 18:51:26Z" duration="0.000458" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1020" name="FailedPersistenceLeavesCommittedValuesUntouched" fullname="SettingsFoundationTests.FailedPersistenceLeavesCommittedValuesUntouched" methodname="FailedPersistenceLeavesCommittedValuesUntouched" classname="SettingsFoundationTests" runstate="Runnable" seed="1388828461" result="Passed" start-time="2026-11-05 18:51:26Z" end-time="2026-11-05 18:51:26Z" duration="0.000112" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1023" name="PlayerPrefsPersistenceSurvivesStoreAndSessionRecreation" fullname="SettingsFoundationTests.PlayerPrefsPersistenceSurvivesStoreAndSessionRecreation" methodname="PlayerPrefsPersistenceSurvivesStoreAndSessionRecreation" classname="SettingsFoundationTests" runstate="Runnable" seed="1582354868" result="Passed" start-time="2026-11-05 18:51:26Z" end-time="2026-11-05 18:51:26Z" duration="0.001447" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1022" name="PlayerPrefsStoreIgnoresMalformedJsonAndVersionMismatch" fullname="SettingsFoundationTests.PlayerPrefsStoreIgnoresMalformedJsonAndVersionMismatch" methodname="PlayerPrefsStoreIgnoresMalformedJsonAndVersionMismatch" classname="SettingsFoundationTests" runstate="Runnable" seed="1379242520" result="Passed" start-time="2026-11-05 18:51:26Z" end-time="2026-11-05 18:51:26Z" duration="0.000474" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1015" name="RegistersTypedDefinitionsAndRejectsDuplicateIds" fullname="SettingsFoundationTests.RegistersTypedDefinitionsAndRejectsDuplicateIds" methodname="RegistersTypedDefinitionsAndRejectsDuplicateIds" classname="SettingsFoundationTests" runstate="Runnable" seed="96881623" result="Passed" start-time="2026-11-05 18:51:26Z" end-time="2026-11-05 18:51:26Z" duration="0.000436" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1016" name="RejectsInvalidDefinitionDefaultsAndConstraints" fullname="SettingsFoundationTests.RejectsInvalidDefinitionDefaultsAndConstraints" methodname="RejectsInvalidDefinitionDefaultsAndConstraints" classname="SettingsFoundationTests" runstate="Runnable" seed="1390426308" result="Passed" start-time="2026-11-05 18:51:26Z" end-time="2026-11-05 18:51:26Z" duration="0.000157" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1017" name="ResolvesDefaultsAndValidatesTypedValuesRangesIncrementsAndChoices" fullname="SettingsFoundationTests.ResolvesDefaultsAndValidatesTypedValuesRangesIncrementsAndChoices" methodname="ResolvesDefaultsAndValidatesTypedValuesRangesIncrementsAndChoices" classname="SettingsFoundationTests" runstate="Runnable" seed="573844654" result="Passed" start-time="2026-11-05 18:51:26Z" end-time="2026-11-05 18:51:26Z" duration="0.000204" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1021" name="UnsupportedSchemaAndMalformedPayloadRecoverToDefaults" fullname="SettingsFoundationTests.UnsupportedSchemaAndMalformedPayloadRecoverToDefaults" methodname="UnsupportedSchemaAndMalformedPayloadRecoverToDefaults" classname="SettingsFoundationTests" runstate="Runnable" seed="922561278" result="Passed" start-time="2026-11-05 18:51:26Z" end-time="2026-11-05 18:51:26Z" duration="0.000226" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[Saving results to: /Users/air/Documents/code/groundplay/uinity/evidence/playtest/20261105-135057-reference-editmode.xml
+]]></output>
+        </test-case>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

@@ -1,0 +1,17 @@
+{
+  "generator": "0.8.0-candidate.3",
+  "asset_id": "UI-011",
+  "semantic_key": "button.hover",
+  "input_hash": "e9ec43a6cef9f89056ba000691852ce5e0a1fa197e78662eaf3b4a2912da31b9",
+  "output_hash": "3c476c015070393e10f357b7b438afe6037bebb8d258a4cf8cb6cf88983b7d73",
+  "status": "placeholder",
+  "art_mode": "illustrated",
+  "filtering": "bilinear",
+  "alpha": "required",
+  "nine_slice": [
+    32,
+    32,
+    32,
+    32
+  ]
+}

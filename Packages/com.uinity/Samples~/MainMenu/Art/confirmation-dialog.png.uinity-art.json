@@ -1,0 +1,17 @@
+{
+  "generator": "0.8.0-candidate.3",
+  "asset_id": "UI-018",
+  "semantic_key": "dialog.confirmation",
+  "input_hash": "62e637e3fa675ccfb26ac0ecb492a3bc79e455cb3a6b51514d7f0a358895ad5f",
+  "output_hash": "511f5bb4737a77195ded5974b868fed7ee4bb60bc891ed8d1194ce824953d350",
+  "status": "placeholder",
+  "art_mode": "illustrated",
+  "filtering": "bilinear",
+  "alpha": "required",
+  "nine_slice": [
+    80,
+    80,
+    80,
+    80
+  ]
+}

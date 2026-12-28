@@ -1,0 +1,497 @@
+Mono path[0] = '/private/tmp/uinity-030-capture/uiNity-capture.app/Contents/Resources/Data/Managed'
+Mono config path = '/private/tmp/uinity-030-capture/uiNity-capture.app/Contents/MonoBleedingEdge/etc'
+CodeReloadManager initialized
+Found 1 interfaces on host : 0) 192.168.2.208
+Player connection [8280568064]  Target information:
+
+Player connection [8280568064]  * "[IP] 192.168.2.208 [Port] 55000 [Flags] 2 [Guid] 190412007 [EditorId] 3024056643 [Version] 1048832 [Id] OSXPlayer(1,ais-MacBook-Air.local) [Debug] 0 [PackageName] OSXPlayer [ProjectName] main-menu" 
+
+Player connection [8280568064] Started UDP target info broadcast (1) on [225.0.0.222:54997].
+
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+ preferred device: Apple M5 (high power)
+Metal devices available: 1
+0: Apple M5 (high power)
+Using device Apple M5 (high power)
+Initialize engine version: 6000.6.5f1 (3ff58d469c8a)
+[EntityIdStore] init: VM path (explicit commit), pageSize=16384, blockCount=262144, entitiesPerBlock=1024, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path /private/tmp/uinity-030-capture/uiNity-capture.app/Contents/Resources/Data/UnitySubsystems
+GfxDevice: creating device client; kGfxThreadingModeThreaded
+Initializing Metal device caps: Apple M5
+Mac GPU Family: 2
+Apple GPU Family: 9
+MSL Version: 3.0
+Has Float MSAA: 1
+Has Float Filtering: 1
+ReadWrite Texture Tier: 2
+Begin MonoManager ReloadAssembly
+- Finished resetting the current domain, in  0.003 seconds
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Metal RecreateSurface[0x11cf68350]: surface size 1280x800
+UnloadTime: 0.563375 ms
+UINITY_LAYOUT_VALIDATION name=030-1280x800-main-menu root=(x:0.00, y:0.00, width:1280.00, height:800.00) output=1280x800 controls=5 overlap=0 stateContent=present
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+UiNityScreenshotCapture:ValidateLayout (UiNityScreenshotCapture/Capture,UnityEngine.UIElements.VisualElement,int,int) (at /private/tmp/uinity-020-ref/Assets/Uinity/UiNityScreenshotCapture.cs:169)
+UiNityScreenshotCapture/<Start>d__0:MoveNext () (at /private/tmp/uinity-020-ref/Assets/Uinity/UiNityScreenshotCapture.cs:57)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+UINITY_CAPTURE name=030-1280x800-main-menu path=/private/tmp/uinity-030-capture/shots/030-1280x800-main-menu.png width=1280 height=800 state=main unity=6000.6.5f1 graphics=Metal source=PanelSettings.targetTexture
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+UiNityScreenshotCapture/<Start>d__0:MoveNext () (at /private/tmp/uinity-020-ref/Assets/Uinity/UiNityScreenshotCapture.cs:68)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+UINITY_LAYOUT_VALIDATION name=030-1920x1080-main-menu root=(x:0.00, y:0.00, width:1280.00, height:720.00) output=1920x1080 controls=5 overlap=0 stateContent=present
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+UiNityScreenshotCapture:ValidateLayout (UiNityScreenshotCapture/Capture,UnityEngine.UIElements.VisualElement,int,int) (at /private/tmp/uinity-020-ref/Assets/Uinity/UiNityScreenshotCapture.cs:169)
+UiNityScreenshotCapture/<Start>d__0:MoveNext () (at /private/tmp/uinity-020-ref/Assets/Uinity/UiNityScreenshotCapture.cs:57)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+UINITY_CAPTURE name=030-1920x1080-main-menu path=/private/tmp/uinity-030-capture/shots/030-1920x1080-main-menu.png width=1920 height=1080 state=main unity=6000.6.5f1 graphics=Metal source=PanelSettings.targetTexture
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+UiNityScreenshotCapture/<Start>d__0:MoveNext () (at /private/tmp/uinity-020-ref/Assets/Uinity/UiNityScreenshotCapture.cs:68)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+Reference demo: Start Game requested.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+ReferenceActions:StartGame () (at /private/tmp/uinity-020-ref/Assets/Uinity/ReferenceActions.cs:6)
+UiNity.MainMenuController/<>c__DisplayClass31_0:<ShowMainMenu>b__0 () (at ./CandidatePackage/Runtime/MainMenuController.cs:115)
+UnityEngine.UIElements.Clickable:Invoke (UnityEngine.UIElements.EventBase) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Clickable.cs:306)
+UnityEngine.UIElements.Clickable:SimulateSingleClick (UnityEngine.UIElements.EventBase,int) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Clickable.cs:315)
+UnityEngine.UIElements.Button:OnNavigationSubmit (UnityEngine.UIElements.NavigationSubmitEvent) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/Button.cs:384)
+UnityEngine.UIElements.Button/Callbacks/<>c:<.cctor>b__2_0 (UnityEngine.UIElements.NavigationSubmitEvent,UnityEngine.UIElements.Button) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/Button.cs:440)
+UnityEngine.UIElements.EventBase`1<UnityEngine.UIElements.NavigationSubmitEvent>:InvokeCallback<UnityEngine.UIElements.Button> (System.Delegate,UnityEngine.UIElements.Button modreq(System.Runtime.InteropServices.InAttribute)&) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventBase.cs:755)
+UnityEngine.UIElements.EventSelfArgValue`1<UnityEngine.UIElements.Button>:Invoke (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.EventCallbackInternal) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventCallback.cs:155)
+UnityEngine.UIElements.EventCallbackRegistry/DynamicCallbackList:Invoke (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.BaseVisualElementPanel,UnityEngine.UIElements.VisualElement,UnityEngine.UIElements.EventCallbackRegistry) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventCallbackRegistry.cs:379)
+UnityEngine.UIElements.EventDispatchUtilities:HandleEventAcrossPropagationPath (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.BaseVisualElementPanel,UnityEngine.UIElements.VisualElement,bool) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventDispatchUtilities.cs:212)
+UnityEngine.UIElements.EventDispatchUtilities:DispatchToFocusedElementOrPanelRoot (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.BaseVisualElementPanel) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventDispatchUtilities.cs:509)
+UnityEngine.UIElements.NavigationEventBase`1<UnityEngine.UIElements.NavigationSubmitEvent>:Dispatch (UnityEngine.UIElements.BaseVisualElementPanel) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/NavigationEvents.cs:228)
+UnityEngine.UIElements.EventDispatcher:ProcessEvent (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.BaseVisualElementPanel) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/EventDispatcher.cs:420)
+UnityEngine.UIElements.EventDispatcher:Dispatch (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.BaseVisualElementPanel,UnityEngine.UIElements.DispatchMode) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/EventDispatcher.cs:216)
+UnityEngine.UIElements.BaseVisualElementPanel:SendEvent (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.DispatchMode) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Panel.cs:788)
+UnityEngine.UIElements.VisualElement:SendEvent (UnityEngine.UIElements.EventBase) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/VisualElement.cs:2328)
+UiNityScreenshotCapture:SendClick (UnityEngine.UIElements.Button) (at /private/tmp/uinity-020-ref/Assets/Uinity/UiNityScreenshotCapture.cs:130)
+UiNityScreenshotCapture:SetScreen (UiNity.MainMenuController,UnityEngine.UIElements.UIDocument,string) (at /private/tmp/uinity-020-ref/Assets/Uinity/UiNityScreenshotCapture.cs:94)
+UiNityScreenshotCapture/<Start>d__0:MoveNext () (at /private/tmp/uinity-020-ref/Assets/Uinity/UiNityScreenshotCapture.cs:45)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+UINITY_LAYOUT_VALIDATION name=030-1280x800-gameplay root=(x:0.00, y:0.00, width:1280.00, height:800.00) output=1280x800 controls=0 overlap=0 stateContent=present
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+UiNityScreenshotCapture:ValidateLayout (UiNityScreenshotCapture/Capture,UnityEngine.UIElements.VisualElement,int,int) (at /private/tmp/uinity-020-ref/Assets/Uinity/UiNityScreenshotCapture.cs:169)
+UiNityScreenshotCapture/<Start>d__0:MoveNext () (at /private/tmp/uinity-020-ref/Assets/Uinity/UiNityScreenshotCapture.cs:57)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+UINITY_CAPTURE name=030-1280x800-gameplay path=/private/tmp/uinity-030-capture/shots/030-1280x800-gameplay.png width=1280 height=800 state=gameplay unity=6000.6.5f1 graphics=Metal source=PanelSettings.targetTexture
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+UiNityScreenshotCapture/<Start>d__0:MoveNext () (at /private/tmp/uinity-020-ref/Assets/Uinity/UiNityScreenshotCapture.cs:68)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+Reference demo: Start Game requested.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+ReferenceActions:StartGame () (at /private/tmp/uinity-020-ref/Assets/Uinity/ReferenceActions.cs:6)
+UiNity.MainMenuController/<>c__DisplayClass31_0:<ShowMainMenu>b__0 () (at ./CandidatePackage/Runtime/MainMenuController.cs:115)
+UnityEngine.UIElements.Clickable:Invoke (UnityEngine.UIElements.EventBase) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Clickable.cs:306)
+UnityEngine.UIElements.Clickable:SimulateSingleClick (UnityEngine.UIElements.EventBase,int) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Clickable.cs:315)
+UnityEngine.UIElements.Button:OnNavigationSubmit (UnityEngine.UIElements.NavigationSubmitEvent) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/Button.cs:384)
+UnityEngine.UIElements.Button/Callbacks/<>c:<.cctor>b__2_0 (UnityEngine.UIElements.NavigationSubmitEvent,UnityEngine.UIElements.Button) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/Button.cs:440)
+UnityEngine.UIElements.EventBase`1<UnityEngine.UIElements.NavigationSubmitEvent>:InvokeCallback<UnityEngine.UIElements.Button> (System.Delegate,UnityEngine.UIElements.Button modreq(System.Runtime.InteropServices.InAttribute)&) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventBase.cs:755)
+UnityEngine.UIElements.EventSelfArgValue`1<UnityEngine.UIElements.Button>:Invoke (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.EventCallbackInternal) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventCallback.cs:155)
+UnityEngine.UIElements.EventCallbackRegistry/DynamicCallbackList:Invoke (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.BaseVisualElementPanel,UnityEngine.UIElements.VisualElement,UnityEngine.UIElements.EventCallbackRegistry) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventCallbackRegistry.cs:379)
+UnityEngine.UIElements.EventDispatchUtilities:HandleEventAcrossPropagationPath (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.BaseVisualElementPanel,UnityEngine.UIElements.VisualElement,bool) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventDispatchUtilities.cs:212)
+UnityEngine.UIElements.EventDispatchUtilities:DispatchToFocusedElementOrPanelRoot (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.BaseVisualElementPanel) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventDispatchUtilities.cs:509)
+UnityEngine.UIElements.NavigationEventBase`1<UnityEngine.UIElements.NavigationSubmitEvent>:Dispatch (UnityEngine.UIElements.BaseVisualElementPanel) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/NavigationEvents.cs:228)
+UnityEngine.UIElements.EventDispatcher:ProcessEvent (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.BaseVisualElementPanel) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/EventDispatcher.cs:420)
+UnityEngine.UIElements.EventDispatcher:Dispatch (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.BaseVisualElementPanel,UnityEngine.UIElements.DispatchMode) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/EventDispatcher.cs:216)
+UnityEngine.UIElements.BaseVisualElementPanel:SendEvent (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.DispatchMode) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Panel.cs:788)
+UnityEngine.UIElements.VisualElement:SendEvent (UnityEngine.UIElements.EventBase) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/VisualElement.cs:2328)
+UiNityScreenshotCapture:SendClick (UnityEngine.UIElements.Button) (at /private/tmp/uinity-020-ref/Assets/Uinity/UiNityScreenshotCapture.cs:130)
+UiNityScreenshotCapture:SetScreen (UiNity.MainMenuController,UnityEngine.UIElements.UIDocument,string) (at /private/tmp/uinity-020-ref/Assets/Uinity/UiNityScreenshotCapture.cs:94)
+UiNityScreenshotCapture/<Start>d__0:MoveNext () (at /private/tmp/uinity-020-ref/Assets/Uinity/UiNityScreenshotCapture.cs:45)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+UINITY_LAYOUT_VALIDATION name=030-1920x1080-gameplay root=(x:0.00, y:0.00, width:1280.00, height:720.00) output=1920x1080 controls=0 overlap=0 stateContent=present
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+UiNityScreenshotCapture:ValidateLayout (UiNityScreenshotCapture/Capture,UnityEngine.UIElements.VisualElement,int,int) (at /private/tmp/uinity-020-ref/Assets/Uinity/UiNityScreenshotCapture.cs:169)
+UiNityScreenshotCapture/<Start>d__0:MoveNext () (at /private/tmp/uinity-020-ref/Assets/Uinity/UiNityScreenshotCapture.cs:57)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+UINITY_CAPTURE name=030-1920x1080-gameplay path=/private/tmp/uinity-030-capture/shots/030-1920x1080-gameplay.png width=1920 height=1080 state=gameplay unity=6000.6.5f1 graphics=Metal source=PanelSettings.targetTexture
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+UiNityScreenshotCapture/<Start>d__0:MoveNext () (at /private/tmp/uinity-020-ref/Assets/Uinity/UiNityScreenshotCapture.cs:68)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+Reference demo: Start Game requested.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+ReferenceActions:StartGame () (at /private/tmp/uinity-020-ref/Assets/Uinity/ReferenceActions.cs:6)
+UiNity.MainMenuController/<>c__DisplayClass31_0:<ShowMainMenu>b__0 () (at ./CandidatePackage/Runtime/MainMenuController.cs:115)
+UnityEngine.UIElements.Clickable:Invoke (UnityEngine.UIElements.EventBase) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Clickable.cs:306)
+UnityEngine.UIElements.Clickable:SimulateSingleClick (UnityEngine.UIElements.EventBase,int) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Clickable.cs:315)
+UnityEngine.UIElements.Button:OnNavigationSubmit (UnityEngine.UIElements.NavigationSubmitEvent) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/Button.cs:384)
+UnityEngine.UIElements.Button/Callbacks/<>c:<.cctor>b__2_0 (UnityEngine.UIElements.NavigationSubmitEvent,UnityEngine.UIElements.Button) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/Button.cs:440)
+UnityEngine.UIElements.EventBase`1<UnityEngine.UIElements.NavigationSubmitEvent>:InvokeCallback<UnityEngine.UIElements.Button> (System.Delegate,UnityEngine.UIElements.Button modreq(System.Runtime.InteropServices.InAttribute)&) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventBase.cs:755)
+UnityEngine.UIElements.EventSelfArgValue`1<UnityEngine.UIElements.Button>:Invoke (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.EventCallbackInternal) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventCallback.cs:155)
+UnityEngine.UIElements.EventCallbackRegistry/DynamicCallbackList:Invoke (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.BaseVisualElementPanel,UnityEngine.UIElements.VisualElement,UnityEngine.UIElements.EventCallbackRegistry) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventCallbackRegistry.cs:379)
+UnityEngine.UIElements.EventDispatchUtilities:HandleEventAcrossPropagationPath (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.BaseVisualElementPanel,UnityEngine.UIElements.VisualElement,bool) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventDispatchUtilities.cs:212)
+UnityEngine.UIElements.EventDispatchUtilities:DispatchToFocusedElementOrPanelRoot (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.BaseVisualElementPanel) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventDispatchUtilities.cs:509)
+UnityEngine.UIElements.NavigationEventBase`1<UnityEngine.UIElements.NavigationSubmitEvent>:Dispatch (UnityEngine.UIElements.BaseVisualElementPanel) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/NavigationEvents.cs:228)
+UnityEngine.UIElements.EventDispatcher:ProcessEvent (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.BaseVisualElementPanel) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/EventDispatcher.cs:420)
+UnityEngine.UIElements.EventDispatcher:Dispatch (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.BaseVisualElementPanel,UnityEngine.UIElements.DispatchMode) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/EventDispatcher.cs:216)
+UnityEngine.UIElements.BaseVisualElementPanel:SendEvent (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.DispatchMode) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Panel.cs:788)
+UnityEngine.UIElements.VisualElement:SendEvent (UnityEngine.UIElements.EventBase) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/VisualElement.cs:2328)
+UiNityScreenshotCapture:SendClick (UnityEngine.UIElements.Button) (at /private/tmp/uinity-020-ref/Assets/Uinity/UiNityScreenshotCapture.cs:130)
+UiNityScreenshotCapture:SetScreen (UiNity.MainMenuController,UnityEngine.UIElements.UIDocument,string) (at /private/tmp/uinity-020-ref/Assets/Uinity/UiNityScreenshotCapture.cs:97)
+UiNityScreenshotCapture/<Start>d__0:MoveNext () (at /private/tmp/uinity-020-ref/Assets/Uinity/UiNityScreenshotCapture.cs:45)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+UINITY_LAYOUT_VALIDATION name=030-1280x800-save root=(x:0.00, y:0.00, width:1280.00, height:800.00) output=1280x800 controls=6 overlap=0 stateContent=present
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+UiNityScreenshotCapture:ValidateLayout (UiNityScreenshotCapture/Capture,UnityEngine.UIElements.VisualElement,int,int) (at /private/tmp/uinity-020-ref/Assets/Uinity/UiNityScreenshotCapture.cs:169)
+UiNityScreenshotCapture/<Start>d__0:MoveNext () (at /private/tmp/uinity-020-ref/Assets/Uinity/UiNityScreenshotCapture.cs:57)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+UINITY_CAPTURE name=030-1280x800-save path=/private/tmp/uinity-030-capture/shots/030-1280x800-save.png width=1280 height=800 state=save unity=6000.6.5f1 graphics=Metal source=PanelSettings.targetTexture
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+UiNityScreenshotCapture/<Start>d__0:MoveNext () (at /private/tmp/uinity-020-ref/Assets/Uinity/UiNityScreenshotCapture.cs:68)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+Reference demo: Start Game requested.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+ReferenceActions:StartGame () (at /private/tmp/uinity-020-ref/Assets/Uinity/ReferenceActions.cs:6)
+UiNity.MainMenuController/<>c__DisplayClass31_0:<ShowMainMenu>b__0 () (at ./CandidatePackage/Runtime/MainMenuController.cs:115)
+UnityEngine.UIElements.Clickable:Invoke (UnityEngine.UIElements.EventBase) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Clickable.cs:306)
+UnityEngine.UIElements.Clickable:SimulateSingleClick (UnityEngine.UIElements.EventBase,int) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Clickable.cs:315)
+UnityEngine.UIElements.Button:OnNavigationSubmit (UnityEngine.UIElements.NavigationSubmitEvent) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/Button.cs:384)
+UnityEngine.UIElements.Button/Callbacks/<>c:<.cctor>b__2_0 (UnityEngine.UIElements.NavigationSubmitEvent,UnityEngine.UIElements.Button) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/Button.cs:440)
+UnityEngine.UIElements.EventBase`1<UnityEngine.UIElements.NavigationSubmitEvent>:InvokeCallback<UnityEngine.UIElements.Button> (System.Delegate,UnityEngine.UIElements.Button modreq(System.Runtime.InteropServices.InAttribute)&) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventBase.cs:755)
+UnityEngine.UIElements.EventSelfArgValue`1<UnityEngine.UIElements.Button>:Invoke (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.EventCallbackInternal) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventCallback.cs:155)
+UnityEngine.UIElements.EventCallbackRegistry/DynamicCallbackList:Invoke (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.BaseVisualElementPanel,UnityEngine.UIElements.VisualElement,UnityEngine.UIElements.EventCallbackRegistry) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventCallbackRegistry.cs:379)
+UnityEngine.UIElements.EventDispatchUtilities:HandleEventAcrossPropagationPath (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.BaseVisualElementPanel,UnityEngine.UIElements.VisualElement,bool) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventDispatchUtilities.cs:212)
+UnityEngine.UIElements.EventDispatchUtilities:DispatchToFocusedElementOrPanelRoot (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.BaseVisualElementPanel) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventDispatchUtilities.cs:509)
+UnityEngine.UIElements.NavigationEventBase`1<UnityEngine.UIElements.NavigationSubmitEvent>:Dispatch (UnityEngine.UIElements.BaseVisualElementPanel) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/NavigationEvents.cs:228)
+UnityEngine.UIElements.EventDispatcher:ProcessEvent (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.BaseVisualElementPanel) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/EventDispatcher.cs:420)
+UnityEngine.UIElements.EventDispatcher:Dispatch (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.BaseVisualElementPanel,UnityEngine.UIElements.DispatchMode) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/EventDispatcher.cs:216)
+UnityEngine.UIElements.BaseVisualElementPanel:SendEvent (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.DispatchMode) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Panel.cs:788)
+UnityEngine.UIElements.VisualElement:SendEvent (UnityEngine.UIElements.EventBase) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/VisualElement.cs:2328)
+UiNityScreenshotCapture:SendClick (UnityEngine.UIElements.Button) (at /private/tmp/uinity-020-ref/Assets/Uinity/UiNityScreenshotCapture.cs:130)
+UiNityScreenshotCapture:SetScreen (UiNity.MainMenuController,UnityEngine.UIElements.UIDocument,string) (at /private/tmp/uinity-020-ref/Assets/Uinity/UiNityScreenshotCapture.cs:97)
+UiNityScreenshotCapture/<Start>d__0:MoveNext () (at /private/tmp/uinity-020-ref/Assets/Uinity/UiNityScreenshotCapture.cs:45)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+UINITY_LAYOUT_VALIDATION name=030-1920x1080-save root=(x:0.00, y:0.00, width:1280.00, height:720.00) output=1920x1080 controls=6 overlap=0 stateContent=present
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+UiNityScreenshotCapture:ValidateLayout (UiNityScreenshotCapture/Capture,UnityEngine.UIElements.VisualElement,int,int) (at /private/tmp/uinity-020-ref/Assets/Uinity/UiNityScreenshotCapture.cs:169)
+UiNityScreenshotCapture/<Start>d__0:MoveNext () (at /private/tmp/uinity-020-ref/Assets/Uinity/UiNityScreenshotCapture.cs:57)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+UINITY_CAPTURE name=030-1920x1080-save path=/private/tmp/uinity-030-capture/shots/030-1920x1080-save.png width=1920 height=1080 state=save unity=6000.6.5f1 graphics=Metal source=PanelSettings.targetTexture
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+UiNityScreenshotCapture/<Start>d__0:MoveNext () (at /private/tmp/uinity-020-ref/Assets/Uinity/UiNityScreenshotCapture.cs:68)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+UINITY_LAYOUT_VALIDATION name=030-1280x800-load root=(x:0.00, y:0.00, width:1280.00, height:800.00) output=1280x800 controls=4 overlap=0 stateContent=present
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+UiNityScreenshotCapture:ValidateLayout (UiNityScreenshotCapture/Capture,UnityEngine.UIElements.VisualElement,int,int) (at /private/tmp/uinity-020-ref/Assets/Uinity/UiNityScreenshotCapture.cs:169)
+UiNityScreenshotCapture/<Start>d__0:MoveNext () (at /private/tmp/uinity-020-ref/Assets/Uinity/UiNityScreenshotCapture.cs:57)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+UINITY_CAPTURE name=030-1280x800-load path=/private/tmp/uinity-030-capture/shots/030-1280x800-load.png width=1280 height=800 state=load unity=6000.6.5f1 graphics=Metal source=PanelSettings.targetTexture
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+UiNityScreenshotCapture/<Start>d__0:MoveNext () (at /private/tmp/uinity-020-ref/Assets/Uinity/UiNityScreenshotCapture.cs:68)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+UINITY_LAYOUT_VALIDATION name=030-1920x1080-load root=(x:0.00, y:0.00, width:1280.00, height:720.00) output=1920x1080 controls=4 overlap=0 stateContent=present
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+UiNityScreenshotCapture:ValidateLayout (UiNityScreenshotCapture/Capture,UnityEngine.UIElements.VisualElement,int,int) (at /private/tmp/uinity-020-ref/Assets/Uinity/UiNityScreenshotCapture.cs:169)
+UiNityScreenshotCapture/<Start>d__0:MoveNext () (at /private/tmp/uinity-020-ref/Assets/Uinity/UiNityScreenshotCapture.cs:57)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+UINITY_CAPTURE name=030-1920x1080-load path=/private/tmp/uinity-030-capture/shots/030-1920x1080-load.png width=1920 height=1080 state=load unity=6000.6.5f1 graphics=Metal source=PanelSettings.targetTexture
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+UiNityScreenshotCapture/<Start>d__0:MoveNext () (at /private/tmp/uinity-020-ref/Assets/Uinity/UiNityScreenshotCapture.cs:68)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+Reference demo: Start Game requested.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+ReferenceActions:StartGame () (at /private/tmp/uinity-020-ref/Assets/Uinity/ReferenceActions.cs:6)
+UiNity.MainMenuController/<>c__DisplayClass31_0:<ShowMainMenu>b__0 () (at ./CandidatePackage/Runtime/MainMenuController.cs:115)
+UnityEngine.UIElements.Clickable:Invoke (UnityEngine.UIElements.EventBase) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Clickable.cs:306)
+UnityEngine.UIElements.Clickable:SimulateSingleClick (UnityEngine.UIElements.EventBase,int) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Clickable.cs:315)
+UnityEngine.UIElements.Button:OnNavigationSubmit (UnityEngine.UIElements.NavigationSubmitEvent) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/Button.cs:384)
+UnityEngine.UIElements.Button/Callbacks/<>c:<.cctor>b__2_0 (UnityEngine.UIElements.NavigationSubmitEvent,UnityEngine.UIElements.Button) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/Button.cs:440)
+UnityEngine.UIElements.EventBase`1<UnityEngine.UIElements.NavigationSubmitEvent>:InvokeCallback<UnityEngine.UIElements.Button> (System.Delegate,UnityEngine.UIElements.Button modreq(System.Runtime.InteropServices.InAttribute)&) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventBase.cs:755)
+UnityEngine.UIElements.EventSelfArgValue`1<UnityEngine.UIElements.Button>:Invoke (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.EventCallbackInternal) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventCallback.cs:155)
+UnityEngine.UIElements.EventCallbackRegistry/DynamicCallbackList:Invoke (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.BaseVisualElementPanel,UnityEngine.UIElements.VisualElement,UnityEngine.UIElements.EventCallbackRegistry) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventCallbackRegistry.cs:379)
+UnityEngine.UIElements.EventDispatchUtilities:HandleEventAcrossPropagationPath (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.BaseVisualElementPanel,UnityEngine.UIElements.VisualElement,bool) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventDispatchUtilities.cs:212)
+UnityEngine.UIElements.EventDispatchUtilities:DispatchToFocusedElementOrPanelRoot (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.BaseVisualElementPanel) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventDispatchUtilities.cs:509)
+UnityEngine.UIElements.NavigationEventBase`1<UnityEngine.UIElements.NavigationSubmitEvent>:Dispatch (UnityEngine.UIElements.BaseVisualElementPanel) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/NavigationEvents.cs:228)
+UnityEngine.UIElements.EventDispatcher:ProcessEvent (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.BaseVisualElementPanel) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/EventDispatcher.cs:420)
+UnityEngine.UIElements.EventDispatcher:Dispatch (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.BaseVisualElementPanel,UnityEngine.UIElements.DispatchMode) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/EventDispatcher.cs:216)
+UnityEngine.UIElements.BaseVisualElementPanel:SendEvent (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.DispatchMode) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Panel.cs:788)
+UnityEngine.UIElements.VisualElement:SendEvent (UnityEngine.UIElements.EventBase) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/VisualElement.cs:2328)
+UiNityScreenshotCapture:SendClick (UnityEngine.UIElements.Button) (at /private/tmp/uinity-020-ref/Assets/Uinity/UiNityScreenshotCapture.cs:130)
+UiNityScreenshotCapture:SetScreen (UiNity.MainMenuController,UnityEngine.UIElements.UIDocument,string) (at /private/tmp/uinity-020-ref/Assets/Uinity/UiNityScreenshotCapture.cs:107)
+UiNityScreenshotCapture/<Start>d__0:MoveNext () (at /private/tmp/uinity-020-ref/Assets/Uinity/UiNityScreenshotCapture.cs:45)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+UINITY_LAYOUT_VALIDATION name=030-1280x800-overwrite-confirmation root=(x:0.00, y:0.00, width:1280.00, height:800.00) output=1280x800 controls=6 overlap=0 stateContent=present
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+UiNityScreenshotCapture:ValidateLayout (UiNityScreenshotCapture/Capture,UnityEngine.UIElements.VisualElement,int,int) (at /private/tmp/uinity-020-ref/Assets/Uinity/UiNityScreenshotCapture.cs:169)
+UiNityScreenshotCapture/<Start>d__0:MoveNext () (at /private/tmp/uinity-020-ref/Assets/Uinity/UiNityScreenshotCapture.cs:57)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+UINITY_CAPTURE name=030-1280x800-overwrite-confirmation path=/private/tmp/uinity-030-capture/shots/030-1280x800-overwrite-confirmation.png width=1280 height=800 state=overwrite unity=6000.6.5f1 graphics=Metal source=PanelSettings.targetTexture
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+UiNityScreenshotCapture/<Start>d__0:MoveNext () (at /private/tmp/uinity-020-ref/Assets/Uinity/UiNityScreenshotCapture.cs:68)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+Reference demo: Start Game requested.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+ReferenceActions:StartGame () (at /private/tmp/uinity-020-ref/Assets/Uinity/ReferenceActions.cs:6)
+UiNity.MainMenuController/<>c__DisplayClass31_0:<ShowMainMenu>b__0 () (at ./CandidatePackage/Runtime/MainMenuController.cs:115)
+UnityEngine.UIElements.Clickable:Invoke (UnityEngine.UIElements.EventBase) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Clickable.cs:306)
+UnityEngine.UIElements.Clickable:SimulateSingleClick (UnityEngine.UIElements.EventBase,int) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Clickable.cs:315)
+UnityEngine.UIElements.Button:OnNavigationSubmit (UnityEngine.UIElements.NavigationSubmitEvent) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/Button.cs:384)
+UnityEngine.UIElements.Button/Callbacks/<>c:<.cctor>b__2_0 (UnityEngine.UIElements.NavigationSubmitEvent,UnityEngine.UIElements.Button) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/Button.cs:440)
+UnityEngine.UIElements.EventBase`1<UnityEngine.UIElements.NavigationSubmitEvent>:InvokeCallback<UnityEngine.UIElements.Button> (System.Delegate,UnityEngine.UIElements.Button modreq(System.Runtime.InteropServices.InAttribute)&) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventBase.cs:755)
+UnityEngine.UIElements.EventSelfArgValue`1<UnityEngine.UIElements.Button>:Invoke (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.EventCallbackInternal) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventCallback.cs:155)
+UnityEngine.UIElements.EventCallbackRegistry/DynamicCallbackList:Invoke (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.BaseVisualElementPanel,UnityEngine.UIElements.VisualElement,UnityEngine.UIElements.EventCallbackRegistry) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventCallbackRegistry.cs:379)
+UnityEngine.UIElements.EventDispatchUtilities:HandleEventAcrossPropagationPath (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.BaseVisualElementPanel,UnityEngine.UIElements.VisualElement,bool) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventDispatchUtilities.cs:212)
+UnityEngine.UIElements.EventDispatchUtilities:DispatchToFocusedElementOrPanelRoot (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.BaseVisualElementPanel) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventDispatchUtilities.cs:509)
+UnityEngine.UIElements.NavigationEventBase`1<UnityEngine.UIElements.NavigationSubmitEvent>:Dispatch (UnityEngine.UIElements.BaseVisualElementPanel) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/NavigationEvents.cs:228)
+UnityEngine.UIElements.EventDispatcher:ProcessEvent (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.BaseVisualElementPanel) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/EventDispatcher.cs:420)
+UnityEngine.UIElements.EventDispatcher:Dispatch (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.BaseVisualElementPanel,UnityEngine.UIElements.DispatchMode) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/EventDispatcher.cs:216)
+UnityEngine.UIElements.BaseVisualElementPanel:SendEvent (UnityEngine.UIElements.EventBase,UnityEngine.UIElements.DispatchMode) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Panel.cs:788)
+UnityEngine.UIElements.VisualElement:SendEvent (UnityEngine.UIElements.EventBase) (at /Users/bokken/build/output/unity/unity/Modules/UIElements/Core/VisualElement.cs:2328)
+UiNityScreenshotCapture:SendClick (UnityEngine.UIElements.Button) (at /private/tmp/uinity-020-ref/Assets/Uinity/UiNityScreenshotCapture.cs:130)
+UiNityScreenshotCapture:SetScreen (UiNity.MainMenuController,UnityEngine.UIElements.UIDocument,string) (at /private/tmp/uinity-020-ref/Assets/Uinity/UiNityScreenshotCapture.cs:107)
+UiNityScreenshotCapture/<Start>d__0:MoveNext () (at /private/tmp/uinity-020-ref/Assets/Uinity/UiNityScreenshotCapture.cs:45)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+UINITY_LAYOUT_VALIDATION name=030-1920x1080-overwrite-confirmation root=(x:0.00, y:0.00, width:1280.00, height:720.00) output=1920x1080 controls=6 overlap=0 stateContent=present
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+UiNityScreenshotCapture:ValidateLayout (UiNityScreenshotCapture/Capture,UnityEngine.UIElements.VisualElement,int,int) (at /private/tmp/uinity-020-ref/Assets/Uinity/UiNityScreenshotCapture.cs:169)
+UiNityScreenshotCapture/<Start>d__0:MoveNext () (at /private/tmp/uinity-020-ref/Assets/Uinity/UiNityScreenshotCapture.cs:57)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+UINITY_CAPTURE name=030-1920x1080-overwrite-confirmation path=/private/tmp/uinity-030-capture/shots/030-1920x1080-overwrite-confirmation.png width=1920 height=1080 state=overwrite unity=6000.6.5f1 graphics=Metal source=PanelSettings.targetTexture
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+UiNityScreenshotCapture/<Start>d__0:MoveNext () (at /private/tmp/uinity-020-ref/Assets/Uinity/UiNityScreenshotCapture.cs:68)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+UINITY_CAPTURE_COMPLETE count=10
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+UiNityScreenshotCapture/<Start>d__0:MoveNext () (at /private/tmp/uinity-020-ref/Assets/Uinity/UiNityScreenshotCapture.cs:77)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: /Users/bokken/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+Thread 0x171567000 may have been prematurely finalized
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+Thread 0x17016b000 may have been prematurely finalized
+Thread 0x170283000 may have been prematurely finalized
+Thread 0x1701f7000 may have been prematurely finalized
+Thread 0x17030f000 may have been prematurely finalized
+Thread 0x17053f000 may have been prematurely finalized
+Thread 0x17039b000 may have been prematurely finalized
+Thread 0x170427000 may have been prematurely finalized
+Thread 0x1705cb000 may have been prematurely finalized
+Thread 0x1704b3000 may have been prematurely finalized
+CodeReloadManager destroyed
+PlayerConnection::Cleanup##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1793814322360,"processId":2637,"allocatedMemory":1736678,"memoryLabels":[{"Default":54543},{"Permanent":1472},{"NewDelete":866083},{"Thread":8120},{"Manager":13623},{"VertexData":8},{"Geometry":408},{"Texture":16},{"Shader":78020},{"Material":212},{"GfxDevice":38776},{"GfxThread":400},{"Animation":880},{"Audio":3648},{"FreeType":8},{"FontEngine":736},{"Physics":2000},{"Physics2D":16},{"Serialization":16392},{"Input":43216},{"JobScheduler":448},{"TextLib":14759},{"Mono":56},{"ScriptingNativeRuntime":128},{"BaseObject":36320},{"Resource":996},{"Renderer":2736},{"Transform":6485},{"File":4600},{"WebCam":32},{"Culling":32},{"Terrain":11298},{"Wind":24},{"String":2965},{"Utility":348504},{"PoolAlloc":1440},{"AI":40},{"TypeTree":5512},{"ScriptManager":5696},{"CodeReload":440},{"RuntimeInitializeOnLoadManager":64},{"Sprites":78},{"SpriteAtlas":120},{"GI":7200},{"Director":8248},{"CloudService":144},{"WebRequest":520},{"VR":49402},{"SceneManager":408},{"Video":2080},{"LazyScriptCache":32},{"NativeArray":648},{"Camera":1169},{"Secure":241},{"SerializationCache":3608},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57496},{"Baselib":16},{"Analytics":80},{"Hierarchy":1452},{"UIElements":40},{"CoreStats":14536},{"Identifiers":7152},{"Gui":40},{"CoreBusinessMetrics":128},{"AssetReference":32}]}

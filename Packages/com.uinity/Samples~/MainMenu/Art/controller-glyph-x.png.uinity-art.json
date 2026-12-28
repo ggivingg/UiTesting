@@ -1,0 +1,12 @@
+{
+  "generator": "0.8.0-candidate.3",
+  "asset_id": "UI-025-X",
+  "semantic_key": "input.controller.x",
+  "input_hash": "da4703df4508f471b4b3cb3cab106a75bd480976beecd7685225866da8d81ff4",
+  "output_hash": "5ce315ccb1dcb1136dba09cbc2af1ef9d7a4e7a336d2f780be4617a75ad57372",
+  "status": "placeholder",
+  "art_mode": "illustrated",
+  "filtering": "bilinear",
+  "alpha": "required",
+  "nine_slice": []
+}

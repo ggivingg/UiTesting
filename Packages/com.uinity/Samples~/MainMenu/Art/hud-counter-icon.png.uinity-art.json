@@ -1,0 +1,12 @@
+{
+  "generator": "0.8.0-candidate.3",
+  "asset_id": "UI-022",
+  "semantic_key": "hud.counter_icon",
+  "input_hash": "0ba1e3cdf25c61bd30400ade6ba610317b77de2bface0fc6825ff0f35d56f5c9",
+  "output_hash": "710c47cb9318716f755264a4e185bca15f657ff384228b92e5e6281cb01b113e",
+  "status": "placeholder",
+  "art_mode": "illustrated",
+  "filtering": "bilinear",
+  "alpha": "required",
+  "nine_slice": []
+}

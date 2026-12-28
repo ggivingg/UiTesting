@@ -1,0 +1,12 @@
+{
+  "generator": "0.8.0-candidate.3",
+  "asset_id": "UI-029",
+  "semantic_key": "decoration.corner",
+  "input_hash": "6336b9d11f11b6ad49f6bf5e5304e613366f51d2bbe49a38adfc479205b5bbba",
+  "output_hash": "a55c4f399a68970f37bd4524e78a6cead55c8fe275051849825921f1b7ce4cd7",
+  "status": "placeholder",
+  "art_mode": "illustrated",
+  "filtering": "bilinear",
+  "alpha": "required",
+  "nine_slice": []
+}

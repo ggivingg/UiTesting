@@ -1,0 +1,131 @@
+{
+  "schema_version": "0.1.0",
+  "game": {
+    "title": "uiNity Reference Game"
+  },
+  "theme": {
+    "background": "#171C28",
+    "primary": "#D59B62",
+    "text": "#FFFFFF"
+  },
+  "main_menu": {
+    "enabled": true,
+    "buttons": [
+      {
+        "id": "start",
+        "label": "New Game",
+        "action": "start_game"
+      },
+      {
+        "id": "continue",
+        "label": "Continue",
+        "action": "continue_game"
+      },
+      {
+        "id": "load",
+        "label": "Load Game",
+        "action": "load_game"
+      },
+      {
+        "id": "settings",
+        "label": "Settings",
+        "action": "open_settings"
+      },
+      {
+        "id": "quit",
+        "label": "Quit Game",
+        "action": "quit_game"
+      }
+    ]
+  },
+  "pause_menu": {
+    "enabled": true,
+    "buttons": [
+      {
+        "id": "resume",
+        "label": "Resume",
+        "action": "resume_game"
+      },
+      {
+        "id": "save",
+        "label": "Save Game",
+        "action": "save_game"
+      },
+      {
+        "id": "load",
+        "label": "Load Game",
+        "action": "load_game"
+      },
+      {
+        "id": "settings",
+        "label": "Settings",
+        "action": "open_settings"
+      },
+      {
+        "id": "main-menu",
+        "label": "Return to Main Menu",
+        "action": "return_to_main_menu"
+      },
+      {
+        "id": "quit",
+        "label": "Quit Game",
+        "action": "quit_game"
+      }
+    ]
+  },
+  "save_load": {
+    "enabled": true,
+    "slots": 3
+  },
+  "gameplay_hud": {
+    "enabled": true,
+    "components": {
+      "health": {
+        "enabled": true,
+        "label": "Health",
+        "value": 100
+      },
+      "resource": {
+        "enabled": true,
+        "label": "Energy",
+        "value": 100
+      },
+      "counter": {
+        "enabled": true,
+        "label": "Relics",
+        "value": 0
+      },
+      "objective": {
+        "enabled": true,
+        "label": "Objective",
+        "value": "Collect the relic and reach the beacon"
+      },
+      "context_prompt": {
+        "enabled": true,
+        "label": "",
+        "value": ""
+      }
+    }
+  },
+  "settings_foundation": {
+    "enabled": true,
+    "schema_version": 1
+  },
+  "audio_settings": {
+    "enabled": true,
+    "schema_version": 1,
+    "category": "Audio",
+    "music_enabled": true,
+    "sound_effects_enabled": true,
+    "master_default": 100,
+    "music_default": 80,
+    "sound_effects_default": 80,
+    "master_muted_default": false
+  },
+  "display_settings": {
+    "enabled": true,
+    "schema_version": 1,
+    "category": "Display",
+    "confirmation_seconds": 15
+  }
+}

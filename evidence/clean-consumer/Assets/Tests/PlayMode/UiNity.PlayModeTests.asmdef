@@ -1,0 +1,6 @@
+{
+  "name": "UiNity.PlayModeTests",
+  "references": ["UiNity.Runtime", "Unity.InputSystem", "Unity.InputSystem.TestFramework", "UnityEngine.UI", "UnityEngine.AudioModule"],
+  "optionalUnityReferences": ["TestAssemblies"],
+  "autoReferenced": false
+}

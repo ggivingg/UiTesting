@@ -1,0 +1,12 @@
+test_generates_required_assets_and_manifest (test_generator.GeneratorAcceptance.test_generates_required_assets_and_manifest) ... ok
+test_invalid_action_fails_with_diagnostic (test_generator.GeneratorAcceptance.test_invalid_action_fails_with_diagnostic) ... ok
+test_legacy_configuration_keeps_020_asset_set (test_generator.GeneratorAcceptance.test_legacy_configuration_keeps_020_asset_set) ... ok
+test_missing_required_button_is_reported (test_generator.GeneratorAcceptance.test_missing_required_button_is_reported) ... ok
+test_repeated_generation_is_deterministic_and_noop (test_generator.GeneratorAcceptance.test_repeated_generation_is_deterministic_and_noop) ... ok
+test_save_load_requires_three_slots_and_all_navigation_entries (test_generator.GeneratorAcceptance.test_save_load_requires_three_slots_and_all_navigation_entries) ... ok
+test_versioned_package_and_demonstration_sample_are_self_contained (test_package_integrity.PackageIntegrity.test_versioned_package_and_demonstration_sample_are_self_contained) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.236s
+
+OK

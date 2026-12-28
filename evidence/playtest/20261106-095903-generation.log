@@ -1,0 +1,9 @@
+[repository first] {"changed": ["GameplayHud.uxml", "LoadGame.uxml", "MainMenu.uxml", "OverwriteConfirmation.uxml", "PauseMenu.uxml", "SaveGame.uxml", "SaveSlot.uxml", "Settings.uxml", "audio-settings-config.json", "display-settings-config.json", "gameplay-hud-config.json", "gameplay-hud.uss", "main-menu.uss", "pause-menu.uss", "save-load.uss", "settings.uss", "generation-manifest.json"], "output": "/var/folders/32/n05s75cn0lxfpb20vt87y_1r0000gn/T/uinity-generation-jox4qv16/repository", "status": "ok"}
+
+[repository second] {"changed": [], "output": "/var/folders/32/n05s75cn0lxfpb20vt87y_1r0000gn/T/uinity-generation-jox4qv16/repository", "status": "ok"}
+
+[package first] {"changed": ["GameplayHud.uxml", "LoadGame.uxml", "MainMenu.uxml", "OverwriteConfirmation.uxml", "PauseMenu.uxml", "SaveGame.uxml", "SaveSlot.uxml", "Settings.uxml", "audio-settings-config.json", "display-settings-config.json", "gameplay-hud-config.json", "gameplay-hud.uss", "main-menu.uss", "pause-menu.uss", "save-load.uss", "settings.uss", "generation-manifest.json"], "output": "/var/folders/32/n05s75cn0lxfpb20vt87y_1r0000gn/T/uinity-generation-jox4qv16/package", "status": "ok"}
+
+[package second] {"changed": [], "output": "/var/folders/32/n05s75cn0lxfpb20vt87y_1r0000gn/T/uinity-generation-jox4qv16/package", "status": "ok"}
+
+artifact_hashes_equal=True

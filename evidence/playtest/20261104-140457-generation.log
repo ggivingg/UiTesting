@@ -1,0 +1,9 @@
+[repository first] {"changed": ["LoadGame.uxml", "MainMenu.uxml", "OverwriteConfirmation.uxml", "PauseMenu.uxml", "SaveGame.uxml", "SaveSlot.uxml", "main-menu.uss", "pause-menu.uss", "save-load.uss", "generation-manifest.json"], "output": "/var/folders/32/n05s75cn0lxfpb20vt87y_1r0000gn/T/uinity-generation-rlk4yce_/repository", "status": "ok"}
+
+[repository second] {"changed": [], "output": "/var/folders/32/n05s75cn0lxfpb20vt87y_1r0000gn/T/uinity-generation-rlk4yce_/repository", "status": "ok"}
+
+[package first] {"changed": ["LoadGame.uxml", "MainMenu.uxml", "OverwriteConfirmation.uxml", "PauseMenu.uxml", "SaveGame.uxml", "SaveSlot.uxml", "main-menu.uss", "pause-menu.uss", "save-load.uss", "generation-manifest.json"], "output": "/var/folders/32/n05s75cn0lxfpb20vt87y_1r0000gn/T/uinity-generation-rlk4yce_/package", "status": "ok"}
+
+[package second] {"changed": [], "output": "/var/folders/32/n05s75cn0lxfpb20vt87y_1r0000gn/T/uinity-generation-rlk4yce_/package", "status": "ok"}
+
+artifact_hashes_equal=True

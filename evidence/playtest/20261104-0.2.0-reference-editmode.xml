@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="4" result="Passed" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-04 15:22:27Z" end-time="2026-11-04 15:22:27Z" duration="0.2094234">
+  <test-suite type="TestSuite" id="1000" name="main-menu" fullname="main-menu" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-04 15:22:27Z" end-time="2026-11-04 15:22:27Z" duration="0.209423" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1006" name="UiNity.EditModeTests.dll" fullname="/private/tmp/uinity-020-ref/Library/ScriptAssemblies/UiNity.EditModeTests.dll" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-04 15:22:27Z" end-time="2026-11-04 15:22:27Z" duration="0.203209" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="97758" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestFixture" id="1001" name="MenuAssetTests" fullname="MenuAssetTests" classname="MenuAssetTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-04 15:22:27Z" end-time="2026-11-04 15:22:27Z" duration="0.197946" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1002" name="GeneratedUxmlAndUssLoadAndBindExpectedControls" fullname="MenuAssetTests.GeneratedUxmlAndUssLoadAndBindExpectedControls" methodname="GeneratedUxmlAndUssLoadAndBindExpectedControls" classname="MenuAssetTests" runstate="Runnable" seed="486854168" result="Passed" start-time="2026-11-04 15:22:27Z" end-time="2026-11-04 15:22:27Z" duration="0.099488" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1003" name="PackageScreensLoad" fullname="MenuAssetTests.PackageScreensLoad" methodname="PackageScreensLoad" classname="MenuAssetTests" runstate="Runnable" seed="1283711853" result="Passed" start-time="2026-11-04 15:22:27Z" end-time="2026-11-04 15:22:27Z" duration="0.001332" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1005" name="ReferenceSceneWiresGeneratedAndPackageAssets" fullname="MenuAssetTests.ReferenceSceneWiresGeneratedAndPackageAssets" methodname="ReferenceSceneWiresGeneratedAndPackageAssets" classname="MenuAssetTests" runstate="Runnable" seed="1525883598" result="Passed" start-time="2026-11-04 15:22:27Z" end-time="2026-11-04 15:22:27Z" duration="0.085590" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1004" name="RuntimeControllerTypeResolves" fullname="MenuAssetTests.RuntimeControllerTypeResolves" methodname="RuntimeControllerTypeResolves" classname="MenuAssetTests" runstate="Runnable" seed="768962122" result="Passed" start-time="2026-11-04 15:22:27Z" end-time="2026-11-04 15:22:27Z" duration="0.002141" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[Saving results to: /private/tmp/uinity-020-ref/editmode-release.xml
+]]></output>
+        </test-case>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

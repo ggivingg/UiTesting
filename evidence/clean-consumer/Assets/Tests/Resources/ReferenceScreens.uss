@@ -1,0 +1,6 @@
+.screen { flex-grow: 1; justify-content: center; align-items: center; background-color: #171C28; }
+.menu-card { width: 420px; max-width: 92%; padding: 40px; align-items: center; background-color: #222A3A; border-radius: 16px; }
+.game-title { color: #FFFFFF; font-size: 36px; -unity-font-style: bold; margin-bottom: 24px; -unity-text-align: middle-center; }
+.placeholder-copy { color: #FFFFFF; font-size: 16px; margin-bottom: 24px; -unity-text-align: middle-center; }
+.menu-button { height: 54px; width: 100%; color: #FFFFFF; background-color: #303A4D; border-width: 2px; border-color: #303A4D; border-radius: 8px; font-size: 18px; }
+.menu-button:hover, .menu-button:focus { background-color: #D59B62; border-color: #FFFFFF; color: #171C28; }

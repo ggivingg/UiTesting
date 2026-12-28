@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+  <ui:Style src="ReferenceScreens.uss" />
+  <ui:VisualElement name="settings-screen" class="screen">
+    <ui:VisualElement class="menu-card">
+      <ui:Label text="Settings" class="game-title" />
+      <ui:Label name="settings-version" text="" />
+      <ui:Label name="settings-status" text="" />
+      <ui:ScrollView name="settings-categories" />
+      <ui:Button name="back" text="Back" class="menu-button" />
+      <ui:Button name="settings-defaults" text="Restore Defaults" class="menu-button" />
+      <ui:Button name="settings-cancel" text="Cancel" class="menu-button" />
+      <ui:Button name="settings-apply" text="Apply" class="menu-button" />
+    </ui:VisualElement>
+  </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:Style src="main-menu.uss" />
+    <ui:Style src="save-load.uss" />
+    <ui:VisualElement name="screen" class="screen save-screen">
+      <ui:VisualElement class="menu-card save-card">
+        <ui:Label name="screen-title" text="Save Game" class="game-title" />
+        <ui:Label name="save-status" text="" class="save-status" />
+        <ui:VisualElement name="save-slots" class="save-slots" />
+        <ui:Button name="back" text="Back" class="menu-button" />
+      </ui:VisualElement>
+      <ui:VisualElement name="overwrite-host" class="overwrite-host" />
+    </ui:VisualElement>
+</ui:UXML>

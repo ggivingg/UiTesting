@@ -1,0 +1,17 @@
+{
+  "generator": "0.8.0-candidate.3",
+  "asset_id": "UI-008",
+  "semantic_key": "shared.panel",
+  "input_hash": "64a1747010abf191c09fd05a38ec4757efec7b36f4fd7186ec1a0dd98f35d5fb",
+  "output_hash": "8b3e8f8edf0a01b2b7258aa588511a76009842dd5e79b610da2a4f64ec12b85c",
+  "status": "placeholder",
+  "art_mode": "illustrated",
+  "filtering": "bilinear",
+  "alpha": "required",
+  "nine_slice": [
+    96,
+    96,
+    96,
+    96
+  ]
+}

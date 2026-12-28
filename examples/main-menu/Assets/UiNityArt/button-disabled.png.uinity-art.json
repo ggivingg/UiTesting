@@ -1,0 +1,17 @@
+{
+  "generator": "0.8.0-candidate.3",
+  "asset_id": "UI-012",
+  "semantic_key": "button.disabled",
+  "input_hash": "4a26e1eb79acecc7ba32668ccce622a91eab57bd26cf4af20276b83e1213752e",
+  "output_hash": "03eb1dab15cb0dc4191124a91a381176eeb66ceebaabc7ba2ca7fae1401d1a84",
+  "status": "placeholder",
+  "art_mode": "illustrated",
+  "filtering": "bilinear",
+  "alpha": "required",
+  "nine_slice": [
+    32,
+    32,
+    32,
+    32
+  ]
+}

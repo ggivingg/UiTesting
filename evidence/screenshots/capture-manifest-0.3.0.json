@@ -1,0 +1,131 @@
+{
+  "package": "com.uinity",
+  "version": "0.3.0-candidate",
+  "capture_method": "Unity standalone player using UI Toolkit PanelSettings.targetTexture and Texture2D.ReadPixels/EncodeToPNG",
+  "graphics_backend": "Metal",
+  "result": "PASS",
+  "human_visual_approval": "PENDING",
+  "note": "Captures show UI Toolkit panels. The gameplay panel does not include the separate 3D reference cube.",
+  "captures": [
+    {
+      "file": "030-1280x800-main-menu.png",
+      "state": "main menu",
+      "width": 1280,
+      "height": 800,
+      "bytes": 40434,
+      "sha256": "91ddeb7b064e7be08f475f36f24753ff0b1b3a87e7d575fdb74e42357ab2407c",
+      "sampled_colors": 503,
+      "capture_player": "uiNity-capture.app",
+      "unity_version": "6000.6.5f1",
+      "human_visual_approval": "PENDING"
+    },
+    {
+      "file": "030-1280x800-gameplay.png",
+      "state": "gameplay",
+      "width": 1280,
+      "height": 800,
+      "bytes": 37485,
+      "sha256": "6d6705127343e2fe9e1063b4505f09a072896e4a35fb816fe295212ee169a8fb",
+      "sampled_colors": 384,
+      "capture_player": "uiNity-capture.app",
+      "unity_version": "6000.6.5f1",
+      "human_visual_approval": "PENDING"
+    },
+    {
+      "file": "030-1280x800-save.png",
+      "state": "save",
+      "width": 1280,
+      "height": 800,
+      "bytes": 45600,
+      "sha256": "439eba9114ce3f59f0b8bda43593cd6efdbdbe360085fc4335e10a29989159cf",
+      "sampled_colors": 476,
+      "capture_player": "uiNity-capture.app",
+      "unity_version": "6000.6.5f1",
+      "human_visual_approval": "PENDING"
+    },
+    {
+      "file": "030-1280x800-load.png",
+      "state": "load",
+      "width": 1280,
+      "height": 800,
+      "bytes": 42944,
+      "sha256": "9ebabf5ab1a58f915c58475826d25d187df80b54fc7e398ed4995bf61f714243",
+      "sampled_colors": 463,
+      "capture_player": "uiNity-capture.app",
+      "unity_version": "6000.6.5f1",
+      "human_visual_approval": "PENDING"
+    },
+    {
+      "file": "030-1280x800-overwrite-confirmation.png",
+      "state": "overwrite confirmation",
+      "width": 1280,
+      "height": 800,
+      "bytes": 46999,
+      "sha256": "366ab0b4bc4e1ef8dbb2d18ce7da4422fb2dafad0a1fe2a85368bbdbc78408f1",
+      "sampled_colors": 536,
+      "capture_player": "uiNity-capture.app",
+      "unity_version": "6000.6.5f1",
+      "human_visual_approval": "PENDING"
+    },
+    {
+      "file": "030-1920x1080-main-menu.png",
+      "state": "main menu",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 67989,
+      "sha256": "89de73862d6c351c7e3ade05eac0977c1164ecd73bfaf79d658e21a47a95c925",
+      "sampled_colors": 497,
+      "capture_player": "uiNity-capture.app",
+      "unity_version": "6000.6.5f1",
+      "human_visual_approval": "PENDING"
+    },
+    {
+      "file": "030-1920x1080-gameplay.png",
+      "state": "gameplay",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 63818,
+      "sha256": "85297fbebfd17c28b747a8fe552540a6b03630b25617c148050f7b57eb6a13a3",
+      "sampled_colors": 387,
+      "capture_player": "uiNity-capture.app",
+      "unity_version": "6000.6.5f1",
+      "human_visual_approval": "PENDING"
+    },
+    {
+      "file": "030-1920x1080-save.png",
+      "state": "save",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 75802,
+      "sha256": "b4aa5b87f010136b95242e33c80acb1223bade4baced39f7b5c8e34577ac9bae",
+      "sampled_colors": 483,
+      "capture_player": "uiNity-capture.app",
+      "unity_version": "6000.6.5f1",
+      "human_visual_approval": "PENDING"
+    },
+    {
+      "file": "030-1920x1080-load.png",
+      "state": "load",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 71394,
+      "sha256": "a92cee57e50257abfd79b66e854137ceae228aec256b2ae1178d74852e92c20b",
+      "sampled_colors": 430,
+      "capture_player": "uiNity-capture.app",
+      "unity_version": "6000.6.5f1",
+      "human_visual_approval": "PENDING"
+    },
+    {
+      "file": "030-1920x1080-overwrite-confirmation.png",
+      "state": "overwrite confirmation",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 77946,
+      "sha256": "ee40ed275c945354f5f5bd119b5cbe4a789b8829ae85bcb66db011c07cb891e8",
+      "sampled_colors": 550,
+      "capture_player": "uiNity-capture.app",
+      "unity_version": "6000.6.5f1",
+      "human_visual_approval": "PENDING"
+    }
+  ]
+}

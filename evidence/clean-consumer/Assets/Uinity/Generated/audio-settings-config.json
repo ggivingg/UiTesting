@@ -1,0 +1,10 @@
+{
+  "category": "Audio",
+  "masterDefault": 100,
+  "masterMutedDefault": false,
+  "musicDefault": 80,
+  "musicEnabled": true,
+  "schemaVersion": 1,
+  "soundEffectsDefault": 80,
+  "soundEffectsEnabled": true
+}

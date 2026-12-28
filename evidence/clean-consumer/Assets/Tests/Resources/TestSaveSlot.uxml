@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+  <ui:Style src="ReferenceScreens.uss" />
+  <ui:VisualElement name="save-slot" class="menu-card">
+    <ui:Label name="slot-title" text="Save Slot" />
+    <ui:Label name="slot-metadata" text="Empty slot" />
+    <ui:Button name="save-slot-select" text="Select" class="menu-button" />
+  </ui:VisualElement>
+</ui:UXML>

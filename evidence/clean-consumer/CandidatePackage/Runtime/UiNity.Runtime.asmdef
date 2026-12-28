@@ -1,0 +1,14 @@
+{
+  "name": "UiNity.Runtime",
+  "rootNamespace": "UiNity",
+  "references": ["UnityEngine.UI", "Unity.InputSystem", "UnityEngine.AudioModule"],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

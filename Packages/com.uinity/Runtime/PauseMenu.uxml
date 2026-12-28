@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+  <ui:Style src="ReferenceScreens.uss" />
+  <ui:VisualElement class="screen">
+    <ui:VisualElement class="menu-card">
+      <ui:Label text="Paused" class="game-title" />
+      <ui:Button name="resume" text="Resume" class="menu-button" />
+      <ui:Button name="settings" text="Settings" class="menu-button" />
+      <ui:Button name="main-menu" text="Return to Main Menu" class="menu-button" />
+      <ui:Button name="quit" text="Quit Game" class="menu-button" />
+    </ui:VisualElement>
+  </ui:VisualElement>
+</ui:UXML>

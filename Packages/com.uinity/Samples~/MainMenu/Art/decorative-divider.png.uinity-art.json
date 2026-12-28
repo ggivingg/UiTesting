@@ -1,0 +1,12 @@
+{
+  "generator": "0.8.0-candidate.3",
+  "asset_id": "UI-028",
+  "semantic_key": "decoration.divider",
+  "input_hash": "2a14013cb5a357cbf1607614fd335eabe79e6d9bf40b74e5d77e35a14fcd2cbb",
+  "output_hash": "ce73a433aa006ad9c6f081f970c0eef1d269c09bcfba01a3d5059d4311358d36",
+  "status": "placeholder",
+  "art_mode": "illustrated",
+  "filtering": "bilinear",
+  "alpha": "required",
+  "nine_slice": []
+}

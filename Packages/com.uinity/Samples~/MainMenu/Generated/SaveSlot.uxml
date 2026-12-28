@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:Style src="main-menu.uss" />
+    <ui:Style src="save-load.uss" />
+    <ui:VisualElement name="save-slot" class="save-slot">
+        <ui:Label name="slot-title" text="Save Slot" class="slot-title" />
+        <ui:Label name="slot-metadata" text="Empty slot" class="slot-metadata" />
+        <ui:Button name="save-slot-select" text="Select" class="menu-button slot-button" />
+    </ui:VisualElement>
+</ui:UXML>

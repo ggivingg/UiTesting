@@ -1,0 +1,30 @@
+{
+  "components": {
+    "context_prompt": {
+      "enabled": true,
+      "label": "",
+      "value": ""
+    },
+    "counter": {
+      "enabled": true,
+      "label": "Relics",
+      "value": 0
+    },
+    "health": {
+      "enabled": true,
+      "label": "Health",
+      "value": 100
+    },
+    "objective": {
+      "enabled": true,
+      "label": "Objective",
+      "value": "Collect the relic and reach the beacon"
+    },
+    "resource": {
+      "enabled": true,
+      "label": "Energy",
+      "value": 100
+    }
+  },
+  "enabled": true
+}

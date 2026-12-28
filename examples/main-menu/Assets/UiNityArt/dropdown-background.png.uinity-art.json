@@ -1,0 +1,17 @@
+{
+  "generator": "0.8.0-candidate.3",
+  "asset_id": "UI-016",
+  "semantic_key": "dropdown.background",
+  "input_hash": "3f12a891aee7cad1eb04d93e895794e98efaf7a77d712ef7bde8728e6fa644e9",
+  "output_hash": "d561bdf4d3d8fb2859def6b8f664c306fdbbb35a49a10878ba20d339731820b6",
+  "status": "placeholder",
+  "art_mode": "illustrated",
+  "filtering": "bilinear",
+  "alpha": "required",
+  "nine_slice": [
+    32,
+    32,
+    32,
+    32
+  ]
+}

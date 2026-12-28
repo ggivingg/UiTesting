@@ -1,0 +1,17 @@
+{
+  "generator": "0.8.0-candidate.3",
+  "asset_id": "UI-020",
+  "semantic_key": "hud.health_bar",
+  "input_hash": "e87f9cf41e275342a3a81aae1274cb07283b8026e619b653c042bdcac2e20ccb",
+  "output_hash": "ee6bd46c7afc81cbbfa9859e2152f312cf3553d8f26e20a3ecde42b20aef58bd",
+  "status": "placeholder",
+  "art_mode": "illustrated",
+  "filtering": "bilinear",
+  "alpha": "required",
+  "nine_slice": [
+    20,
+    20,
+    12,
+    12
+  ]
+}

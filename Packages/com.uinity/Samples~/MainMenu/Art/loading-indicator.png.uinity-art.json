@@ -1,0 +1,12 @@
+{
+  "generator": "0.8.0-candidate.3",
+  "asset_id": "UI-019",
+  "semantic_key": "loading.indicator",
+  "input_hash": "13f80679c5f9e585de86aceeb234fa16f612eb8129fd943b150c23370c3c2c61",
+  "output_hash": "f8de043eaf9a62fa542eba928b5070ff6bcd73b028669cbcf74412cd59203dfa",
+  "status": "placeholder",
+  "art_mode": "illustrated",
+  "filtering": "bilinear",
+  "alpha": "required",
+  "nine_slice": []
+}

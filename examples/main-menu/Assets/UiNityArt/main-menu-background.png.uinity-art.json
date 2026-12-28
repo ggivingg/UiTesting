@@ -1,0 +1,12 @@
+{
+  "generator": "0.8.0-candidate.3",
+  "asset_id": "UI-001",
+  "semantic_key": "main_menu.background",
+  "input_hash": "6cda54fbd87e7ed63914b9605ddf9aae03d58329ccf35ddb784d6970e823f824",
+  "output_hash": "18e8f963187ba793a5ea8070a759ab2b7560953c127606bd1801d143f32f2818",
+  "status": "placeholder",
+  "art_mode": "illustrated",
+  "filtering": "bilinear",
+  "alpha": "opaque",
+  "nine_slice": []
+}

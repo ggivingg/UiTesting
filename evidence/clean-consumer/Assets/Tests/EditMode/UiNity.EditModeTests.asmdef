@@ -1,0 +1,7 @@
+{
+  "name": "UiNity.EditModeTests",
+  "references": ["UiNity.Runtime"],
+  "includePlatforms": ["Editor"],
+  "optionalUnityReferences": ["TestAssemblies"],
+  "autoReferenced": false
+}

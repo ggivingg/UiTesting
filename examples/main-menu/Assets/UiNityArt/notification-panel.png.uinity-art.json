@@ -1,0 +1,17 @@
+{
+  "generator": "0.8.0-candidate.3",
+  "asset_id": "UI-027",
+  "semantic_key": "notification.panel",
+  "input_hash": "bb39c815f4159a213d38e4e3d85115563a061d9fb44a831198567fb0e98f5a22",
+  "output_hash": "6ecbcb252fe628e86cea47a23668fdf3215391d3054c852f6bcbcd6ee5cc4f96",
+  "status": "placeholder",
+  "art_mode": "illustrated",
+  "filtering": "bilinear",
+  "alpha": "required",
+  "nine_slice": [
+    48,
+    48,
+    32,
+    32
+  ]
+}

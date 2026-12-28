@@ -1,0 +1,9 @@
+[repository first] {"changed": ["MainMenu.uxml", "main-menu.uss", "generation-manifest.json"], "output": "/var/folders/32/n05s75cn0lxfpb20vt87y_1r0000gn/T/uinity-generation-rwiwbdwv/repository", "status": "ok"}
+
+[repository second] {"changed": [], "output": "/var/folders/32/n05s75cn0lxfpb20vt87y_1r0000gn/T/uinity-generation-rwiwbdwv/repository", "status": "ok"}
+
+[package first] {"changed": ["MainMenu.uxml", "main-menu.uss", "generation-manifest.json"], "output": "/var/folders/32/n05s75cn0lxfpb20vt87y_1r0000gn/T/uinity-generation-rwiwbdwv/package", "status": "ok"}
+
+[package second] {"changed": [], "output": "/var/folders/32/n05s75cn0lxfpb20vt87y_1r0000gn/T/uinity-generation-rwiwbdwv/package", "status": "ok"}
+
+artifact_hashes_equal=True

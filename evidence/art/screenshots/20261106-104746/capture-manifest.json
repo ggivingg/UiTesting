@@ -1,0 +1,469 @@
+{
+  "unity_version": "6000.6.5f1",
+  "capture_method": "Unity standalone player; UI Toolkit PanelSettings.targetTexture RenderTexture; Texture2D.ReadPixels/EncodeToPNG",
+  "graphics_backend": "Metal",
+  "human_visual_approval": "PENDING",
+  "result": "PASS",
+  "captures": [
+    {
+      "file": "030-1280x800-gameplay.png",
+      "state": "Gameplay with HUD placeholders",
+      "width": 1280,
+      "height": 800,
+      "aspect_ratio": "1280:800",
+      "bytes": 49637,
+      "sha256": "3b9d19dbf5bc0026cdabc5add0f0c3a973c5128ff92639373c86dd2947dd5c10",
+      "unity_rendered": true
+    },
+    {
+      "file": "030-1280x800-load.png",
+      "state": "Save/Load placeholders",
+      "width": 1280,
+      "height": 800,
+      "aspect_ratio": "1280:800",
+      "bytes": 96624,
+      "sha256": "8400ff39caba2e17ac8cb685c80c135ac525def72b2164994d36cbab315d4705",
+      "unity_rendered": true
+    },
+    {
+      "file": "030-1280x800-main-menu.png",
+      "state": "Main Menu placeholder",
+      "width": 1280,
+      "height": 800,
+      "aspect_ratio": "1280:800",
+      "bytes": 79540,
+      "sha256": "0a357fd8033bd820f382b3cf069bb043c4aeec93a00b439d4b679672a124346a",
+      "unity_rendered": true
+    },
+    {
+      "file": "030-1280x800-overwrite-confirmation.png",
+      "state": "Save/Load placeholders",
+      "width": 1280,
+      "height": 800,
+      "aspect_ratio": "1280:800",
+      "bytes": 100007,
+      "sha256": "e72a373229c68c2633340a9dd42b584ae1727e74ecc75a767455f8458f011e8d",
+      "unity_rendered": true
+    },
+    {
+      "file": "030-1280x800-save.png",
+      "state": "Save/Load placeholders",
+      "width": 1280,
+      "height": 800,
+      "aspect_ratio": "1280:800",
+      "bytes": 99767,
+      "sha256": "092989b115759116798584b1c9093c4b04bb483683d943dd5aa1eaa7b160e862",
+      "unity_rendered": true
+    },
+    {
+      "file": "030-1920x1080-gameplay.png",
+      "state": "Gameplay with HUD placeholders",
+      "width": 1920,
+      "height": 1080,
+      "aspect_ratio": "1920:1080",
+      "bytes": 86327,
+      "sha256": "e91914ed9acdd4b2a77154e5c331018e7e7cd8295f9a6dec00b78ae03b998d73",
+      "unity_rendered": true
+    },
+    {
+      "file": "030-1920x1080-load.png",
+      "state": "Save/Load placeholders",
+      "width": 1920,
+      "height": 1080,
+      "aspect_ratio": "1920:1080",
+      "bytes": 162370,
+      "sha256": "7b0e56cb17a177462303f01f9506202359f2acfcda1be8bf8daeab4c7baed85a",
+      "unity_rendered": true
+    },
+    {
+      "file": "030-1920x1080-main-menu.png",
+      "state": "Main Menu placeholder",
+      "width": 1920,
+      "height": 1080,
+      "aspect_ratio": "1920:1080",
+      "bytes": 128052,
+      "sha256": "02f96df4a9baadcaa0522966d1d96d64423213e9173701e3027b9e956247834c",
+      "unity_rendered": true
+    },
+    {
+      "file": "030-1920x1080-overwrite-confirmation.png",
+      "state": "Save/Load placeholders",
+      "width": 1920,
+      "height": 1080,
+      "aspect_ratio": "1920:1080",
+      "bytes": 167894,
+      "sha256": "5b260c889682006d635f9639a1dc622ea1a95f7202e7afabe176d8dbf109851d",
+      "unity_rendered": true
+    },
+    {
+      "file": "030-1920x1080-save.png",
+      "state": "Save/Load placeholders",
+      "width": 1920,
+      "height": 1080,
+      "aspect_ratio": "1920:1080",
+      "bytes": 166807,
+      "sha256": "5fb5009aa1ba84ea71cbdb4ab49d96eaf939c7432222204e6ad660ad486a95fe",
+      "unity_rendered": true
+    },
+    {
+      "file": "040-1280x800-gameplay-hud.png",
+      "state": "Gameplay with HUD placeholders",
+      "width": 1280,
+      "height": 800,
+      "aspect_ratio": "1280:800",
+      "bytes": 49637,
+      "sha256": "3b9d19dbf5bc0026cdabc5add0f0c3a973c5128ff92639373c86dd2947dd5c10",
+      "unity_rendered": true
+    },
+    {
+      "file": "040-1920x1080-gameplay-hud.png",
+      "state": "Gameplay with HUD placeholders",
+      "width": 1920,
+      "height": 1080,
+      "aspect_ratio": "1920:1080",
+      "bytes": 86327,
+      "sha256": "e91914ed9acdd4b2a77154e5c331018e7e7cd8295f9a6dec00b78ae03b998d73",
+      "unity_rendered": true
+    },
+    {
+      "file": "050-1280x800-gameplay-settings.png",
+      "state": "Gameplay with HUD placeholders",
+      "width": 1280,
+      "height": 800,
+      "aspect_ratio": "1280:800",
+      "bytes": 54187,
+      "sha256": "733f753585592a79b625718a44472025e4e0800a710f9fa8a60da44202d74155",
+      "unity_rendered": true
+    },
+    {
+      "file": "050-1280x800-settings-applied.png",
+      "state": "Settings placeholders",
+      "width": 1280,
+      "height": 800,
+      "aspect_ratio": "1280:800",
+      "bytes": 117114,
+      "sha256": "fe8eac9e9489a0b8eb09c4796d4ac5d87de9bf3e3e5cf4ce5fa88de3f9d84d87",
+      "unity_rendered": true
+    },
+    {
+      "file": "050-1280x800-settings-defaults.png",
+      "state": "Settings placeholders",
+      "width": 1280,
+      "height": 800,
+      "aspect_ratio": "1280:800",
+      "bytes": 119718,
+      "sha256": "fd848062fc65eb54560844ccc1a19fcb2eb6fa036e9684f7c3e84e75ea3f5e3d",
+      "unity_rendered": true
+    },
+    {
+      "file": "050-1280x800-settings-main.png",
+      "state": "Settings placeholders",
+      "width": 1280,
+      "height": 800,
+      "aspect_ratio": "1280:800",
+      "bytes": 115225,
+      "sha256": "da77519eb1cbc4f6dd6abc0e6b8dbadaa11e0fc158f062b8db2748ba78841f36",
+      "unity_rendered": true
+    },
+    {
+      "file": "050-1280x800-settings-pause.png",
+      "state": "Pause screen placeholders",
+      "width": 1280,
+      "height": 800,
+      "aspect_ratio": "1280:800",
+      "bytes": 115225,
+      "sha256": "da77519eb1cbc4f6dd6abc0e6b8dbadaa11e0fc158f062b8db2748ba78841f36",
+      "unity_rendered": true
+    },
+    {
+      "file": "050-1280x800-settings-pending.png",
+      "state": "Settings placeholders",
+      "width": 1280,
+      "height": 800,
+      "aspect_ratio": "1280:800",
+      "bytes": 116036,
+      "sha256": "dcbca2d2d874496aaa7ab1f213f18a28e8fbffc003fd3ec9421e0b37c9f1067b",
+      "unity_rendered": true
+    },
+    {
+      "file": "050-1920x1080-gameplay-settings.png",
+      "state": "Gameplay with HUD placeholders",
+      "width": 1920,
+      "height": 1080,
+      "aspect_ratio": "1920:1080",
+      "bytes": 93395,
+      "sha256": "faf1648f9774aa0107c1a69a883e4d7e0f6ca912d3e02176b5738f65ecc28672",
+      "unity_rendered": true
+    },
+    {
+      "file": "050-1920x1080-settings-applied.png",
+      "state": "Settings placeholders",
+      "width": 1920,
+      "height": 1080,
+      "aspect_ratio": "1920:1080",
+      "bytes": 181920,
+      "sha256": "dc6513c2453bad4c5fc556991d0c46596725038dd0e59a86b65cca62492203fc",
+      "unity_rendered": true
+    },
+    {
+      "file": "050-1920x1080-settings-defaults.png",
+      "state": "Settings placeholders",
+      "width": 1920,
+      "height": 1080,
+      "aspect_ratio": "1920:1080",
+      "bytes": 187211,
+      "sha256": "337400bc6b293e51382290b42e9b68559a0643ea460517f4e8da1a62ff60b412",
+      "unity_rendered": true
+    },
+    {
+      "file": "050-1920x1080-settings-main.png",
+      "state": "Settings placeholders",
+      "width": 1920,
+      "height": 1080,
+      "aspect_ratio": "1920:1080",
+      "bytes": 179049,
+      "sha256": "90770a0bd436c4be1cba71d4b1bb3a4003e55dbb24d79e2d446c258a54fca49f",
+      "unity_rendered": true
+    },
+    {
+      "file": "050-1920x1080-settings-pause.png",
+      "state": "Pause screen placeholders",
+      "width": 1920,
+      "height": 1080,
+      "aspect_ratio": "1920:1080",
+      "bytes": 179049,
+      "sha256": "90770a0bd436c4be1cba71d4b1bb3a4003e55dbb24d79e2d446c258a54fca49f",
+      "unity_rendered": true
+    },
+    {
+      "file": "050-1920x1080-settings-pending.png",
+      "state": "Settings placeholders",
+      "width": 1920,
+      "height": 1080,
+      "aspect_ratio": "1920:1080",
+      "bytes": 180827,
+      "sha256": "2e793efc0bd7df249db03d823106123da4dde71bf5aed8b40ebbced7ad0f4dc8",
+      "unity_rendered": true
+    },
+    {
+      "file": "060-1280x800-audio-muted.png",
+      "state": "Unity UI Toolkit capture",
+      "width": 1280,
+      "height": 800,
+      "aspect_ratio": "1280:800",
+      "bytes": 116084,
+      "sha256": "f49281cb8910ce9d9a3e1f606d02de7edc26b56750e05f1a4983c25aa7438cb3",
+      "unity_rendered": true
+    },
+    {
+      "file": "060-1280x800-audio-pending.png",
+      "state": "Unity UI Toolkit capture",
+      "width": 1280,
+      "height": 800,
+      "aspect_ratio": "1280:800",
+      "bytes": 115992,
+      "sha256": "7d6cb962b687a83e4ccf4bfd82a8e0a6838dff731b5b24198a12b14294649742",
+      "unity_rendered": true
+    },
+    {
+      "file": "060-1280x800-audio-settings.png",
+      "state": "Settings placeholders",
+      "width": 1280,
+      "height": 800,
+      "aspect_ratio": "1280:800",
+      "bytes": 115225,
+      "sha256": "da77519eb1cbc4f6dd6abc0e6b8dbadaa11e0fc158f062b8db2748ba78841f36",
+      "unity_rendered": true
+    },
+    {
+      "file": "060-1920x1080-audio-muted.png",
+      "state": "Unity UI Toolkit capture",
+      "width": 1920,
+      "height": 1080,
+      "aspect_ratio": "1920:1080",
+      "bytes": 181152,
+      "sha256": "41ebb9fcd2a09363e018ed322a76c8797b380e7e738665dfbca5c5adad0a7872",
+      "unity_rendered": true
+    },
+    {
+      "file": "060-1920x1080-audio-pending.png",
+      "state": "Unity UI Toolkit capture",
+      "width": 1920,
+      "height": 1080,
+      "aspect_ratio": "1920:1080",
+      "bytes": 180566,
+      "sha256": "37a8daa5a1f2c19d15b40bee8257d97074307ae62546131b8db570a05ab93a0a",
+      "unity_rendered": true
+    },
+    {
+      "file": "060-1920x1080-audio-settings.png",
+      "state": "Settings placeholders",
+      "width": 1920,
+      "height": 1080,
+      "aspect_ratio": "1920:1080",
+      "bytes": 179049,
+      "sha256": "90770a0bd436c4be1cba71d4b1bb3a4003e55dbb24d79e2d446c258a54fca49f",
+      "unity_rendered": true
+    },
+    {
+      "file": "070-1280x800-display-confirmation.png",
+      "state": "Unity UI Toolkit capture",
+      "width": 1280,
+      "height": 800,
+      "aspect_ratio": "1280:800",
+      "bytes": 95894,
+      "sha256": "41b1561ca1d497107c25db5f508744509657dfa34ac813c77c0ae62cde8f4e7e",
+      "unity_rendered": true
+    },
+    {
+      "file": "070-1280x800-display-mode.png",
+      "state": "Unity UI Toolkit capture",
+      "width": 1280,
+      "height": 800,
+      "aspect_ratio": "1280:800",
+      "bytes": 118521,
+      "sha256": "2aa11573cd3b8358a2c5f57de0d1819832e8d1a88f8bec935817be9f5454dab9",
+      "unity_rendered": true
+    },
+    {
+      "file": "070-1280x800-display-pending.png",
+      "state": "Unity UI Toolkit capture",
+      "width": 1280,
+      "height": 800,
+      "aspect_ratio": "1280:800",
+      "bytes": 119058,
+      "sha256": "e4bd6bc20a9faeade5af224c9cfed4f0ec38dbb79def9d686a760648ef0ace95",
+      "unity_rendered": true
+    },
+    {
+      "file": "070-1280x800-display-resolution.png",
+      "state": "Unity UI Toolkit capture",
+      "width": 1280,
+      "height": 800,
+      "aspect_ratio": "1280:800",
+      "bytes": 118526,
+      "sha256": "e904aba7e236a71816cb9a141d4388554c21fbaaa1a674b71dbf16a0b296ab9a",
+      "unity_rendered": true
+    },
+    {
+      "file": "070-1280x800-display-settings.png",
+      "state": "Settings placeholders",
+      "width": 1280,
+      "height": 800,
+      "aspect_ratio": "1280:800",
+      "bytes": 118515,
+      "sha256": "7003a38b9ca6d985fbba48b25abf9f9b80d917cb9a4d35d0634cbdbdf644ee54",
+      "unity_rendered": true
+    },
+    {
+      "file": "070-1280x800-gameplay-hud.png",
+      "state": "Gameplay with HUD placeholders",
+      "width": 1280,
+      "height": 800,
+      "aspect_ratio": "1280:800",
+      "bytes": 49637,
+      "sha256": "3b9d19dbf5bc0026cdabc5add0f0c3a973c5128ff92639373c86dd2947dd5c10",
+      "unity_rendered": true
+    },
+    {
+      "file": "070-1920x1080-display-confirmation.png",
+      "state": "Unity UI Toolkit capture",
+      "width": 1920,
+      "height": 1080,
+      "aspect_ratio": "1920:1080",
+      "bytes": 155375,
+      "sha256": "8200662445e0d9e38c1fb1ea867f408f38c24be272a8696f11df71584576c888",
+      "unity_rendered": true
+    },
+    {
+      "file": "070-1920x1080-display-mode.png",
+      "state": "Unity UI Toolkit capture",
+      "width": 1920,
+      "height": 1080,
+      "aspect_ratio": "1920:1080",
+      "bytes": 188931,
+      "sha256": "266c130890a24f5edec98386011070c3d9b471496943a76f7d434f4cc2fd6c2a",
+      "unity_rendered": true
+    },
+    {
+      "file": "070-1920x1080-display-pending.png",
+      "state": "Unity UI Toolkit capture",
+      "width": 1920,
+      "height": 1080,
+      "aspect_ratio": "1920:1080",
+      "bytes": 190190,
+      "sha256": "1afa5f02224a8d4deaa8f477b74b229cc8b4d1d0da4fe7af7d7060f3a4a8d8ca",
+      "unity_rendered": true
+    },
+    {
+      "file": "070-1920x1080-display-resolution.png",
+      "state": "Unity UI Toolkit capture",
+      "width": 1920,
+      "height": 1080,
+      "aspect_ratio": "1920:1080",
+      "bytes": 188926,
+      "sha256": "7fa21763262e595275cbdfb5a077d199ec7b252a8afcbe3efb9ccc2464acb45a",
+      "unity_rendered": true
+    },
+    {
+      "file": "070-1920x1080-display-settings.png",
+      "state": "Settings placeholders",
+      "width": 1920,
+      "height": 1080,
+      "aspect_ratio": "1920:1080",
+      "bytes": 188913,
+      "sha256": "3ffc5b2acea917bac4986038c09f70a65b1eb3b9d3083cee45314536732d1ddb",
+      "unity_rendered": true
+    },
+    {
+      "file": "070-1920x1080-gameplay-hud.png",
+      "state": "Gameplay with HUD placeholders",
+      "width": 1920,
+      "height": 1080,
+      "aspect_ratio": "1920:1080",
+      "bytes": 86327,
+      "sha256": "e91914ed9acdd4b2a77154e5c331018e7e7cd8295f9a6dec00b78ae03b998d73",
+      "unity_rendered": true
+    },
+    {
+      "file": "080-1280x800-main-menu-replacement.png",
+      "state": "Main Menu with sample replacement background",
+      "width": 1280,
+      "height": 800,
+      "aspect_ratio": "1280:800",
+      "bytes": 75167,
+      "sha256": "20a66281edef49179f3265e59959010a48c3321f2d058c2b48bbff7116628a19",
+      "unity_rendered": true
+    },
+    {
+      "file": "080-1280x800-pause.png",
+      "state": "Pause screen placeholders",
+      "width": 1280,
+      "height": 800,
+      "aspect_ratio": "1280:800",
+      "bytes": 75723,
+      "sha256": "402fd69dfe387ff213debc33d2409238700d4744ea48c2940cb6f6e110e06bb9",
+      "unity_rendered": true
+    },
+    {
+      "file": "080-1920x1080-main-menu-replacement.png",
+      "state": "Main Menu with sample replacement background",
+      "width": 1920,
+      "height": 1080,
+      "aspect_ratio": "1920:1080",
+      "bytes": 128275,
+      "sha256": "91ab0bc5a8dd5f3cbf9474bdedcf995cbfc87c280a7a2912d2236dc093077e19",
+      "unity_rendered": true
+    },
+    {
+      "file": "080-1920x1080-pause.png",
+      "state": "Pause screen placeholders",
+      "width": 1920,
+      "height": 1080,
+      "aspect_ratio": "1920:1080",
+      "bytes": 123383,
+      "sha256": "5ff9b7f977e02e755bf4462de8f23f298f9c90eb27e7fe9ecab5de6e4a96e7b3",
+      "unity_rendered": true
+    }
+  ]
+}

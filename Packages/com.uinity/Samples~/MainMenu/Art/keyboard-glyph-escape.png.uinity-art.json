@@ -1,0 +1,12 @@
+{
+  "generator": "0.8.0-candidate.3",
+  "asset_id": "UI-026-ESCAPE",
+  "semantic_key": "input.keyboard.escape",
+  "input_hash": "c1d3770b21905b9514e842c7983288d840d11e215f75400d8ba9214e4c927ddd",
+  "output_hash": "2aa5e1be2575c395b0464607bfc7d211f8c99b7dc35ee70cd7f3564d7a535ccb",
+  "status": "placeholder",
+  "art_mode": "illustrated",
+  "filtering": "bilinear",
+  "alpha": "required",
+  "nine_slice": []
+}

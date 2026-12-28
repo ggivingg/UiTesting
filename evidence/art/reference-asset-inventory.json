@@ -1,0 +1,715 @@
+{
+  "schema": "uinity-art-inventory@1.0.0",
+  "assets": [
+    {
+      "id": "UI-001",
+      "key": "main_menu.background",
+      "name": "Main Menu Background",
+      "description": "Full-screen menu illustration.",
+      "filename": "main-menu-background.png",
+      "source_size": [
+        2560,
+        1600
+      ],
+      "target_size": "cover at 1280x800 or 1920x1080; preserve aspect ratio and crop",
+      "classification": "required",
+      "status": "replaced",
+      "replacement_path": "examples/main-menu/Assets/UiNityArt/main-menu-background.png",
+      "screens": [
+        "main-menu"
+      ],
+      "category": "menu-backgrounds",
+      "variants": []
+    },
+    {
+      "id": "UI-002",
+      "key": "game.logo",
+      "name": "Game Title / Logo",
+      "description": "Primary game identity on the main menu.",
+      "filename": "game-logo.png",
+      "source_size": [
+        1600,
+        500
+      ],
+      "target_size": "up to 640x200; contain",
+      "classification": "required",
+      "status": "replaced",
+      "replacement_path": "examples/main-menu/Assets/UiNityArt/game-logo.png",
+      "screens": [
+        "main-menu"
+      ],
+      "category": "game-identity",
+      "variants": []
+    },
+    {
+      "id": "UI-003",
+      "key": "studio.splash_logo",
+      "name": "Studio Splash Logo",
+      "description": "Studio mark shown during splash presentation.",
+      "filename": "studio-splash-logo.png",
+      "source_size": [
+        1024,
+        1024
+      ],
+      "target_size": "up to 256x256; contain",
+      "classification": "required",
+      "status": "replaced",
+      "replacement_path": "examples/main-menu/Assets/UiNityArt/studio-splash-logo.png",
+      "screens": [
+        "splash"
+      ],
+      "category": "game-identity",
+      "variants": []
+    },
+    {
+      "id": "UI-004",
+      "key": "pause.background",
+      "name": "Pause Menu Background / Overlay",
+      "description": "Optional pause background; may alias the main menu background.",
+      "filename": "pause-background.png",
+      "source_size": [
+        2560,
+        1600
+      ],
+      "target_size": "cover or reuse main menu background with tint",
+      "classification": "optional",
+      "status": "replaced",
+      "replacement_path": "examples/main-menu/Assets/UiNityArt/main-menu-background.png",
+      "screens": [
+        "pause"
+      ],
+      "category": "menu-backgrounds",
+      "variants": []
+    },
+    {
+      "id": "UI-005",
+      "key": "settings.background",
+      "name": "Settings Background",
+      "description": "Optional settings background; may alias the main menu background.",
+      "filename": "settings-background.png",
+      "source_size": [
+        2560,
+        1600
+      ],
+      "target_size": "cover or reuse main menu background with tint",
+      "classification": "optional",
+      "status": "replaced",
+      "replacement_path": "examples/main-menu/Assets/UiNityArt/main-menu-background.png",
+      "screens": [
+        "settings"
+      ],
+      "category": "menu-backgrounds",
+      "variants": []
+    },
+    {
+      "id": "UI-006",
+      "key": "save_load.background",
+      "name": "Save / Load Background",
+      "description": "Optional save and load background; may alias the main menu background.",
+      "filename": "save-load-background.png",
+      "source_size": [
+        2560,
+        1600
+      ],
+      "target_size": "cover or reuse main menu background with tint",
+      "classification": "optional",
+      "status": "replaced",
+      "replacement_path": "examples/main-menu/Assets/UiNityArt/main-menu-background.png",
+      "screens": [
+        "save",
+        "load"
+      ],
+      "category": "menu-backgrounds",
+      "variants": []
+    },
+    {
+      "id": "UI-007",
+      "key": "save_load.slot_thumbnail",
+      "name": "Save Slot Thumbnail",
+      "description": "Preview image associated with a save slot.",
+      "filename": "save-slot-thumbnail.png",
+      "source_size": [
+        640,
+        400
+      ],
+      "target_size": "160x100; cover",
+      "classification": "optional",
+      "status": "replaced",
+      "replacement_path": "examples/main-menu/Assets/UiNityArt/save-slot-thumbnail.png",
+      "screens": [
+        "save",
+        "load"
+      ],
+      "category": "game-identity",
+      "variants": []
+    },
+    {
+      "id": "UI-008",
+      "key": "shared.panel",
+      "name": "Menu Panel / Frame",
+      "description": "Resizable shared menu panel.",
+      "filename": "menu-panel.png",
+      "source_size": [
+        1024,
+        1024
+      ],
+      "target_size": "variable; 9-slice",
+      "classification": "shared",
+      "status": "replaced",
+      "replacement_path": "examples/main-menu/Assets/UiNityArt/menu-panel.png",
+      "screens": [
+        "main-menu",
+        "pause",
+        "settings",
+        "save",
+        "load"
+      ],
+      "category": "shared-controls",
+      "variants": []
+    },
+    {
+      "id": "UI-009",
+      "key": "button.primary",
+      "name": "Primary Button Background",
+      "description": "Default primary action button surface.",
+      "filename": "button-primary.png",
+      "source_size": [
+        512,
+        128
+      ],
+      "target_size": "variable; 9-slice",
+      "classification": "shared",
+      "status": "replaced",
+      "replacement_path": "examples/main-menu/Assets/UiNityArt/button-primary.png",
+      "screens": [
+        "main-menu",
+        "pause",
+        "settings",
+        "save",
+        "load"
+      ],
+      "category": "shared-controls",
+      "variants": []
+    },
+    {
+      "id": "UI-010",
+      "key": "button.secondary",
+      "name": "Secondary Button Background",
+      "description": "Default secondary action button surface.",
+      "filename": "button-secondary.png",
+      "source_size": [
+        512,
+        128
+      ],
+      "target_size": "variable; 9-slice",
+      "classification": "shared",
+      "status": "replaced",
+      "replacement_path": "examples/main-menu/Assets/UiNityArt/button-secondary.png",
+      "screens": [
+        "main-menu",
+        "pause",
+        "settings",
+        "save",
+        "load"
+      ],
+      "category": "shared-controls",
+      "variants": []
+    },
+    {
+      "id": "UI-011",
+      "key": "button.hover",
+      "name": "Button Hover / Focus",
+      "description": "Interactive hover and focus surface variant.",
+      "filename": "button-hover.png",
+      "source_size": [
+        512,
+        128
+      ],
+      "target_size": "variable; 9-slice",
+      "classification": "shared",
+      "status": "replaced",
+      "replacement_path": "examples/main-menu/Assets/UiNityArt/button-hover.png",
+      "screens": [
+        "main-menu",
+        "pause",
+        "settings",
+        "save",
+        "load"
+      ],
+      "category": "shared-controls",
+      "variants": []
+    },
+    {
+      "id": "UI-012",
+      "key": "button.disabled",
+      "name": "Button Disabled",
+      "description": "Disabled action button surface.",
+      "filename": "button-disabled.png",
+      "source_size": [
+        512,
+        128
+      ],
+      "target_size": "variable; 9-slice",
+      "classification": "shared",
+      "status": "replaced",
+      "replacement_path": "examples/main-menu/Assets/UiNityArt/button-disabled.png",
+      "screens": [
+        "main-menu",
+        "pause",
+        "settings",
+        "save",
+        "load"
+      ],
+      "category": "shared-controls",
+      "variants": []
+    },
+    {
+      "id": "UI-013",
+      "key": "toggle.states",
+      "name": "Toggle On / Off",
+      "description": "Boolean toggle states.",
+      "filename": "toggle-off.png",
+      "source_size": [
+        128,
+        128
+      ],
+      "target_size": "32x32 each",
+      "classification": "shared",
+      "status": "replaced",
+      "replacement_path": "examples/main-menu/Assets/UiNityArt/toggle-off.png",
+      "screens": [
+        "settings"
+      ],
+      "category": "shared-controls",
+      "variants": [
+        {
+          "id": "UI-013-OFF",
+          "key": "toggle.off",
+          "name": "Toggle Off",
+          "filename": "toggle-off.png",
+          "status": "placeholder",
+          "replacement_path": "examples/main-menu/Assets/UiNityArt/toggle-off.png"
+        },
+        {
+          "id": "UI-013-ON",
+          "key": "toggle.on",
+          "name": "Toggle On",
+          "filename": "toggle-on.png",
+          "status": "placeholder",
+          "replacement_path": "examples/main-menu/Assets/UiNityArt/toggle-on.png"
+        }
+      ]
+    },
+    {
+      "id": "UI-014",
+      "key": "slider.track",
+      "name": "Slider Track",
+      "description": "Horizontal range input track.",
+      "filename": "slider-track.png",
+      "source_size": [
+        512,
+        64
+      ],
+      "target_size": "variable; 9-slice",
+      "classification": "shared",
+      "status": "replaced",
+      "replacement_path": "examples/main-menu/Assets/UiNityArt/slider-track.png",
+      "screens": [
+        "settings"
+      ],
+      "category": "shared-controls",
+      "variants": []
+    },
+    {
+      "id": "UI-015",
+      "key": "slider.handle",
+      "name": "Slider Handle",
+      "description": "Draggable range input handle.",
+      "filename": "slider-handle.png",
+      "source_size": [
+        128,
+        128
+      ],
+      "target_size": "32x32",
+      "classification": "shared",
+      "status": "replaced",
+      "replacement_path": "examples/main-menu/Assets/UiNityArt/slider-handle.png",
+      "screens": [
+        "settings"
+      ],
+      "category": "shared-controls",
+      "variants": []
+    },
+    {
+      "id": "UI-016",
+      "key": "dropdown.background",
+      "name": "Dropdown Background",
+      "description": "Choice input surface.",
+      "filename": "dropdown-background.png",
+      "source_size": [
+        512,
+        128
+      ],
+      "target_size": "variable; 9-slice",
+      "classification": "shared",
+      "status": "replaced",
+      "replacement_path": "examples/main-menu/Assets/UiNityArt/dropdown-background.png",
+      "screens": [
+        "settings"
+      ],
+      "category": "shared-controls",
+      "variants": []
+    },
+    {
+      "id": "UI-017",
+      "key": "focus.indicator",
+      "name": "Selection / Focus Indicator",
+      "description": "Visible keyboard navigation focus cue.",
+      "filename": "focus-indicator.png",
+      "source_size": [
+        128,
+        128
+      ],
+      "target_size": "variable; tile or 9-slice",
+      "classification": "shared",
+      "status": "replaced",
+      "replacement_path": "examples/main-menu/Assets/UiNityArt/focus-indicator.png",
+      "screens": [
+        "main-menu",
+        "pause",
+        "settings",
+        "save",
+        "load"
+      ],
+      "category": "shared-controls",
+      "variants": []
+    },
+    {
+      "id": "UI-018",
+      "key": "dialog.confirmation",
+      "name": "Confirmation Dialog Panel",
+      "description": "Resizable confirmation and overwrite dialog surface.",
+      "filename": "confirmation-dialog.png",
+      "source_size": [
+        1024,
+        512
+      ],
+      "target_size": "variable; 9-slice",
+      "classification": "shared",
+      "status": "replaced",
+      "replacement_path": "examples/main-menu/Assets/UiNityArt/confirmation-dialog.png",
+      "screens": [
+        "save",
+        "load",
+        "settings"
+      ],
+      "category": "shared-controls",
+      "variants": []
+    },
+    {
+      "id": "UI-019",
+      "key": "loading.indicator",
+      "name": "Loading Indicator",
+      "description": "Optional loading indicator artwork; no loading framework implied.",
+      "filename": "loading-indicator.png",
+      "source_size": [
+        256,
+        256
+      ],
+      "target_size": "64x64",
+      "classification": "optional",
+      "status": "replaced",
+      "replacement_path": "examples/main-menu/Assets/UiNityArt/loading-indicator.png",
+      "screens": [
+        "loading"
+      ],
+      "category": "shared-controls",
+      "variants": []
+    },
+    {
+      "id": "UI-020",
+      "key": "hud.health_bar",
+      "name": "HUD Health Bar",
+      "description": "Health meter frame or fill artwork.",
+      "filename": "hud-health-bar.png",
+      "source_size": [
+        512,
+        64
+      ],
+      "target_size": "variable; 9-slice",
+      "classification": "shared",
+      "status": "replaced",
+      "replacement_path": "examples/main-menu/Assets/UiNityArt/hud-health-bar.png",
+      "screens": [
+        "gameplay-hud"
+      ],
+      "category": "gameplay-hud",
+      "variants": []
+    },
+    {
+      "id": "UI-021",
+      "key": "hud.resource_bar",
+      "name": "HUD Resource Bar",
+      "description": "Resource meter frame or fill artwork.",
+      "filename": "hud-resource-bar.png",
+      "source_size": [
+        512,
+        64
+      ],
+      "target_size": "variable; 9-slice",
+      "classification": "shared",
+      "status": "replaced",
+      "replacement_path": "examples/main-menu/Assets/UiNityArt/hud-resource-bar.png",
+      "screens": [
+        "gameplay-hud"
+      ],
+      "category": "gameplay-hud",
+      "variants": []
+    },
+    {
+      "id": "UI-022",
+      "key": "hud.counter_icon",
+      "name": "HUD Counter Icon",
+      "description": "Generic counter indicator.",
+      "filename": "hud-counter-icon.png",
+      "source_size": [
+        128,
+        128
+      ],
+      "target_size": "32x32",
+      "classification": "shared",
+      "status": "replaced",
+      "replacement_path": "examples/main-menu/Assets/UiNityArt/hud-counter-icon.png",
+      "screens": [
+        "gameplay-hud"
+      ],
+      "category": "gameplay-hud",
+      "variants": []
+    },
+    {
+      "id": "UI-023",
+      "key": "hud.objective_icon",
+      "name": "HUD Objective Icon",
+      "description": "Objective completion indicator.",
+      "filename": "hud-objective-icon.png",
+      "source_size": [
+        128,
+        128
+      ],
+      "target_size": "32x32",
+      "classification": "shared",
+      "status": "replaced",
+      "replacement_path": "examples/main-menu/Assets/UiNityArt/hud-objective-icon.png",
+      "screens": [
+        "gameplay-hud"
+      ],
+      "category": "gameplay-hud",
+      "variants": []
+    },
+    {
+      "id": "UI-024",
+      "key": "input.interaction_prompt",
+      "name": "Interaction Prompt Icon",
+      "description": "Generic interaction affordance icon.",
+      "filename": "interaction-prompt.png",
+      "source_size": [
+        128,
+        128
+      ],
+      "target_size": "32x32",
+      "classification": "shared",
+      "status": "replaced",
+      "replacement_path": "examples/main-menu/Assets/UiNityArt/interaction-prompt.png",
+      "screens": [
+        "gameplay-hud"
+      ],
+      "category": "gameplay-hud",
+      "variants": []
+    },
+    {
+      "id": "UI-025",
+      "key": "input.controller_glyphs",
+      "name": "Controller Button Glyphs",
+      "description": "Placeholder controller glyph set; no device detection implied.",
+      "filename": "controller-glyph-a.png",
+      "source_size": [
+        128,
+        128
+      ],
+      "target_size": "32x32 each",
+      "classification": "shared",
+      "status": "replaced",
+      "replacement_path": "examples/main-menu/Assets/UiNityArt/controller-glyph-a.png",
+      "screens": [
+        "main-menu",
+        "pause",
+        "gameplay-hud"
+      ],
+      "category": "input-glyphs",
+      "variants": [
+        {
+          "id": "UI-025-A",
+          "key": "input.controller.a",
+          "name": "Controller A Glyph",
+          "filename": "controller-glyph-a.png",
+          "status": "placeholder",
+          "replacement_path": "examples/main-menu/Assets/UiNityArt/controller-glyph-a.png"
+        },
+        {
+          "id": "UI-025-B",
+          "key": "input.controller.b",
+          "name": "Controller B Glyph",
+          "filename": "controller-glyph-b.png",
+          "status": "placeholder",
+          "replacement_path": "examples/main-menu/Assets/UiNityArt/controller-glyph-b.png"
+        },
+        {
+          "id": "UI-025-X",
+          "key": "input.controller.x",
+          "name": "Controller X Glyph",
+          "filename": "controller-glyph-x.png",
+          "status": "placeholder",
+          "replacement_path": "examples/main-menu/Assets/UiNityArt/controller-glyph-x.png"
+        },
+        {
+          "id": "UI-025-Y",
+          "key": "input.controller.y",
+          "name": "Controller Y Glyph",
+          "filename": "controller-glyph-y.png",
+          "status": "placeholder",
+          "replacement_path": "examples/main-menu/Assets/UiNityArt/controller-glyph-y.png"
+        }
+      ]
+    },
+    {
+      "id": "UI-026",
+      "key": "input.keyboard_glyphs",
+      "name": "Keyboard Key Glyphs",
+      "description": "Placeholder keyboard glyph set.",
+      "filename": "keyboard-glyph-enter.png",
+      "source_size": [
+        128,
+        128
+      ],
+      "target_size": "32x32 each",
+      "classification": "shared",
+      "status": "replaced",
+      "replacement_path": "examples/main-menu/Assets/UiNityArt/keyboard-glyph-enter.png",
+      "screens": [
+        "main-menu",
+        "pause",
+        "gameplay-hud"
+      ],
+      "category": "input-glyphs",
+      "variants": [
+        {
+          "id": "UI-026-ENTER",
+          "key": "input.keyboard.enter",
+          "name": "Enter Key Glyph",
+          "filename": "keyboard-glyph-enter.png",
+          "status": "placeholder",
+          "replacement_path": "examples/main-menu/Assets/UiNityArt/keyboard-glyph-enter.png"
+        },
+        {
+          "id": "UI-026-ESCAPE",
+          "key": "input.keyboard.escape",
+          "name": "Escape Key Glyph",
+          "filename": "keyboard-glyph-escape.png",
+          "status": "placeholder",
+          "replacement_path": "examples/main-menu/Assets/UiNityArt/keyboard-glyph-escape.png"
+        },
+        {
+          "id": "UI-026-SPACE",
+          "key": "input.keyboard.space",
+          "name": "Space Key Glyph",
+          "filename": "keyboard-glyph-space.png",
+          "status": "placeholder",
+          "replacement_path": "examples/main-menu/Assets/UiNityArt/keyboard-glyph-space.png"
+        }
+      ]
+    },
+    {
+      "id": "UI-027",
+      "key": "notification.panel",
+      "name": "Notification Panel",
+      "description": "Reusable notification surface; no notification framework implied.",
+      "filename": "notification-panel.png",
+      "source_size": [
+        1024,
+        256
+      ],
+      "target_size": "variable; 9-slice",
+      "classification": "shared",
+      "status": "replaced",
+      "replacement_path": "examples/main-menu/Assets/UiNityArt/notification-panel.png",
+      "screens": [
+        "notifications"
+      ],
+      "category": "decoration",
+      "variants": []
+    },
+    {
+      "id": "UI-028",
+      "key": "decoration.divider",
+      "name": "Decorative Divider",
+      "description": "Optional decorative separator.",
+      "filename": "decorative-divider.png",
+      "source_size": [
+        1024,
+        64
+      ],
+      "target_size": "variable; preserve aspect ratio",
+      "classification": "optional",
+      "status": "replaced",
+      "replacement_path": "examples/main-menu/Assets/UiNityArt/decorative-divider.png",
+      "screens": [
+        "main-menu",
+        "settings"
+      ],
+      "category": "decoration",
+      "variants": []
+    },
+    {
+      "id": "UI-029",
+      "key": "decoration.corner",
+      "name": "Decorative Corner",
+      "description": "Optional corner ornament.",
+      "filename": "decorative-corner.png",
+      "source_size": [
+        256,
+        256
+      ],
+      "target_size": "64x64",
+      "classification": "optional",
+      "status": "replaced",
+      "replacement_path": "examples/main-menu/Assets/UiNityArt/decorative-corner.png",
+      "screens": [
+        "main-menu",
+        "settings"
+      ],
+      "category": "decoration",
+      "variants": []
+    },
+    {
+      "id": "UI-030",
+      "key": "loading.background",
+      "name": "Loading Screen Background",
+      "description": "Optional loading illustration; no loading framework implied.",
+      "filename": "loading-background.png",
+      "source_size": [
+        2560,
+        1600
+      ],
+      "target_size": "cover at 1280x800 or 1920x1080",
+      "classification": "optional",
+      "status": "replaced",
+      "replacement_path": "examples/main-menu/Assets/UiNityArt/loading-background.png",
+      "screens": [
+        "loading"
+      ],
+      "category": "menu-backgrounds",
+      "variants": []
+    }
+  ],
+  "validation_errors": []
+}

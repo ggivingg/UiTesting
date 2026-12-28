@@ -1,0 +1,106 @@
+{
+  "package": "com.uinity",
+  "version": "0.2.0-candidate",
+  "capture_method": "Unity standalone player using UI Toolkit PanelSettings.targetTexture and Texture2D.ReadPixels/EncodeToPNG",
+  "graphics_backend": "Metal",
+  "result": "PASS",
+  "human_visual_approval": "PENDING",
+  "captures": [
+    {
+      "file": "020-1280x800-main-menu.png",
+      "state": "main menu",
+      "width": 1280,
+      "height": 800,
+      "bytes": 35249,
+      "sha256": "e7cb5d6cc333ce6f60d987c4d93daa1f5cdc4026b48323e6db1ff4d8df7a4510",
+      "sampled_colors": 437,
+      "capture_player": "uinity-capture.app",
+      "unity_version": "6000.6.5f1",
+      "human_visual_approval": "PENDING"
+    },
+    {
+      "file": "020-1280x800-gameplay.png",
+      "state": "gameplay",
+      "width": 1280,
+      "height": 800,
+      "bytes": 37481,
+      "sha256": "ca9e41a69084434a5bc03ea7c97d835c3d5c6fd300f52c8bd2dffeacfd17168c",
+      "sampled_colors": 384,
+      "capture_player": "uinity-capture.app",
+      "unity_version": "6000.6.5f1",
+      "human_visual_approval": "PENDING"
+    },
+    {
+      "file": "020-1280x800-pause.png",
+      "state": "pause",
+      "width": 1280,
+      "height": 800,
+      "bytes": 33184,
+      "sha256": "0d931ad5ee14965d8cfc6d09a790442a617eb0dda2a749b48409040edbbee418",
+      "sampled_colors": 375,
+      "capture_player": "uinity-capture.app",
+      "unity_version": "6000.6.5f1",
+      "human_visual_approval": "PENDING"
+    },
+    {
+      "file": "020-1280x800-pause-settings.png",
+      "state": "pause settings",
+      "width": 1280,
+      "height": 800,
+      "bytes": 28566,
+      "sha256": "d7c27495a4823568cf1c82a8a6e85732358ad52a6f22dc05ce1c881d847a18ef",
+      "sampled_colors": 306,
+      "capture_player": "uinity-capture.app",
+      "unity_version": "6000.6.5f1",
+      "human_visual_approval": "PENDING"
+    },
+    {
+      "file": "020-1920x1080-main-menu.png",
+      "state": "main menu",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 59966,
+      "sha256": "70bdf966ec21b24071caa8f4da83a1eff8cf4482b7eae26efdd4f1952fa2b116",
+      "sampled_colors": 431,
+      "capture_player": "uinity-capture.app",
+      "unity_version": "6000.6.5f1",
+      "human_visual_approval": "PENDING"
+    },
+    {
+      "file": "020-1920x1080-gameplay.png",
+      "state": "gameplay",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 63735,
+      "sha256": "80b7db71fd4292ae27d99c00337aa8126b9d17421af8b52781298db2903c7995",
+      "sampled_colors": 389,
+      "capture_player": "uinity-capture.app",
+      "unity_version": "6000.6.5f1",
+      "human_visual_approval": "PENDING"
+    },
+    {
+      "file": "020-1920x1080-pause.png",
+      "state": "pause",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 56217,
+      "sha256": "efdfb812ba8c0f5dcde5ff6d878be0b0d458a4f1ba76b473cb6bae37eb0b9e2c",
+      "sampled_colors": 385,
+      "capture_player": "uinity-capture.app",
+      "unity_version": "6000.6.5f1",
+      "human_visual_approval": "PENDING"
+    },
+    {
+      "file": "020-1920x1080-pause-settings.png",
+      "state": "pause settings",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 50807,
+      "sha256": "1bd1688a886e465c1c42378c5a172da1a77601076f61d6fee10028b2497c6b3e",
+      "sampled_colors": 287,
+      "capture_player": "uinity-capture.app",
+      "unity_version": "6000.6.5f1",
+      "human_visual_approval": "PENDING"
+    }
+  ]
+}

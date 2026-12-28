@@ -1,0 +1,12 @@
+.screen { flex-grow: 1; justify-content: center; align-items: center; background-color: #171C28; }
+.gameplay-screen { background-color: rgba(23, 28, 40, 0.42); }
+.menu-card { width: 480px; max-width: 92%; max-height: 92%; padding: 36px; align-items: center; background-color: #222A3A; border-radius: 16px; }
+.game-title { color: #FFFFFF; font-size: 36px; -unity-font-style: bold; margin-bottom: 24px; -unity-text-align: middle-center; }
+.placeholder-copy { color: #FFFFFF; font-size: 16px; margin-bottom: 24px; -unity-text-align: middle-center; }
+.game-status { color: #FFFFFF; font-size: 16px; white-space: normal; -unity-text-align: middle-left; }
+.gameplay-hint { position: absolute; top: 26px; right: 28px; width: 250px; max-width: 30%; padding: 10px 14px; background-color: rgba(17, 24, 35, 0.88); border-left-width: 2px; border-left-color: #D59B62; border-radius: 5px; }
+.gameplay-hint-title { color: #F4F1E9; font-size: 13px; -unity-font-style: bold; margin-bottom: 4px; }
+.gameplay-hint-copy { color: #AEBAC8; font-size: 11px; white-space: normal; }
+.menu-button { height: 60px; width: 100%; margin-bottom: 12px; color: #FFFFFF; background-color: #303A4D; border-width: 3px; border-color: #303A4D; border-radius: 8px; font-size: 20px; -unity-font-style: bold; }
+.menu-button:hover, .menu-button:focus { background-color: #D59B62; border-color: #FFFFFF; color: #171C28; scale: 1.02 1.02; }
+@media (max-width: 700px) { .menu-card { width: 92%; padding: 24px; } .game-title { font-size: 30px; } .menu-button { height: 58px; font-size: 19px; } }

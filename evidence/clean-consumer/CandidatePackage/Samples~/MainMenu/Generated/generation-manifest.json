@@ -1,0 +1,25 @@
+{
+  "artifacts": {
+    "GameplayHud.uxml": "b0d55f984ea4fb3ea31de5502f4c60dbf7849d96e805a341c8afd997679b80bc",
+    "LoadGame.uxml": "61b32c6509537135a2813be0b9b914bb1f670ed4923df69e1ea1a06f717ce1d1",
+    "MainMenu.uxml": "32a860f9a50ce42966f97267632b7217d6227c2dcb9b2168b1b28fae86746dd9",
+    "OverwriteConfirmation.uxml": "8b83bef5196cf63f7ad99908e602db288ee3fabfa42a14bfe03d5db973b3fa64",
+    "PauseMenu.uxml": "2a91a6b061abec51a756278a8633a305add6197bdacfaa0fda2bb24f71a14f4b",
+    "SaveGame.uxml": "f2dbcf30e368ab62160a7629b4150582628c82b1772b4dc1c3e38594baed9d63",
+    "SaveSlot.uxml": "e2d422992b47a17231d72d1c9d534504fd57595f2746cff019a75a36228ce5bc",
+    "Settings.uxml": "d44341f9b02831b928e99d7e3ceff4e8d79ba5d358778c1bed325e6c6fe82837",
+    "audio-settings-config.json": "58f4fe12f91ac44d445ed57a00984520cf7c40ff733869b7b8270424437e9c29",
+    "gameplay-hud-config.json": "b2e5e3fc560b411eaf3426ea5b394e1c11c4d30a6eee50cfebbd705fd7cd5273",
+    "gameplay-hud.uss": "49bf6c1d2d8ed88ebdd0a96fb37afdbf7270308a455ba32feda26d9a9312f102",
+    "main-menu.uss": "e3aead33a837490dc8b91065635cddabd7433258e0d0335d39ff4c99afd23001",
+    "pause-menu.uss": "f120f0f7fce7a52b5330b97bbcd4ac830745237f9857b7687b80a2f4374b3841",
+    "save-load.uss": "04087e880a12f17bc612a20b3831211fbe0cd1c8c0600e63021edcc6f62e8fdd",
+    "settings.uss": "e956e36cf224531b230dfeab126065107d6ed2e0953b68d003d888c8a1d9f8eb"
+  },
+  "generator_version": "0.6.0",
+  "input": {
+    "path": "Packages/com.uinity/Samples~/MainMenu/ui.json",
+    "sha256": "b40d9779271d1d6e17ed043e4178f6908fac2f2e3eb5137928b14f559c47a1c9"
+  },
+  "unity_editor_version": "6000.6.5f1"
+}

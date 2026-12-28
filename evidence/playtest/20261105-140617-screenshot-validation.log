@@ -1,0 +1,28 @@
+Validated 27/27 Unity-rendered PNGs; manifest: /private/var/folders/32/n05s75cn0lxfpb20vt87y_1r0000gn/T/uinity-060-screenshots-20261105-140617/capture-manifest.json
+PASS steam-deck-main-menu.png 1280x800 state=main menu colors=437 sha256=e7cb5d6cc333ce6f60d987c4d93daa1f5cdc4026b48323e6db1ff4d8df7a4510
+PASS desktop-1080p-main-menu.png 1920x1080 state=main menu colors=431 sha256=70bdf966ec21b24071caa8f4da83a1eff8cf4482b7eae26efdd4f1952fa2b116
+PASS desktop-1440p-main-menu.png 2560x1440 state=main menu colors=416 sha256=00082a5d5f24c7b72af7df6f020f5a6ce8b0df6775469b4eb6e9848d052d12d0
+PASS desktop-16x10-main-menu.png 1920x1200 state=main menu colors=431 sha256=411f41a305428034ed17d359a5ea97e8a78e2199a7d0f457280cbd1728c33e11
+PASS steam-deck-focused-start.png 1280x800 state=main menu, Start focused colors=437 sha256=e7cb5d6cc333ce6f60d987c4d93daa1f5cdc4026b48323e6db1ff4d8df7a4510
+PASS steam-deck-settings.png 1280x800 state=Settings colors=306 sha256=d7c27495a4823568cf1c82a8a6e85732358ad52a6f22dc05ce1c881d847a18ef
+PASS steam-deck-gameplay.png 1280x800 state=simulated gameplay colors=311 sha256=1f7eb1e14169babb918bcd98c91eaa6c63fb7ed3048de8b8bcf7b0bda7b09bdb
+PASS 040-1280x800-gameplay-hud.png 1280x800 state=live Gameplay HUD colors=586 sha256=30353915d583fd5a37b59ebbeb27add05f35dc95cd12e4ccadd73eaca8764860
+PASS 040-1920x1080-gameplay-hud.png 1920x1080 state=live Gameplay HUD colors=606 sha256=1c63553ce7ad711d37f9c1a58a21b80d89033bf12d94254b1166d0154d4e80c9
+PASS 050-1280x800-settings-main.png 1280x800 state=Settings from Main Menu colors=1010 sha256=8f93d4ad80805da56d1b43bda6a88e6376ce35093218840af989a6c082cc215d
+PASS 050-1920x1080-settings-main.png 1920x1080 state=Settings from Main Menu colors=1019 sha256=c5f09a32b41e2f7f69994259fd063b0b70469abfdd32de7127f58b73eb7356b3
+PASS 050-1280x800-settings-pause.png 1280x800 state=Settings from Pause colors=1010 sha256=8f93d4ad80805da56d1b43bda6a88e6376ce35093218840af989a6c082cc215d
+PASS 050-1920x1080-settings-pause.png 1920x1080 state=Settings from Pause colors=1019 sha256=c5f09a32b41e2f7f69994259fd063b0b70469abfdd32de7127f58b73eb7356b3
+PASS 050-1280x800-settings-pending.png 1280x800 state=staged unsaved settings colors=1076 sha256=8b567a4140aa306dc2e132bcdb61d12f4228993b7b3c45faa20090735e720810
+PASS 050-1920x1080-settings-pending.png 1920x1080 state=staged unsaved settings colors=1067 sha256=60e49b765d5303de1c8d7ea9a8f0e4b69e28e91bc39d163ea54f205d97af6ce0
+PASS 050-1280x800-settings-defaults.png 1280x800 state=staged default values colors=1126 sha256=4468c5cf64fe9430135563a0119ef340f6f4bd05df92ef135c337a8327f2f4e8
+PASS 050-1920x1080-settings-defaults.png 1920x1080 state=staged default values colors=1141 sha256=f25d5336b6abe3e6f6adcb7010552190f82955a38001126ccf8997104085d608
+PASS 050-1280x800-settings-applied.png 1280x800 state=applied settings colors=1019 sha256=1b34bb2dc3aeb2f1bd59f5758ea38fe335f0eccd52df96fe08ddb174198eccf5
+PASS 050-1920x1080-settings-applied.png 1920x1080 state=applied settings colors=1051 sha256=034f846ffc861fcb700d9476cee73c52e91cb41d6ac4503e1423f936af41bb6c
+PASS 050-1280x800-gameplay-settings.png 1280x800 state=gameplay settings demonstration colors=701 sha256=8b4a381e0f1574455a63f90215e76adc018cf43e586747cd2c0b20603800ccdc
+PASS 050-1920x1080-gameplay-settings.png 1920x1080 state=gameplay settings demonstration colors=756 sha256=eda428f9144bab3017e9405730f52d9384ae18a322808a3144db44975d846767
+PASS 060-1280x800-audio-settings.png 1280x800 state=Audio Settings colors=1008 sha256=3c98e376eea86f6a10601f861f1ae9de07fa465ad2ad67886e5593396f1dd88f
+PASS 060-1920x1080-audio-settings.png 1920x1080 state=Audio Settings colors=1019 sha256=c5f09a32b41e2f7f69994259fd063b0b70469abfdd32de7127f58b73eb7356b3
+PASS 060-1280x800-audio-pending.png 1280x800 state=pending Audio Settings changes colors=1080 sha256=edbb08204f7b6cd41835b8d0799ddfe33eb3384635b34fd73d6cc5f4a090d616
+PASS 060-1920x1080-audio-pending.png 1920x1080 state=pending Audio Settings changes colors=1086 sha256=3c5e0cd0f20fa8a65404511657b97444b53cd62aab439937b801b04626e8f36e
+PASS 060-1280x800-audio-muted.png 1280x800 state=Master Mute enabled with pending changes colors=1083 sha256=3ac2ba1ad4f2f74c3bd5e35f4ecb78fd861da7acb3800d5cb532a3785510d986
+PASS 060-1920x1080-audio-muted.png 1920x1080 state=Master Mute enabled with pending changes colors=1107 sha256=d79c5c4f31f7b1988124f98ed5579ae445d6ebd27e0dbaa91eabce79b23d2c88

@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "com.uinity": "file:../CandidatePackage",
+    "com.unity.test-framework": "1.8.0"
+  }
+}

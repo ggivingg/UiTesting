@@ -1,0 +1,15 @@
+{
+  "status": "launched; manual interaction pending",
+  "unity_version": "6000.6.5f1",
+  "unity_executable": "/Applications/Unity/Hub/Editor/6000.6.5f1/Unity.app/Contents/MacOS/Unity",
+  "build_exit_code": 0,
+  "build_log": "/Users/air/Documents/code/groundplay/uinity/evidence/playtest/interactive/20261104-064708/unity-build.log",
+  "player": "/Users/air/Documents/code/groundplay/uinity/evidence/playtest/interactive/20261104-064708/uiNity Playtest.app",
+  "open_exit_code": 0,
+  "manual_checks": [
+    "Start Game opens simulated gameplay",
+    "Settings opens the placeholder and Back returns to the main menu",
+    "Quit closes the player",
+    "Try mouse, keyboard, and any connected controller"
+  ]
+}

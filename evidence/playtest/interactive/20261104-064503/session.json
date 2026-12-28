@@ -1,0 +1,27 @@
+{
+  "status": "manual interaction reported successful by user",
+  "unity_version": "6000.6.5f1",
+  "unity_executable": "/Applications/Unity/Hub/Editor/6000.6.5f1/Unity.app/Contents/MacOS/Unity",
+  "build_exit_code": 0,
+  "build_log": "/Users/air/Documents/code/groundplay/uinity/evidence/playtest/interactive/20261104-064503/unity-build.log",
+  "player": "/Users/air/Documents/code/groundplay/uinity/evidence/playtest/interactive/20261104-064503/uiNity Playtest.app",
+  "open_exit_code": 0,
+  "manual_checks": [
+    "Start Game opens simulated gameplay",
+    "Settings opens the placeholder and Back returns to the main menu",
+    "Quit closes the player",
+    "Try mouse, keyboard, and any connected controller"
+  ],
+  "manual_result": {
+    "result": "PASS",
+    "source": "user report",
+    "reported_actions": ["Start Game", "Settings", "Back", "Quit"],
+    "reported_input_methods": "not specified",
+    "user_report": "they all worked"
+  },
+  "human_visual_approval": {
+    "status": "APPROVED",
+    "source": "user approval",
+    "reported_on": "2026-11-04"
+  }
+}

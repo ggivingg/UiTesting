@@ -1,0 +1,18 @@
+# Unity generated project data
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# Native playtest builds are reproducible from the project and must not be committed
+*.app/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+
+# macOS metadata
+.DS_Store

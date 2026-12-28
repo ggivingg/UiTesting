@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:Style src="gameplay-hud.uss" />
+    <ui:VisualElement name="hud-layout" class="hud-layout">
+        <ui:VisualElement name="health-component" class="hud-card health-card">
+            <ui:Label name="health-label" text="Health" class="hud-label" />
+            <ui:Label name="health-value" text="100" class="hud-value" />
+            <ui:VisualElement class="hud-track"><ui:VisualElement name="health-fill" class="hud-fill health-fill" /></ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="resource-component" class="hud-card resource-card">
+            <ui:Label name="resource-label" text="Energy" class="hud-label" />
+            <ui:Label name="resource-value" text="100" class="hud-value" />
+            <ui:VisualElement class="hud-track"><ui:VisualElement name="resource-fill" class="hud-fill resource-fill" /></ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="counter-component" class="hud-card counter-card">
+            <ui:Label name="counter-label" text="Relics" class="hud-label" />
+            <ui:Label name="counter-value" text="0" class="hud-value counter-value" />
+        </ui:VisualElement>
+        <ui:VisualElement name="objective-component" class="hud-card objective-card">
+            <ui:Label text="Objective" class="hud-eyebrow" />
+            <ui:Label name="objective-text" text="Collect the relic and reach the beacon" class="objective-text" />
+        </ui:VisualElement>
+        <ui:VisualElement name="context-component" class="context-card">
+            <ui:Label name="context-text" text="" class="context-text" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,37 @@
+Mono path[0] = '/Users/air/Documents/code/groundplay/uinity/evidence/playtest/interactive/20261105-072045/uiNity Playtest.app/Contents/Resources/Data/Managed'
+Mono config path = '/Users/air/Documents/code/groundplay/uinity/evidence/playtest/interactive/20261105-072045/uiNity Playtest.app/Contents/MonoBleedingEdge/etc'
+CodeReloadManager initialized
+Found 1 interfaces on host : 0) 192.168.2.208
+Player connection [8280568064]  Target information:
+
+Player connection [8280568064]  * "[IP] 192.168.2.208 [Port] 55016 [Flags] 2 [Guid] 3537537038 [EditorId] 2787196353 [Version] 1048832 [Id] OSXPlayer(1,ais-MacBook-Air.local) [Debug] 0 [PackageName] OSXPlayer [ProjectName] main-menu" 
+
+Player connection [8280568064] Started UDP target info broadcast (1) on [225.0.0.222:54997].
+
+Input System module state changed to: Initialized.
+Obtained 25 stack frames.
+#0  0x000001815f95b0 in __pthread_kill
+#1  0x00000181538850 in abort
+#2  0x00000188d10e40 in ___RegisterApplication_block_invoke
+#3  0x00000181490ad4 in _dispatch_client_callout
+#4  0x00000181479a60 in _dispatch_once_callout
+#5  0x00000188ce38cc in _RegisterApplication
+#6  0x00000188ce36e8 in GetCurrentProcess
+#7  0x00000186aa6a98 in -[NSMenuBarPresentationInstance _getAggregateUIMode:withOptions:]
+#8  0x00000186aaa01c in +[NSMenuBarPresentationInstance _getAggregateUIMode:withOptionsPtr:]
+#9  0x00000185d2cd34 in __swift_memcpy240_8
+#10 0x00000185d2bf94 in block_destroy_helper.19
+#11 0x00000185e52fdc in block_destroy_helper.27
+#12 0x00000185e52ebc in block_destroy_helper.27
+#13 0x00000181490ad4 in _dispatch_client_callout
+#14 0x00000181479a60 in _dispatch_once_callout
+#15 0x00000185dde174 in __swift_memcpy34_4
+#16 0x000001085d38f4 in ScreenManagerOSXGetDisplayID(unsigned int)
+#17 0x00000109257624 in ScreenManagerOSX::ScreenManagerOSX()
+#18 0x000001085c2d9c in ScreenManagerOSXStandalone::ScreenManagerOSXStandalone()
+#19 0x00000108a28b44 in InitScreenManager()
+#20 0x00000108cd35a8 in InitializeEngineNoGraphics()
+#21 0x00000108d34038 in PlayerInitEngineNoGraphics(core::basic_string_ref<char>)
+#22 0x000001085bcd5c in SetupUnityPlayer(int, char**)
+#23 0x000001085bddfc in PlayerMain(int, char const**)
+#24 0x00000181269d54 in start

@@ -1,0 +1,26 @@
+test_generates_required_assets_and_manifest (test_generator.GeneratorAcceptance.test_generates_required_assets_and_manifest) ... ok
+test_hud_components_can_be_disabled_and_invalid_config_is_rejected (test_generator.GeneratorAcceptance.test_hud_components_can_be_disabled_and_invalid_config_is_rejected) ... ok
+test_hud_custom_primary_style_and_class_are_generated (test_generator.GeneratorAcceptance.test_hud_custom_primary_style_and_class_are_generated) ... ok
+test_invalid_action_fails_with_diagnostic (test_generator.GeneratorAcceptance.test_invalid_action_fails_with_diagnostic) ... ok
+test_legacy_configuration_keeps_020_asset_set (test_generator.GeneratorAcceptance.test_legacy_configuration_keeps_020_asset_set) ... ok
+test_missing_required_button_is_reported (test_generator.GeneratorAcceptance.test_missing_required_button_is_reported) ... ok
+test_repeated_generation_is_deterministic_and_noop (test_generator.GeneratorAcceptance.test_repeated_generation_is_deterministic_and_noop) ... ok
+test_save_load_requires_three_slots_and_all_navigation_entries (test_generator.GeneratorAcceptance.test_save_load_requires_three_slots_and_all_navigation_entries) ... ok
+test_versioned_package_and_demonstration_sample_are_self_contained (test_package_integrity.PackageIntegrity.test_versioned_package_and_demonstration_sample_are_self_contained) ... ok
+test_abandoned_metadata_is_recovered_without_deleting_lock (test_unity_execution.UnityCoordinatorTests.test_abandoned_metadata_is_recovered_without_deleting_lock) ... ok
+test_active_job_owner_serializes_second_request (test_unity_execution.UnityCoordinatorTests.test_active_job_owner_serializes_second_request) ... ok
+test_failed_preflight_does_not_launch_or_terminate_any_process (test_unity_execution.UnityCoordinatorTests.test_failed_preflight_does_not_launch_or_terminate_any_process) ... ok
+test_healthy_shared_licensing_client_is_informational (test_unity_execution.UnityCoordinatorTests.test_healthy_shared_licensing_client_is_informational) ... ok
+test_recovery_retries_once_and_never_terminates_shared_client (test_unity_execution.UnityCoordinatorTests.test_recovery_retries_once_and_never_terminates_shared_client) ... [unity-coordinator] job=11e56a6f-20b8-4ea6-986d-caed51f0d0b2 attempt=1/2 pid-owner=20252 project=/private/var/folders/32/n05s75cn0lxfpb20vt87y_1r0000gn/T/tmpyr4mnf_2
+[unity-coordinator] licensing retry preflight healthy=True: License: active
+[unity-coordinator] job=11e56a6f-20b8-4ea6-986d-caed51f0d0b2 attempt=2/2 pid-owner=20252 project=/private/var/folders/32/n05s75cn0lxfpb20vt87y_1r0000gn/T/tmpyr4mnf_2
+ok
+test_retry_bound_cannot_be_disabled_or_expanded (test_unity_execution.UnityCoordinatorTests.test_retry_bound_cannot_be_disabled_or_expanded) ... ok
+test_sandbox_process_inspection_restriction_is_actionable (test_unity_execution.UnityCoordinatorTests.test_sandbox_process_inspection_restriction_is_actionable) ... ok
+test_uncoordinated_batch_editor_is_blocked_but_client_is_not (test_unity_execution.UnityCoordinatorTests.test_uncoordinated_batch_editor_is_blocked_but_client_is_not) ... ok
+test_unresponsive_licensing_client_blocks_preflight (test_unity_execution.UnityCoordinatorTests.test_unresponsive_licensing_client_blocks_preflight) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.331s
+
+OK

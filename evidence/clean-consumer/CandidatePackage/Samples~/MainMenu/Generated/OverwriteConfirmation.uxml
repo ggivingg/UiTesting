@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:Style src="main-menu.uss" />
+    <ui:Style src="save-load.uss" />
+    <ui:VisualElement name="overwrite-dialog" class="confirm-card">
+        <ui:Label name="confirmation-title" text="Overwrite save?" class="game-title" />
+        <ui:Label name="confirmation-copy" text="This will replace the existing save in this slot." class="slot-metadata" />
+        <ui:Button name="overwrite-confirm" text="Overwrite Save" class="menu-button" />
+        <ui:Button name="overwrite-cancel" text="Cancel" class="menu-button" />
+    </ui:VisualElement>
+</ui:UXML>

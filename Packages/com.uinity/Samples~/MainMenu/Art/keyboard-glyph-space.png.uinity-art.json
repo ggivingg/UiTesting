@@ -1,0 +1,12 @@
+{
+  "generator": "0.8.0-candidate.3",
+  "asset_id": "UI-026-SPACE",
+  "semantic_key": "input.keyboard.space",
+  "input_hash": "3543c8a13630128eae60d31e0b4ff5e92129f95ef13731d9d62c2553b8fc85be",
+  "output_hash": "1f8115bad543503e06c0b1776e94ceeae59702baa6df0816495b14c586106999",
+  "status": "placeholder",
+  "art_mode": "illustrated",
+  "filtering": "bilinear",
+  "alpha": "required",
+  "nine_slice": []
+}

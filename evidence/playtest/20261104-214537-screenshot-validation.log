@@ -1,0 +1,20 @@
+Validated 19/19 Unity-rendered PNGs; manifest: /Users/air/Documents/code/groundplay/uinity/evidence/screenshots/capture-manifest.json
+PASS steam-deck-main-menu.png 1280x800 state=main menu colors=437 sha256=e7cb5d6cc333ce6f60d987c4d93daa1f5cdc4026b48323e6db1ff4d8df7a4510
+PASS desktop-1080p-main-menu.png 1920x1080 state=main menu colors=431 sha256=70bdf966ec21b24071caa8f4da83a1eff8cf4482b7eae26efdd4f1952fa2b116
+PASS desktop-1440p-main-menu.png 2560x1440 state=main menu colors=416 sha256=00082a5d5f24c7b72af7df6f020f5a6ce8b0df6775469b4eb6e9848d052d12d0
+PASS desktop-16x10-main-menu.png 1920x1200 state=main menu colors=431 sha256=411f41a305428034ed17d359a5ea97e8a78e2199a7d0f457280cbd1728c33e11
+PASS steam-deck-focused-start.png 1280x800 state=main menu, Start focused colors=437 sha256=e7cb5d6cc333ce6f60d987c4d93daa1f5cdc4026b48323e6db1ff4d8df7a4510
+PASS steam-deck-settings.png 1280x800 state=Settings colors=306 sha256=d7c27495a4823568cf1c82a8a6e85732358ad52a6f22dc05ce1c881d847a18ef
+PASS steam-deck-gameplay.png 1280x800 state=simulated gameplay colors=311 sha256=1f7eb1e14169babb918bcd98c91eaa6c63fb7ed3048de8b8bcf7b0bda7b09bdb
+PASS 040-1280x800-gameplay-hud.png 1280x800 state=live Gameplay HUD colors=586 sha256=30353915d583fd5a37b59ebbeb27add05f35dc95cd12e4ccadd73eaca8764860
+PASS 040-1920x1080-gameplay-hud.png 1920x1080 state=live Gameplay HUD colors=606 sha256=1c63553ce7ad711d37f9c1a58a21b80d89033bf12d94254b1166d0154d4e80c9
+PASS 050-1280x800-settings-main.png 1280x800 state=Settings from Main Menu colors=921 sha256=e0df0d1013c960cb7f2e0bd9421441abde2f1fc88a5dd23534c0ebb697cf88a0
+PASS 050-1920x1080-settings-main.png 1920x1080 state=Settings from Main Menu colors=979 sha256=9d854e643e4824a80e67db64204bf250636f09112c342b57cd8c42ff5ea5d58b
+PASS 050-1280x800-settings-pause.png 1280x800 state=Settings from Pause colors=921 sha256=e0df0d1013c960cb7f2e0bd9421441abde2f1fc88a5dd23534c0ebb697cf88a0
+PASS 050-1920x1080-settings-pause.png 1920x1080 state=Settings from Pause colors=979 sha256=9d854e643e4824a80e67db64204bf250636f09112c342b57cd8c42ff5ea5d58b
+PASS 050-1280x800-settings-pending.png 1280x800 state=staged unsaved settings colors=975 sha256=e7702224bd41045493fe47e02cc0eef53d6d709a2692eab855c5369da3164f55
+PASS 050-1920x1080-settings-pending.png 1920x1080 state=staged unsaved settings colors=1053 sha256=d48619ba03382f6aa278b9753f1a8b2ae0f7652a1f493ef447a42f7b1a543c19
+PASS 050-1280x800-settings-applied.png 1280x800 state=applied settings colors=954 sha256=21e3f0bd91bd121e6d6baf496e352ced8a7c0fac89c6edea5fa2e618f63de6be
+PASS 050-1920x1080-settings-applied.png 1920x1080 state=applied settings colors=1025 sha256=6a11a623eafe22e660ed68dccde9b7c337c9b8cce7b010cc0bbbc9cc8956e8b2
+PASS 050-1280x800-gameplay-settings.png 1280x800 state=gameplay settings demonstration colors=805 sha256=9a05eea6f160f4d7153c75a8a7d760750c3b3275d8b5e3102b5af6a462e44b83
+PASS 050-1920x1080-gameplay-settings.png 1920x1080 state=gameplay settings demonstration colors=827 sha256=829879db8f53e2ff620d6017b5ef2dcef2603373828daf98e280ceee96276fd1

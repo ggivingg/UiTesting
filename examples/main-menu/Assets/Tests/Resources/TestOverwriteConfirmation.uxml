@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+  <ui:Style src="ReferenceScreens.uss" />
+  <ui:VisualElement name="overwrite-dialog" class="menu-card">
+    <ui:Label name="confirmation-title" text="Overwrite save?" class="game-title" />
+    <ui:Label name="confirmation-copy" text="Replace this save?" />
+    <ui:Button name="overwrite-confirm" text="Overwrite Save" class="menu-button" />
+    <ui:Button name="overwrite-cancel" text="Cancel" class="menu-button" />
+  </ui:VisualElement>
+</ui:UXML>

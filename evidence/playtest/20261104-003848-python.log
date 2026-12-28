@@ -1,0 +1,9 @@
+test_generates_required_assets_and_manifest (test_generator.GeneratorAcceptance.test_generates_required_assets_and_manifest) ... ok
+test_invalid_action_fails_with_diagnostic (test_generator.GeneratorAcceptance.test_invalid_action_fails_with_diagnostic) ... ok
+test_missing_required_button_is_reported (test_generator.GeneratorAcceptance.test_missing_required_button_is_reported) ... ok
+test_repeated_generation_is_deterministic_and_noop (test_generator.GeneratorAcceptance.test_repeated_generation_is_deterministic_and_noop) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.129s
+
+OK

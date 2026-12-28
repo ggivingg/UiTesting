@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+  <ui:Style src="ReferenceScreens.uss" />
+  <ui:VisualElement class="screen">
+    <ui:VisualElement class="menu-card">
+      <ui:Label text="Demo Gameplay" class="game-title" />
+      <ui:Label text="This is a reference placeholder, not game logic." class="placeholder-copy" />
+      <ui:Label name="game-status" text="" />
+    </ui:VisualElement>
+  </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,372 @@
+Unity Editor version:    6000.6.5f1 (3ff58d469c8a)
+Branch:                  6000.6/staging
+Build type:              Release
+Batch mode:              YES
+macOS version:           Version 26.3.1 (Build 25D2128)
+Darwin version:          25.3.0
+Architecture:            arm64
+Running under Rosetta:   NO
+Available memory:        32768 MB
+Date:                    2026-11-04T02:10:22Z
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 75790)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 75792)
+VBCSCompiler prewarm took 1.98 ms
+Launching external process: /Applications/Unity/Hub/Editor/6000.6.5f1/Unity.app/Contents/Helpers/UnityLicensingClient.app/Contents/MacOS/Unity.Licensing.Client
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Channel LicenseClient-air doesn't exist
+[Licensing::Module] Successfully launched the LicensingClient (PId: 75793)
+Launching external process: /Applications/Unity/Hub/Editor/6000.6.5f1/Unity.app/Contents/Helpers/PackageManager/Server/UnityPackageManager
+
+COMMAND LINE ARGUMENTS:
+/Applications/Unity/Hub/Editor/6000.6.5f1/Unity.app/Contents/MacOS/Unity
+-batchmode
+-nographics
+-projectPath
+/Users/air/Documents/code/groundplay/uinity/examples/main-menu
+-runTests
+-testPlatform
+EditMode
+-testResults
+evidence/editmode-results.xml
+-logFile
+/Users/air/Documents/code/groundplay/uinity/evidence/editmode.log
+Successfully changed project path to: /Users/air/Documents/code/groundplay/uinity/examples/main-menu
+/Users/air/Documents/code/groundplay/uinity/examples/main-menu
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Logging is directed to a specific file, skipping project log.
+Player connection [8280568064]  Target information:
+
+Player connection [8280568064]  * "[IP] 192.168.2.213 [Port] 55504 [Flags] 2 [Guid] 2190138374 [EditorId] 2190138374 [Version] 1048832 [Id] OSXEditor(0,ais-MacBook-Air.local) [Debug] 1 [PackageName] OSXEditor [ProjectName] Editor" 
+
+Player connection [8280568064] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [8280568064] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-air" at "2026-11-04T02:10:22.518431Z"
+[Package Manager] Connected to IPC stream "Upm-75789" after 0.2 seconds.
+[Licensing::Module] Licensing is not yet initialized.
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: 8580144b852eb31335ce5bbc26e60978
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052672
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: false
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.3+d7ffd15
+  Session Id:              2387b086f8b541d8af7432045acbba01
+  Correlation Id:          5df333336af8aad04f74b75a2806f8b6
+  External correlation Id: 3198468710389220765
+  Machine Id:              jkYSAMLY/fW5RdhZSwIgYrfpV2s=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-air" (connect: 0.17s, validation: 0.02s, handshake: 0.30s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-air-notifications" at "2026-11-04T02:10:22.841225Z"
+[Licensing::Module] Connected to LicensingClient (PId: 75793, launch time: 0.00, total connection time: 0.49s)
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 3573524846603-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.01
+[Licensing::Module] Licensing Background thread has ended after 0.50s
+[Licensing::Module] Licensing is initialized (took 0.29s).
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+Launching Unity Data Store - /Applications/Unity/Hub/Editor/6000.6.5f1/Unity.app/Contents/Helpers/Unity.DataStore 
+Unity Data Store artifact dir = Library/DataStore, working dir = /Users/air/Documents/code/groundplay/uinity/examples/main-menuUnity Data Store running and initialised
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.6.5f1 (3ff58d469c8a)
+[EntityIdStore] init: VM path (explicit commit), pageSize=16384, blockCount=262144, entitiesPerBlock=1024, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path /Applications/Unity/Hub/Editor/6000.6.5f1/Unity.app/Contents/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path /Users/air/Documents/code/groundplay/uinity/examples/main-menu/Assets
+Forcing GfxDevice: Null
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+NullGfxDevice:
+    Version:  NULL 1.0 [1.0]
+    Renderer: Null Device
+    Vendor:   Unity Technologies
+Initialize mono
+Mono path[0] = '/Applications/Unity/Hub/Editor/6000.6.5f1/Unity.app/Contents/Resources/Scripting/Managed'
+Mono path[1] = '/Applications/Unity/Hub/Editor/6000.6.5f1/Unity.app/Contents/Resources/Scripting/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = '/Applications/Unity/Hub/Editor/6000.6.5f1/Unity.app/Contents/Resources/Scripting/MonoBleedingEdge/lib/mono/unityjit-macos'
+Mono config path = '/Applications/Unity/Hub/Editor/6000.6.5f1/Unity.app/Contents/Resources/Scripting/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56789
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: /Applications/Unity/Hub/Editor/6000.6.5f1/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: /Applications/Unity/Hub/Editor/6000.6.5f1/PlaybackEngines/MacStandaloneSupport/UnityEditor.OSXStandalone.Extensions.dll
+Registered in 0.000497 seconds.
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.416 seconds
+Domain Reload Profiling: 730ms
+	BeginReloadAssembly (71ms)
+		CreateAndSetChildDomain (19ms)
+	RebuildCommonClasses (3ms)
+	RebuildNativeTypeToScriptingClass (11ms)
+	initialDomainReloadingComplete (32ms)
+	LoadAllAssembliesAndSetupDomain (196ms)
+		LoadAssemblies (51ms)
+		TypeCache.Refresh (140ms)
+			TypeCache.ScanAssembly (129ms)
+		AnalyzeDomain (0ms)
+	FinalizeReload (417ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (70ms)
+			ProcessInitializeOnLoadAttributes (64ms)
+			ProcessInitializeOnLoadMethodAttributes (153ms)
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 10 packages:
+  Built-in packages:
+    com.unity.modules.ui@1.0.0 (location: /Users/air/Documents/code/groundplay/uinity/examples/main-menu/Library/PackageCache/com.unity.modules.ui)
+    com.unity.test-framework@1.8.0 (location: /Users/air/Documents/code/groundplay/uinity/examples/main-menu/Library/PackageCache/com.unity.test-framework@80f691d4262b)
+    com.unity.ext.nunit@2.1.0 (location: /Users/air/Documents/code/groundplay/uinity/examples/main-menu/Library/PackageCache/com.unity.ext.nunit@0198eae3b53e)
+    com.unity.modules.imgui@1.0.0 (location: /Users/air/Documents/code/groundplay/uinity/examples/main-menu/Library/PackageCache/com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: /Users/air/Documents/code/groundplay/uinity/examples/main-menu/Library/PackageCache/com.unity.modules.jsonserialize)
+    com.unity.modules.uielements@1.0.0 (location: /Users/air/Documents/code/groundplay/uinity/examples/main-menu/Library/PackageCache/com.unity.modules.uielements)
+    com.unity.modules.hierarchycore@1.0.0 (location: /Users/air/Documents/code/groundplay/uinity/examples/main-menu/Library/PackageCache/com.unity.modules.hierarchycore)
+    com.unity.modules.physics@1.0.0 (location: /Users/air/Documents/code/groundplay/uinity/examples/main-menu/Library/PackageCache/com.unity.modules.physics)
+    com.unity.modules.animation@1.0.0 (location: /Users/air/Documents/code/groundplay/uinity/examples/main-menu/Library/PackageCache/com.unity.modules.animation)
+  Local packages:
+    com.groundplay.uinity@file:/Users/air/Documents/code/groundplay/uinity/Packages/com.groundplay.uinity (location: /Users/air/Documents/code/groundplay/uinity/Packages/com.groundplay.uinity)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.00 seconds
+Starting: /Applications/Unity/Hub/Editor/6000.6.5f1/Unity.app/Contents/Resources/BuildPipeline/bee_backend --ipc --defer-dag-verification --dagfile="Library/Bee/200b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: /Users/air/Documents/code/groundplay/uinity/examples/main-menu
+DisplayProgressbar: Compiling Scripts
+ExitCode: 0 Duration: 0s170ms
+[212/237    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+*** Tundra build success (0.15 seconds), 1 items updated, 237 evaluated
+AssetDatabase: script compilation time: 0.567892s
+Begin MonoManager ReloadAssembly
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.277 seconds
+Domain Reload Profiling: 674ms
+	BeginReloadAssembly (239ms)
+		DisableScriptedObjects (12ms)
+		CreateAndSetChildDomain (139ms)
+	RebuildCommonClasses (6ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (21ms)
+	LoadAllAssembliesAndSetupDomain (119ms)
+		LoadAssemblies (91ms)
+		TypeCache.Refresh (11ms)
+			TypeCache.ScanAssembly (5ms)
+		AnalyzeDomain (4ms)
+			BuildScriptInfoCaches (3ms)
+	FinalizeReload (278ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (64ms)
+			ProcessInitializeOnLoadAttributes (40ms)
+			ProcessInitializeOnLoadMethodAttributes (26ms)
+		AwakeInstancesAfterBackupRestoration (15ms)
+Starting new worker id: 0 with log in /Users/air/Documents/code/groundplay/uinity/examples/main-menu/Logs/AssetImportWorkerHW0.log
+
+Asset Pipeline Refresh (id=235d8a78c07284c82a9eebdb2339a30c): Total: 1.419 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=410 ms
+		Asset DB Callback time: managed=18 ms, native=4 ms
+		Scripting: domain reloads=1, domain reload time=410 ms, compile time=570 ms, other=4 ms
+		Project Asset Count: scripts=106, non-scripts=36
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 1
+	InvokePackagesCallback: 5.927ms
+	ApplyChangesToAssetFolders: 0.100ms
+	Scan: 78.416ms
+	Collect global state as custom dependencies: 7.478ms
+	CategorizeScriptCompilationAssets: 2.051ms
+	ProcessAssetsWithTransientArtifactChanges: 2.489ms
+	CategorizeAssets: 1.540ms
+	CompileScripts: 569.535ms
+	ImportOutOfDateAssets: 281.289ms (278.109ms without children)
+		UnloadImportedAssets: 1.171ms
+		ImportSchedulerStart: 1.977ms
+	PostProcessAllAssets: 18.776ms
+		MonoPostProcessAllAssets: 18.722ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 6.976ms
+			SyncVS.PostprocessSyncProject 1.630ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 0.846ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 0.574ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.202ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.158ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.120ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.059ms
+	UnloadStreamsBegin: 0.829ms
+	GenerateScriptTypeHashes: 0.455ms
+	GenerateScriptTypeSerializationHashes: 1.154ms
+	Untracked: 449.132ms
+
+Application.AssetDatabase Initial Refresh End
+Scanning for USB devices : 0.026ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-main-menu
+Unloading 3 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 414 unused Assets / (391.3 KB). Loaded Objects now: 1164.
+Memory consumption went from 133.4 MB to 133.0 MB.
+Total: 5.186625 ms (FindLiveObjects: 0.110500 ms CreateObjectMapping: 0.011417 ms MarkObjects: 4.794833 ms  DeleteObjects: 0.198916 ms)
+
+[Project] Loading completed in 3.008 seconds
+	Project init time: 				2.898 seconds
+		Template init time: 		0.000 seconds
+		Package Manager init time: 		0.443 seconds
+		Asset Database init time: 		0.107 seconds
+		Global illumination init time: 	0.001 seconds
+		Assemblies load time: 			0.748 seconds
+		Unity extensions init time: 	0.002 seconds
+		Asset Database refresh time: 	1.419 seconds
+	Scene opening time: 			0.076 seconds
+##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1793758225355,"processId":75789,"projectLoad":3.0078982090000004,"projectInit":2.897665958,"templateInit":0.0,"packageManagerInit":0.443311334,"assetDatabaseInit":0.107211208,"globalIlluminationInit":0.000554,"assembliesLoad":0.748384958,"unityExtensionsInit":0.001667292,"assetDatabaseRefresh":1.419310833,"sceneOpening":0.076074708}
+##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1793758225355,"processId":75789,"editorVersion":"6000.6.5f1 (3ff58d469c8a)","branch":"6000.6/staging","buildType":"Release","platform":"OSX"}
+[Licensing::Client] Successfully resolved entitlement details
+Running tests for ExecutionSettings with details:
+targetPlatform = 
+playerHeartbeatTimeout = 600
+filters[0] = 
+   Filter with settings:
+   testMode = EditMode
+   targetPlatform = 
+   testNames = null
+   groupNames = null
+   categoryNames = null
+   assemblyNames = null
+ignoreTests = {}
+featureFlags = null
+
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UnityEditor.TestTools.TestRunner.CommandLineTest.Executer:InitializeAndExecuteRun (string[]) (at ./Library/PackageCache/com.unity.test-framework@80f691d4262b/UnityEditor.TestRunner/CommandLineTest/Executer.cs:53)
+UnityEditor.TestTools.TestRunner.CommandLineTest.TestStarter:InitializeAndExecuteRun () (at ./Library/PackageCache/com.unity.test-framework@80f691d4262b/UnityEditor.TestRunner/CommandLineTest/TestStarter.cs:64)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions () (at /Users/bokken/build/output/unity/unity/Editor/Mono/EditorApplication.cs:412)
+
+(Filename: ./Library/PackageCache/com.unity.test-framework@80f691d4262b/UnityEditor.TestRunner/CommandLineTest/Executer.cs Line: 53)
+
+Start Indexing on Editor startup
+[Indexing] Starting Initial Indexing for Assets
+[UnityConnectServicesConfig] config is NOT valid, switching to default
+Created GICache directory at /Users/air/Library/Caches/com.unity3d.UnityEditor/GiCache. Took: 0.004s, timestamps: [3.009 - 3.013]
+Unloading 2 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 0 unused Assets / (0.6 MB). Loaded Objects now: 1322.
+Memory consumption went from 131.1 MB to 130.5 MB.
+Total: 6.635875 ms (FindLiveObjects: 0.109875 ms CreateObjectMapping: 0.007291 ms MarkObjects: 6.433917 ms  DeleteObjects: 0.002875 ms)
+
+Opening scene 'Assets/Scenes/MainMenu.unity'
+Unloading 8 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/MainMenu.unity'
+	Deserialize:            3.526 ms
+	Integration:            44.288 ms
+	Integration of assets:  4.405 ms
+	Thread Wait Time:       0.011 ms
+	Total Operation Time:   52.229 ms
+Unloading 1 unused Assets / (0.8 KB). Loaded Objects now: 1366.
+Memory consumption went from 167.5 MB to 167.5 MB.
+Total: 6.908125 ms (FindLiveObjects: 0.121167 ms CreateObjectMapping: 0.007500 ms MarkObjects: 6.689291 ms  DeleteObjects: 0.008792 ms)
+
+Saving results to: evidence/editmode-results.xml
+Unloading 1 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 12 unused Assets / (104.8 KB). Loaded Objects now: 1372.
+Memory consumption went from 178.7 MB to 178.6 MB.
+Total: 8.354958 ms (FindLiveObjects: 0.112083 ms CreateObjectMapping: 0.008334 ms MarkObjects: 7.830375 ms  DeleteObjects: 0.333250 ms)
+
+DisplayProgressbar: Undo
+Test run completed. Exiting with code 0 (Ok). Run completed.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UnityEditor.TestTools.TestRunner.CommandLineTest.Executer:ExitApplication (UnityEditor.TestTools.TestRunner.CommandLineTest.Executer/ReturnCodes,string) (at ./Library/PackageCache/com.unity.test-framework@80f691d4262b/UnityEditor.TestRunner/CommandLineTest/Executer.cs:81)
+UnityEditor.TestTools.TestRunner.CommandLineTest.Executer:ExitIfRunIsCompleted () (at ./Library/PackageCache/com.unity.test-framework@80f691d4262b/UnityEditor.TestRunner/CommandLineTest/Executer.cs:74)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions () (at /Users/bokken/build/output/unity/unity/Editor/Mono/EditorApplication.cs:412)
+
+(Filename: ./Library/PackageCache/com.unity.test-framework@80f691d4262b/UnityEditor.TestRunner/CommandLineTest/Executer.cs Line: 81)
+
+MonoPathRemapper: Attempts to remap: 10449; Successful remaps: 930
+Serialized file version minimum: 23, current 23
+Thread 0x16fd33000 may have been prematurely finalized
+Thread 0x16c5bf000 may have been prematurely finalized
+Thread 0x16c763000 may have been prematurely finalized
+Thread 0x16c64b000 may have been prematurely finalized
+Thread 0x16c6d7000 may have been prematurely finalized
+Thread 0x16c533000 may have been prematurely finalized
+Thread 0x16c7ef000 may have been prematurely finalized
+Thread 0x16c87b000 may have been prematurely finalized
+Shut down UDS service system complete
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+[Licensing::IpcConnector] LicenseClient-air-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-air channel disconnected successfully.
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+debugger-agent: Unable to listen on 52
+VBCSCompilerPreWarmer: requested VBCSCompiler shutdown

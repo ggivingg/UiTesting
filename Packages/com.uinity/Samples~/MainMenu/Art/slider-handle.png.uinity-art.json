@@ -1,0 +1,12 @@
+{
+  "generator": "0.8.0-candidate.3",
+  "asset_id": "UI-015",
+  "semantic_key": "slider.handle",
+  "input_hash": "c70e0e1df381c487167e97114c7c8131817f9c7a211d9829c67ffc7a8e381b1f",
+  "output_hash": "d1d4ea5e680650d8598dc4aca35186ecd3b8fc95285c2acaac8bcb6e53680cc0",
+  "status": "placeholder",
+  "art_mode": "illustrated",
+  "filtering": "bilinear",
+  "alpha": "required",
+  "nine_slice": []
+}

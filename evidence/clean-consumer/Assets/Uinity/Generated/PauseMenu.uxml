@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements">
+    <ui:Style src="pause-menu.uss" />
+    <ui:VisualElement name="screen" class="screen">
+      <ui:VisualElement class="menu-card">
+        <ui:Label name="screen-title" text="Paused" class="game-title" />
+        <ui:VisualElement class="menu-actions">
+        <ui:Button name="resume" text="Resume" class="menu-button" />
+        <ui:Button name="save" text="Save Game" class="menu-button" />
+        <ui:Button name="load" text="Load Game" class="menu-button" />
+        <ui:Button name="settings" text="Settings" class="menu-button" />
+        <ui:Button name="main-menu" text="Return to Main Menu" class="menu-button" />
+        <ui:Button name="quit" text="Quit Game" class="menu-button" />
+        </ui:VisualElement>
+      </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

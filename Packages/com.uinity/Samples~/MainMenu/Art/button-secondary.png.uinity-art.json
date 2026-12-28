@@ -1,0 +1,17 @@
+{
+  "generator": "0.8.0-candidate.3",
+  "asset_id": "UI-010",
+  "semantic_key": "button.secondary",
+  "input_hash": "86719a4857478022bd92f3f3480991605351c22e7ab4e0169a08b778202af4a1",
+  "output_hash": "0d5dc52663b86d7da4a9a0210b39d543f20c5255bbfa692c05209bad09f56fae",
+  "status": "placeholder",
+  "art_mode": "illustrated",
+  "filtering": "bilinear",
+  "alpha": "required",
+  "nine_slice": [
+    32,
+    32,
+    32,
+    32
+  ]
+}

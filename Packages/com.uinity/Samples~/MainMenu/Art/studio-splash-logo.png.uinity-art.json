@@ -1,0 +1,12 @@
+{
+  "generator": "0.8.0-candidate.3",
+  "asset_id": "UI-003",
+  "semantic_key": "studio.splash_logo",
+  "input_hash": "a497b2faf0d74dfb5d0434aad8a27086029890f504ca7b8e21156a153992b44e",
+  "output_hash": "267b7e23ff98101b8a55c6688a4c415ede1e311af215f76f70afe254f661eeac",
+  "status": "placeholder",
+  "art_mode": "illustrated",
+  "filtering": "bilinear",
+  "alpha": "required",
+  "nine_slice": []
+}

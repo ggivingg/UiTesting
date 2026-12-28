@@ -1,0 +1,17 @@
+{
+  "generator": "0.8.0-candidate.3",
+  "asset_id": "UI-014",
+  "semantic_key": "slider.track",
+  "input_hash": "c4693a6b3779d7b020e7e13c095d28104d24818a22c0cfdf6300fca51e32ef7f",
+  "output_hash": "6b4ce75325ab7f1231607d7c2f035fc6a67f7c78ace6bdf76cd74f6b798172c2",
+  "status": "placeholder",
+  "art_mode": "illustrated",
+  "filtering": "bilinear",
+  "alpha": "required",
+  "nine_slice": [
+    24,
+    24,
+    12,
+    12
+  ]
+}

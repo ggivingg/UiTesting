@@ -1,0 +1,12 @@
+{
+  "generator": "0.8.0-candidate.3",
+  "asset_id": "UI-023",
+  "semantic_key": "hud.objective_icon",
+  "input_hash": "4a29eedbc205a18657450d2cbefffab1c2e6ffd7977005b88584912ea1a432e9",
+  "output_hash": "bcddf7a06239d131d2001ba5fd0ff0bd095dd4da56e52f741d02716a5db03da0",
+  "status": "placeholder",
+  "art_mode": "illustrated",
+  "filtering": "bilinear",
+  "alpha": "required",
+  "nine_slice": []
+}

@@ -1,0 +1,12 @@
+{
+  "generator": "0.8.0-candidate.3",
+  "asset_id": "UI-007",
+  "semantic_key": "save_load.slot_thumbnail",
+  "input_hash": "02c7e502da34c03465de5342d777fc83c027f0b63be396ed9638143c3bd6f5fe",
+  "output_hash": "033e06994436f7356e5bf6acc977649abfb17725f93ae0af3053dbe020ac5a7a",
+  "status": "placeholder",
+  "art_mode": "illustrated",
+  "filtering": "bilinear",
+  "alpha": "optional",
+  "nine_slice": []
+}
