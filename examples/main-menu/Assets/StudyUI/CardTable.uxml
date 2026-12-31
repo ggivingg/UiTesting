@@ -1,0 +1,20 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+  <ui:Style src="CardTable.uss" />
+  <ui:VisualElement class="table">
+    <ui:VisualElement class="sidebar">
+      <ui:Label text="Big Blind" class="blind-title" />
+      <ui:VisualElement class="blind-card"><ui:Label text="BIG\nBLIND" class="blind-mark"/><ui:VisualElement class="goal"><ui:Label text="Score at least"/><ui:Label text="✹ 900" class="score"/><ui:Label text="Reward:  $$$$" class="reward"/></ui:VisualElement></ui:VisualElement>
+      <ui:VisualElement class="round"><ui:Label text="Round\nscore"/><ui:Label text="✹ 0" class="round-value"/></ui:VisualElement>
+      <ui:VisualElement class="multiplier"><ui:Label text="0 × 0"/></ui:VisualElement>
+      <ui:VisualElement class="side-stats"><ui:Button text="Run\nInfo" class="run"/><ui:VisualElement><ui:Label text="Hands"/><ui:Label text="4" class="blue"/></ui:VisualElement><ui:VisualElement><ui:Label text="Discards"/><ui:Label text="3" class="red"/></ui:VisualElement></ui:VisualElement>
+      <ui:VisualElement class="money"><ui:Label text="$4"/></ui:VisualElement>
+      <ui:VisualElement class="side-stats lower"><ui:Button text="Options" class="options"/><ui:VisualElement><ui:Label text="Ante"/><ui:Label text="1 / 8" class="gold"/></ui:VisualElement><ui:VisualElement><ui:Label text="Round"/><ui:Label text="1" class="gold"/></ui:VisualElement></ui:VisualElement>
+    </ui:VisualElement>
+    <ui:VisualElement class="play-area">
+      <ui:VisualElement class="blinds"><ui:VisualElement/><ui:VisualElement/></ui:VisualElement><ui:Label text="0/5" class="progress"/>
+      <ui:VisualElement class="joker"><ui:Label text="2 of  Spades"/><ui:Label text="+2 chips" class="blue"/></ui:VisualElement>
+      <ui:VisualElement class="hand"> <ui:VisualElement class="card face"><ui:Label text="Q ♥"/><ui:Label text="♛"/></ui:VisualElement><ui:VisualElement class="card black"><ui:Label text="9 ♠"/><ui:Label text="♠"/></ui:VisualElement><ui:VisualElement class="card red"><ui:Label text="9 ♥"/><ui:Label text="♥"/></ui:VisualElement><ui:VisualElement class="card blue"><ui:Label text="9 ♣"/><ui:Label text="♣"/></ui:VisualElement><ui:VisualElement class="card red"><ui:Label text="8 ♥"/><ui:Label text="♥"/></ui:VisualElement><ui:VisualElement class="card black"><ui:Label text="7 ♠"/><ui:Label text="♠"/></ui:VisualElement><ui:VisualElement class="card red"><ui:Label text="7 ♥"/><ui:Label text="♥"/></ui:VisualElement><ui:VisualElement class="card black"><ui:Label text="2 ♠"/><ui:Label text="♠"/></ui:VisualElement></ui:VisualElement>
+      <ui:Label text="8/8" class="count"/><ui:VisualElement class="controls"><ui:Button text="Play Hand"/><ui:VisualElement class="sort"><ui:Label text="Sort Hand"/><ui:VisualElement><ui:Button text="Rank"/><ui:Button text="Suit"/></ui:VisualElement></ui:VisualElement><ui:Button text="Discard"/></ui:VisualElement>
+    </ui:VisualElement>
+  </ui:VisualElement>
+</ui:UXML>
